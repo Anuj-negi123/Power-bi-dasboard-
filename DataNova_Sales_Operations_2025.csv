@@ -1,0 +1,1051 @@
+Order_ID,Order_Date,Ship_Date,Customer_ID,Customer_Name,Segment,Country,Region,State,City,Postal_Code,Category,Sub_Category,Product_ID,Product_Name,Sales,Quantity,Discount,Profit,Shipping_Cost
+DN-200000,2024-04-21,2024-05-01,CUST-1783,Mrs. Laura Collins,Consumer,India,East,Wisconsin,Helenberg,24851,Furniture,Tables,PROD-8364,Realize Tables,2387.61,13,0.05,155.99,15.39
+DN-200001,2025-01-08,2025-01-15,CUST-1623,Taylor Thomas,Consumer,India,West,Georgia,Port Carly,31608,Office Supplies,Labels,PROD-4748,Offer Labels,2976.21,4,0.1,150.32,14.83
+DN-200002,2025-06-12,2025-06-13,CUST-1391,Ann Butler,Home Office,India,South,Maine,Jimenezmouth,86042,Office Supplies,Labels,PROD-1475,Case Labels,2661.77,15,0.15,363.29,75.68
+DN-200003,2025-10-29,2025-11-02,CUST-1780,Anthony Perry,Corporate,India,East,Vermont,Juarezmouth,68995,Furniture,Tables,PROD-2638,Today Tables,970.24,10,0.0,192.72,180.16
+DN-200004,2025-12-03,2025-12-12,CUST-1433,Stephanie Cooper,Home Office,India,South,Missouri,Lake Kimberly,11153,Office Supplies,Paper,PROD-9181,Form Paper,4238.68,17,0.15,604.56,16.56
+DN-200005,2024-08-10,2024-08-22,CUST-1414,Linda Miller,Corporate,India,South,Rhode Island,North Kellybury,72863,Office Supplies,Labels,PROD-7139,Somebody Labels,478.01,17,0.0,98.32,108.98
+DN-200006,2025-01-11,2025-01-17,CUST-1502,Abigail Case,Home Office,India,North,Illinois,South Dianeview,38561,Office Supplies,Binders,PROD-6054,Heart Binders,3531.74,20,0.2,467.98,132.96
+DN-200007,2024-05-26,2024-06-04,CUST-1233,Kelly Ingram,Consumer,India,South,Tennessee,Jordanport,78728,Technology,Copiers,PROD-4803,Cause Copiers,2052.05,12,0.2,198.07,182.85
+DN-200008,2025-10-11,2025-10-20,CUST-1624,Anthony Flores,Home Office,India,North,New Jersey,South Amybury,75992,Office Supplies,Labels,PROD-9396,Next Labels,4055.24,17,0.2,295.54,190.45
+DN-200009,2025-04-11,2025-04-25,CUST-1374,Jeffrey Newman,Home Office,India,South,Pennsylvania,Wilsonmouth,04650,Technology,Accessories,PROD-8945,Difference Accessories,4076.09,14,0.1,184.59,112.62
+DN-200010,2025-08-24,2025-08-30,CUST-1470,Brian Nielsen,Home Office,India,North,North Dakota,Isaacshire,90616,Furniture,Bookcases,PROD-3903,Help Bookcases,2776.24,6,0.0,582.14,161.45
+DN-200011,2024-08-23,2024-08-24,CUST-1690,Lacey Carrillo,Consumer,India,North,Oregon,Lake Williammouth,52188,Furniture,Tables,PROD-1238,Decide Tables,3783.02,9,0.05,372.79,161.48
+DN-200012,2024-06-12,2024-06-18,CUST-1298,Christopher Lynch,Consumer,India,South,Michigan,East Michaelshire,58677,Furniture,Tables,PROD-9640,Phone Tables,4762.19,9,0.1,604.07,71.18
+DN-200013,2025-04-04,2025-04-06,CUST-1025,Jennifer Castro,Corporate,India,West,Utah,Griffithfort,88277,Office Supplies,Paper,PROD-4080,Within Paper,1329.18,9,0.2,260.89,193.46
+DN-200014,2025-02-20,2025-03-06,CUST-1022,Anthony Shepherd,Consumer,India,North,Hawaii,Jasonbury,16894,Office Supplies,Binders,PROD-1578,Firm Binders,3608.24,6,0.15,585.56,138.85
+DN-200015,2025-06-15,2025-06-29,CUST-1226,Lisa Gibson,Home Office,India,West,New Hampshire,Noahland,48685,Furniture,Bookcases,PROD-1502,Home Bookcases,2004.75,19,0.1,328.31,91.0
+DN-200016,2024-10-06,2024-10-09,CUST-1218,Caitlin Jackson,Consumer,India,East,Nevada,Sarahberg,86124,Furniture,Chairs,PROD-6084,Similar Chairs,4590.02,10,0.05,580.97,57.95
+DN-200017,2023-12-14,2023-12-23,CUST-1039,Jacqueline Ramos,Home Office,India,South,Delaware,Duncanstad,94462,Technology,Accessories,PROD-3810,Never Accessories,4148.17,20,0.2,190.76,48.08
+DN-200018,2024-03-16,2024-03-20,CUST-1588,Kristen Franklin,Home Office,India,West,Illinois,South Lisachester,68922,Technology,Phones,PROD-9066,High Phones,566.9,13,0.1,76.95,13.27
+DN-200019,2025-08-23,2025-09-06,CUST-1412,Michelle Johnson,Corporate,India,North,Louisiana,Paulland,39987,Furniture,Chairs,PROD-6369,Create Chairs,4065.14,19,0.05,455.0,50.48
+DN-200020,2025-10-26,2025-10-28,CUST-1389,Travis Parker,Home Office,India,East,Florida,New Jack,36868,Technology,Copiers,PROD-8938,Talk Copiers,3851.36,18,0.05,230.74,17.68
+DN-200021,2024-04-20,2024-04-23,CUST-1171,Alejandro Greene,Home Office,India,South,Washington,Jermainestad,02435,Office Supplies,Paper,PROD-9288,Activity Paper,4213.6,12,0.1,447.7,65.33
+DN-200022,2025-08-15,2025-08-28,CUST-1733,Connie Miller,Corporate,India,South,South Dakota,New Stephanieton,89945,Technology,Copiers,PROD-2708,Data Copiers,1637.59,14,0.0,206.41,198.33
+DN-200023,2024-05-04,2024-05-18,CUST-1129,Richard Bauer,Corporate,India,North,Vermont,Kimmouth,61269,Technology,Copiers,PROD-7193,Each Copiers,429.43,18,0.05,66.58,190.93
+DN-200024,2024-12-13,2024-12-18,CUST-1578,Dennis Harding,Home Office,India,North,Utah,East Rachelfurt,83791,Office Supplies,Paper,PROD-2765,War Paper,3945.72,10,0.0,681.57,12.76
+DN-200025,2025-02-01,2025-02-03,CUST-1041,Joseph Stark,Consumer,India,South,Oregon,Michaelbury,95627,Technology,Accessories,PROD-3654,Mind Accessories,622.01,6,0.05,48.33,170.55
+DN-200026,2025-02-23,2025-03-02,CUST-1556,John Miller,Corporate,India,East,Florida,Thomasburgh,22975,Technology,Accessories,PROD-6152,Read Accessories,545.64,11,0.0,30.26,159.5
+DN-200027,2024-10-03,2024-10-15,CUST-1611,Dean King,Corporate,India,West,Montana,Lake Jamieborough,69315,Office Supplies,Paper,PROD-7529,Until Paper,361.68,11,0.2,70.59,31.16
+DN-200028,2024-07-13,2024-07-26,CUST-1633,Jessica Anderson,Home Office,India,West,Arkansas,North Jacob,68715,Technology,Accessories,PROD-5244,Get Accessories,956.95,7,0.1,77.38,78.49
+DN-200029,2024-09-18,2024-09-20,CUST-1772,Nicole Smith,Corporate,India,North,New Jersey,Tiffanyview,56368,Technology,Copiers,PROD-6552,Until Copiers,4706.64,13,0.1,246.58,45.49
+DN-200030,2025-07-20,2025-07-25,CUST-1252,Victoria Waters,Corporate,India,North,Idaho,West Michaelside,27131,Technology,Copiers,PROD-2508,Rule Copiers,1263.24,1,0.05,156.44,60.93
+DN-200031,2024-02-16,2024-02-28,CUST-1077,Valerie Jones MD,Consumer,India,North,West Virginia,Lake Zacharyside,64262,Office Supplies,Paper,PROD-9081,Have Paper,2370.73,5,0.0,356.29,161.05
+DN-200032,2024-02-22,2024-03-02,CUST-1682,Holly Jones,Consumer,India,South,Wisconsin,Mooreton,66277,Furniture,Chairs,PROD-6239,Fact Chairs,1562.83,17,0.2,135.9,179.81
+DN-200033,2024-04-29,2024-05-08,CUST-1740,Mercedes Mckenzie,Consumer,India,East,Massachusetts,West Autumn,82012,Technology,Copiers,PROD-4365,Do Copiers,931.87,14,0.2,60.82,145.82
+DN-200034,2025-10-19,2025-10-23,CUST-1259,John Chase,Consumer,India,West,California,South Noah,50818,Office Supplies,Labels,PROD-5099,Late Labels,2729.82,18,0.15,121.06,168.9
+DN-200035,2024-05-29,2024-06-03,CUST-1498,Heather Jacobson,Consumer,India,West,New Jersey,North Emilyville,91993,Technology,Phones,PROD-2021,Mention Phones,3473.93,19,0.05,556.78,36.31
+DN-200036,2024-09-14,2024-09-21,CUST-1578,Phyllis Taylor,Corporate,India,South,Alaska,North Sheri,48545,Technology,Phones,PROD-4826,During Phones,2455.68,6,0.2,222.87,179.68
+DN-200037,2025-02-26,2025-03-09,CUST-1655,David Chen,Home Office,India,South,Wyoming,Brownside,52551,Furniture,Tables,PROD-9111,Professional Tables,3450.4,8,0.15,344.29,126.14
+DN-200038,2025-10-05,2025-10-10,CUST-1662,Holly Cooper,Consumer,India,North,Iowa,Lake Kenneth,44542,Furniture,Bookcases,PROD-7040,Off Bookcases,839.37,7,0.1,82.9,66.92
+DN-200039,2025-06-23,2025-06-29,CUST-1170,Elijah Moss,Home Office,India,West,Illinois,East Megan,16640,Technology,Phones,PROD-3019,Employee Phones,4488.19,17,0.2,450.4,39.6
+DN-200040,2025-02-14,2025-02-18,CUST-1584,David Little,Home Office,India,North,Wisconsin,North Nancyfurt,40621,Office Supplies,Labels,PROD-7448,Career Labels,3599.91,12,0.15,468.2,41.31
+DN-200041,2024-01-16,2024-01-25,CUST-1093,Katrina Hunt,Corporate,India,North,Kansas,South Brandi,70226,Office Supplies,Labels,PROD-2371,Too Labels,4799.22,5,0.2,838.47,135.35
+DN-200042,2025-11-22,2025-11-24,CUST-1456,John Hudson,Consumer,India,West,Oklahoma,Lake Jerryburgh,18688,Office Supplies,Paper,PROD-3699,Discuss Paper,4554.92,15,0.05,755.01,102.71
+DN-200043,2024-07-10,2024-07-12,CUST-1442,Brad Butler,Home Office,India,West,Montana,Krystalborough,47255,Furniture,Bookcases,PROD-5841,Fast Bookcases,1424.48,13,0.2,57.89,46.07
+DN-200044,2025-02-27,2025-03-09,CUST-1022,Amy Davis,Consumer,India,South,Minnesota,New Judystad,51395,Office Supplies,Binders,PROD-3832,Painting Binders,1459.67,18,0.05,145.11,121.29
+DN-200045,2024-08-18,2024-09-01,CUST-1700,Thomas Morales,Corporate,India,South,Rhode Island,East Jenniferstad,61461,Technology,Accessories,PROD-9041,Significant Accessories,2128.83,4,0.05,331.89,82.82
+DN-200046,2024-09-21,2024-10-04,CUST-1111,Natalie Anderson,Consumer,India,North,Montana,North Kevin,01935,Technology,Copiers,PROD-1216,Hear Copiers,2749.17,5,0.0,412.58,118.79
+DN-200047,2024-10-19,2024-10-26,CUST-1516,Terrance Butler,Home Office,India,East,Delaware,Nathanbury,91659,Technology,Accessories,PROD-1013,Series Accessories,663.31,15,0.1,66.24,85.89
+DN-200048,2025-11-04,2025-11-14,CUST-1505,Sarah Henderson,Consumer,India,West,Illinois,South Annette,13522,Office Supplies,Binders,PROD-1063,Fill Binders,4974.41,20,0.2,357.27,185.43
+DN-200049,2025-08-12,2025-08-26,CUST-1530,Stephanie Campbell,Corporate,India,East,Oregon,Cartershire,44187,Technology,Phones,PROD-8362,Reach Phones,3119.17,17,0.05,361.17,10.67
+DN-200050,2025-01-07,2025-01-17,CUST-1437,Deborah Hoffman,Corporate,India,East,Montana,Dunnshire,81878,Technology,Copiers,PROD-2109,Exist Copiers,2488.88,8,0.1,394.09,87.33
+DN-200051,2025-09-10,2025-09-13,CUST-1649,Ashley Burnett,Corporate,India,East,Virginia,Lake Janicemouth,55136,Furniture,Chairs,PROD-1165,Great Chairs,1779.78,9,0.15,340.06,113.41
+DN-200052,2024-05-09,2024-05-17,CUST-1266,Crystal Ponce,Corporate,India,South,Montana,Raymondfort,60414,Office Supplies,Labels,PROD-1743,Ability Labels,1390.56,4,0.2,149.65,77.48
+DN-200053,2025-10-08,2025-10-16,CUST-1021,Maria Blankenship,Consumer,India,South,Florida,Deborahshire,79094,Technology,Phones,PROD-7585,Because Phones,3198.06,9,0.2,283.68,110.34
+DN-200054,2024-08-04,2024-08-10,CUST-1276,Laura Rice,Consumer,India,North,Oregon,Wonghaven,24125,Technology,Copiers,PROD-7032,Movie Copiers,2366.29,18,0.0,198.08,134.08
+DN-200055,2025-12-05,2025-12-19,CUST-1570,Dustin Morgan,Corporate,India,East,Iowa,Jordanchester,04371,Technology,Copiers,PROD-4802,Challenge Copiers,1993.17,13,0.05,277.83,59.31
+DN-200056,2025-08-22,2025-08-28,CUST-1734,John Thompson,Consumer,India,East,Wisconsin,West Georgeport,38102,Technology,Copiers,PROD-5001,Claim Copiers,4226.77,1,0.2,441.34,186.32
+DN-200057,2024-08-16,2024-08-29,CUST-1276,Karen Vazquez,Consumer,India,North,Montana,Snyderstad,20059,Technology,Copiers,PROD-3713,Friend Copiers,4361.71,19,0.15,616.5,187.26
+DN-200058,2024-05-05,2024-05-15,CUST-1269,Paul Ford,Corporate,India,South,Alaska,Michaelland,67917,Furniture,Chairs,PROD-8220,All Chairs,1837.39,13,0.05,127.72,49.18
+DN-200059,2025-11-02,2025-11-07,CUST-1070,Lorraine Prince,Consumer,India,South,Arizona,New Amandashire,81096,Office Supplies,Paper,PROD-9066,Various Paper,4646.6,6,0.0,283.76,123.53
+DN-200060,2024-07-14,2024-07-25,CUST-1036,Anthony Allen,Corporate,India,West,California,Hurstburgh,10136,Office Supplies,Labels,PROD-5498,Baby Labels,634.43,6,0.0,59.9,54.31
+DN-200061,2025-03-10,2025-03-17,CUST-1769,Edward Reid,Consumer,India,South,Ohio,Norriston,61282,Furniture,Tables,PROD-8578,Source Tables,2757.75,13,0.05,367.67,59.0
+DN-200062,2025-04-27,2025-05-07,CUST-1114,Andrea Robinson,Consumer,India,North,Ohio,West Thomasshire,87994,Furniture,Chairs,PROD-1085,Professional Chairs,4295.06,11,0.15,801.65,64.57
+DN-200063,2024-06-23,2024-06-30,CUST-1164,Christopher Carr,Home Office,India,South,Michigan,Smithton,70139,Furniture,Chairs,PROD-7345,Term Chairs,768.63,18,0.0,125.25,58.29
+DN-200064,2024-02-25,2024-03-04,CUST-1668,Kara Anderson,Corporate,India,North,Michigan,Annestad,08130,Furniture,Bookcases,PROD-1996,Drug Bookcases,2648.27,5,0.0,626.78,158.35
+DN-200065,2025-02-20,2025-02-22,CUST-1195,Michael Spence,Consumer,India,West,Nebraska,East Kellifurt,52409,Technology,Phones,PROD-5575,Election Phones,3449.52,7,0.15,375.13,129.9
+DN-200066,2024-08-28,2024-09-08,CUST-1651,Scott Hoover,Consumer,India,South,South Dakota,Port Jessica,92485,Furniture,Bookcases,PROD-3871,Way Bookcases,1780.59,20,0.2,253.09,194.14
+DN-200067,2024-12-01,2024-12-10,CUST-1423,Sandy Neal,Home Office,India,South,Oklahoma,Alejandrohaven,18481,Technology,Copiers,PROD-7948,Mean Copiers,4603.61,3,0.1,823.08,147.01
+DN-200068,2024-02-18,2024-02-23,CUST-1182,Patrick Diaz,Consumer,India,South,Rhode Island,Gregoryside,04275,Furniture,Chairs,PROD-8014,Alone Chairs,4268.21,2,0.0,992.23,107.44
+DN-200069,2025-05-02,2025-05-08,CUST-1102,Patrick Jenkins,Corporate,India,North,Indiana,Garrettside,45561,Furniture,Bookcases,PROD-1543,Foot Bookcases,2244.58,5,0.15,386.69,180.76
+DN-200070,2025-03-06,2025-03-07,CUST-1755,Shaun Lane,Home Office,India,East,South Carolina,Jennifermouth,84904,Furniture,Tables,PROD-6331,By Tables,474.64,2,0.15,24.87,59.59
+DN-200071,2024-04-17,2024-04-22,CUST-1390,Tony Huerta,Consumer,India,East,Tennessee,Port Sean,36316,Furniture,Tables,PROD-5020,Often Tables,2538.56,7,0.1,536.01,106.77
+DN-200072,2025-01-09,2025-01-19,CUST-1493,Curtis Daniels,Consumer,India,South,Texas,South Charleneside,51202,Technology,Accessories,PROD-9581,Action Accessories,4940.75,19,0.2,621.05,180.4
+DN-200073,2024-09-29,2024-10-11,CUST-1161,Craig Christensen,Consumer,India,East,South Carolina,West Michelechester,29854,Office Supplies,Labels,PROD-6312,Local Labels,532.03,12,0.05,83.39,18.28
+DN-200074,2025-10-02,2025-10-11,CUST-1322,John Santos,Corporate,India,East,Arizona,North Andrewland,78142,Office Supplies,Paper,PROD-5467,Management Paper,1660.18,17,0.2,68.69,33.15
+DN-200075,2024-10-25,2024-11-06,CUST-1334,Emma Green,Corporate,India,North,Arizona,Christopherside,60071,Office Supplies,Paper,PROD-8859,Until Paper,2298.0,12,0.15,416.3,185.83
+DN-200076,2025-07-20,2025-08-02,CUST-1058,Deborah Gentry,Consumer,India,North,Wisconsin,Stouttown,06061,Technology,Accessories,PROD-5127,Sell Accessories,3930.55,19,0.1,432.69,189.04
+DN-200077,2025-09-24,2025-09-30,CUST-1413,James Hall,Corporate,India,West,Virginia,Port Gregoryshire,46888,Technology,Accessories,PROD-9718,New Accessories,2562.33,1,0.05,243.48,52.02
+DN-200078,2024-04-20,2024-04-22,CUST-1190,Katie Thomas,Corporate,India,North,California,South Matthew,78592,Furniture,Bookcases,PROD-5353,Cold Bookcases,3587.56,7,0.1,204.56,118.53
+DN-200079,2025-09-22,2025-09-24,CUST-1075,Jesse Robles,Consumer,India,South,Michigan,North Jamesburgh,51262,Technology,Accessories,PROD-1357,Agent Accessories,2972.28,16,0.1,251.42,48.07
+DN-200080,2025-04-24,2025-05-08,CUST-1241,Michael White,Corporate,India,West,Nevada,Barkerport,16180,Technology,Accessories,PROD-9920,Effort Accessories,4567.48,7,0.15,757.7,164.67
+DN-200081,2024-08-24,2024-08-31,CUST-1207,Michael Horton,Consumer,India,West,New York,Lake Erica,50615,Technology,Accessories,PROD-2251,Size Accessories,2048.53,17,0.2,273.55,17.62
+DN-200082,2025-03-19,2025-03-20,CUST-1195,Shirley Clarke,Corporate,India,North,Missouri,Clarkeberg,37862,Technology,Phones,PROD-5958,Cold Phones,2586.84,11,0.2,370.46,198.82
+DN-200083,2024-09-20,2024-09-29,CUST-1422,Jonathan Armstrong,Home Office,India,West,Delaware,North Jennaville,96219,Technology,Copiers,PROD-6042,Should Copiers,2289.99,5,0.2,254.35,36.66
+DN-200084,2024-05-20,2024-05-25,CUST-1652,Donna Burton,Consumer,India,West,Connecticut,Kevinmouth,29731,Technology,Copiers,PROD-1593,Group Copiers,1873.4,13,0.1,400.11,180.11
+DN-200085,2025-10-21,2025-10-22,CUST-1093,Roberto Ortiz,Consumer,India,North,Texas,Port Michaelview,01010,Office Supplies,Paper,PROD-8608,Meeting Paper,1396.19,12,0.15,241.78,83.81
+DN-200086,2024-04-03,2024-04-11,CUST-1364,Mr. Christopher Allen,Consumer,India,West,Minnesota,Mooreland,58773,Furniture,Chairs,PROD-3819,Together Chairs,4079.56,12,0.05,650.77,64.56
+DN-200087,2025-01-31,2025-02-05,CUST-1527,Jenna Smith,Corporate,India,West,New Jersey,East Spencertown,36782,Technology,Accessories,PROD-8102,Study Accessories,1712.72,16,0.05,314.18,103.36
+DN-200088,2025-01-20,2025-02-01,CUST-1436,Krystal Johnson,Consumer,India,North,North Dakota,Davidsonmouth,74617,Furniture,Chairs,PROD-3451,Director Chairs,1184.68,1,0.0,119.23,101.16
+DN-200089,2024-03-16,2024-03-23,CUST-1666,Austin Reid,Home Office,India,South,Vermont,Courtneychester,78488,Furniture,Chairs,PROD-8007,Range Chairs,3078.87,2,0.2,230.68,90.16
+DN-200090,2024-01-23,2024-02-03,CUST-1106,Ruth Lawrence,Home Office,India,West,New York,Perrytown,79174,Technology,Copiers,PROD-2943,Soon Copiers,4975.87,9,0.05,689.88,160.72
+DN-200091,2024-01-23,2024-02-05,CUST-1220,Isaac Rush,Home Office,India,North,Rhode Island,Duanemouth,00876,Office Supplies,Binders,PROD-8328,Quality Binders,1506.53,17,0.15,295.83,32.07
+DN-200092,2025-04-09,2025-04-11,CUST-1153,Natalie Rios,Corporate,India,South,Montana,Lake Kaitlinview,85363,Furniture,Bookcases,PROD-5220,Response Bookcases,2112.19,18,0.1,425.41,130.4
+DN-200093,2025-06-15,2025-06-19,CUST-1778,Brooke Wallace,Home Office,India,East,Vermont,Makaylaside,07336,Office Supplies,Binders,PROD-1140,Rate Binders,3800.99,12,0.1,209.66,128.84
+DN-200094,2024-10-08,2024-10-21,CUST-1104,Amanda Palmer,Consumer,India,East,Louisiana,East Carolyn,98044,Office Supplies,Labels,PROD-5036,Also Labels,2087.63,5,0.1,167.34,116.56
+DN-200095,2025-08-09,2025-08-10,CUST-1546,Kristina Wood,Home Office,India,South,Nebraska,Frankland,24494,Office Supplies,Paper,PROD-5584,Cold Paper,2426.73,10,0.1,323.82,104.76
+DN-200096,2025-08-10,2025-08-18,CUST-1248,Samuel Schultz,Corporate,India,South,Washington,Dorseyburgh,22511,Technology,Phones,PROD-8391,Process Phones,2697.08,2,0.2,248.57,141.12
+DN-200097,2025-09-26,2025-10-09,CUST-1219,Stephen Baker,Corporate,India,West,Ohio,South Brookeburgh,30473,Office Supplies,Paper,PROD-2939,Night Paper,683.22,5,0.1,58.42,130.7
+DN-200098,2025-11-24,2025-11-25,CUST-1577,Vincent Duncan,Consumer,India,North,Maine,Lake Nicole,27932,Furniture,Bookcases,PROD-4267,Shoulder Bookcases,2539.93,10,0.15,249.42,157.02
+DN-200099,2024-10-13,2024-10-27,CUST-1631,Roy Parker,Consumer,India,North,Ohio,South Cynthia,76266,Technology,Phones,PROD-5590,Blue Phones,3419.42,11,0.1,523.87,108.5
+DN-200100,2023-12-29,2023-12-31,CUST-1338,Shannon Harmon,Corporate,India,South,West Virginia,South Phillipmouth,48366,Furniture,Tables,PROD-3347,Benefit Tables,3421.95,2,0.1,201.65,147.74
+DN-200101,2024-03-20,2024-03-25,CUST-1325,John Mckinney,Consumer,India,East,Nevada,South Jenniferland,23870,Technology,Phones,PROD-6927,Body Phones,204.29,5,0.15,21.6,146.81
+DN-200102,2025-11-12,2025-11-16,CUST-1097,Stephanie Bell,Home Office,India,East,West Virginia,Gillespieside,94875,Office Supplies,Binders,PROD-9441,Food Binders,4446.55,4,0.1,939.11,160.29
+DN-200103,2024-04-12,2024-04-22,CUST-1278,Gloria Solis,Corporate,India,North,South Dakota,Port Stephanie,16204,Technology,Copiers,PROD-9646,Special Copiers,2404.15,14,0.2,455.4,67.21
+DN-200104,2024-07-17,2024-07-28,CUST-1310,Tracy Roberts,Home Office,India,South,Alabama,Coxfurt,87170,Furniture,Bookcases,PROD-9331,Send Bookcases,593.85,8,0.05,129.44,62.15
+DN-200105,2023-12-26,2023-12-31,CUST-1552,Melinda Lucero,Corporate,India,East,Wisconsin,Rossmouth,93779,Office Supplies,Binders,PROD-7607,Toward Binders,3558.92,12,0.0,643.75,113.4
+DN-200106,2025-06-15,2025-06-24,CUST-1741,Kathleen Huang,Home Office,India,North,Iowa,Johnberg,47982,Technology,Accessories,PROD-8298,Their Accessories,3427.94,5,0.0,797.66,36.97
+DN-200107,2024-07-14,2024-07-22,CUST-1786,Justin Jones,Corporate,India,East,Rhode Island,Taylorview,44996,Office Supplies,Binders,PROD-3549,Trouble Binders,4253.09,13,0.15,474.04,195.57
+DN-200108,2024-05-02,2024-05-07,CUST-1303,Joshua Ward,Home Office,India,North,Rhode Island,South Lynn,96424,Technology,Phones,PROD-3172,Family Phones,1928.56,18,0.0,273.67,158.05
+DN-200109,2025-08-09,2025-08-20,CUST-1433,Jeremy Forbes,Corporate,India,East,North Carolina,Lutzhaven,15684,Office Supplies,Paper,PROD-8569,That Paper,313.71,16,0.0,56.22,142.5
+DN-200110,2024-01-18,2024-02-01,CUST-1114,Frederick Parker,Home Office,India,South,Alabama,South Tina,20313,Technology,Copiers,PROD-6837,Off Copiers,2777.59,19,0.1,526.01,165.74
+DN-200111,2024-08-13,2024-08-26,CUST-1637,Brandon Griffith,Consumer,India,North,Missouri,Lake Matthewborough,40560,Technology,Accessories,PROD-3599,Up Accessories,626.2,2,0.1,75.79,148.18
+DN-200112,2024-08-21,2024-09-01,CUST-1641,Christina Kelly,Consumer,India,West,Louisiana,New Luisstad,62069,Office Supplies,Paper,PROD-6877,Number Paper,1504.96,11,0.15,268.17,55.23
+DN-200113,2025-08-21,2025-08-30,CUST-1148,Shelby Dickerson,Consumer,India,East,Minnesota,East Matthewfort,85569,Technology,Phones,PROD-9405,Alone Phones,902.39,16,0.1,163.64,33.08
+DN-200114,2025-07-24,2025-07-25,CUST-1492,Christopher Rocha,Consumer,India,West,Vermont,North Margaretstad,16080,Technology,Phones,PROD-7508,Work Phones,3597.13,4,0.05,400.24,194.28
+DN-200115,2025-10-08,2025-10-12,CUST-1694,Laura Schneider,Corporate,India,West,New Jersey,West Raymond,95465,Office Supplies,Paper,PROD-4174,Class Paper,2188.36,13,0.2,129.69,102.77
+DN-200116,2024-09-03,2024-09-17,CUST-1129,Andrew Hodges,Consumer,India,North,Tennessee,Katrinachester,85746,Office Supplies,Paper,PROD-2785,Interview Paper,4005.1,3,0.05,539.37,81.63
+DN-200117,2025-05-03,2025-05-16,CUST-1296,Rachel Hicks,Consumer,India,South,North Carolina,Mathisside,52075,Technology,Phones,PROD-5171,Value Phones,143.0,13,0.05,21.4,84.25
+DN-200118,2023-12-11,2023-12-20,CUST-1256,Allison Holmes,Corporate,India,South,Pennsylvania,North Nicolas,19340,Technology,Phones,PROD-6611,Seek Phones,3328.9,3,0.2,631.39,192.46
+DN-200119,2024-06-02,2024-06-09,CUST-1600,Dustin Smith,Consumer,India,South,Hawaii,Noahton,77598,Office Supplies,Binders,PROD-1662,Film Binders,4682.12,7,0.2,704.65,134.18
+DN-200120,2025-06-07,2025-06-09,CUST-1254,Larry Lambert,Corporate,India,West,North Carolina,Susanfurt,31458,Furniture,Bookcases,PROD-1792,Deal Bookcases,1965.59,18,0.0,350.44,101.0
+DN-200121,2025-05-19,2025-05-23,CUST-1797,William Sheppard,Consumer,India,North,Nevada,Sharpchester,50742,Office Supplies,Paper,PROD-5555,Actually Paper,3628.54,6,0.2,222.47,116.72
+DN-200122,2024-10-26,2024-11-08,CUST-1548,Andrew Gray,Home Office,India,West,Montana,Rebeccaside,01906,Technology,Accessories,PROD-3746,Series Accessories,3509.47,13,0.05,497.03,62.9
+DN-200123,2024-05-09,2024-05-14,CUST-1581,Michael Dean,Corporate,India,South,Missouri,East Rebecca,93523,Technology,Copiers,PROD-2370,Room Copiers,3668.64,11,0.05,354.42,57.93
+DN-200124,2025-01-02,2025-01-07,CUST-1580,David Gregory,Corporate,India,North,Washington,West Michael,94123,Furniture,Chairs,PROD-5140,Radio Chairs,1168.28,3,0.2,147.21,47.7
+DN-200125,2025-02-17,2025-03-01,CUST-1246,Kristen Phillips,Home Office,India,South,Oklahoma,Hallview,54635,Technology,Accessories,PROD-7411,Country Accessories,3572.06,3,0.0,287.97,136.79
+DN-200126,2024-01-05,2024-01-17,CUST-1416,Whitney Ortega,Corporate,India,West,Texas,Samanthatown,17585,Technology,Phones,PROD-3116,Power Phones,3379.81,18,0.0,795.92,171.48
+DN-200127,2024-04-26,2024-05-01,CUST-1208,Bradley Perry,Home Office,India,West,Idaho,North Jonathan,13142,Office Supplies,Labels,PROD-3921,Suffer Labels,1164.24,5,0.1,155.52,65.44
+DN-200128,2025-05-15,2025-05-29,CUST-1307,Maria Smith,Consumer,India,West,Oregon,Bryanhaven,68736,Furniture,Tables,PROD-2688,Seem Tables,3095.17,15,0.1,483.79,19.89
+DN-200129,2024-10-24,2024-10-27,CUST-1136,Christy Rivera,Home Office,India,North,Delaware,Port Ashleyville,96659,Furniture,Tables,PROD-5028,Rather Tables,3736.11,17,0.2,386.66,183.31
+DN-200130,2025-11-29,2025-12-03,CUST-1394,Andrew Foster,Home Office,India,South,Louisiana,Port Nicolasville,83788,Technology,Copiers,PROD-5171,Theory Copiers,3639.09,4,0.05,854.71,116.92
+DN-200131,2025-10-14,2025-10-22,CUST-1559,Tyrone Neal,Home Office,India,South,Minnesota,Mitchellberg,24323,Office Supplies,Binders,PROD-3748,Including Binders,3374.28,18,0.2,260.83,87.98
+DN-200132,2024-09-11,2024-09-24,CUST-1678,Jeremy Payne,Corporate,India,West,Vermont,New Shane,06784,Office Supplies,Paper,PROD-2601,Section Paper,3362.96,5,0.05,517.25,96.25
+DN-200133,2024-01-20,2024-01-28,CUST-1220,Stephanie Wheeler,Corporate,India,East,Maine,Marvinchester,28001,Furniture,Chairs,PROD-2263,Author Chairs,3406.68,2,0.15,627.65,45.87
+DN-200134,2024-05-31,2024-06-10,CUST-1515,Tyler Moore,Consumer,India,West,Alabama,Lambertchester,17714,Technology,Accessories,PROD-4228,Eye Accessories,1201.96,19,0.0,142.08,19.84
+DN-200135,2024-01-20,2024-02-03,CUST-1626,Jessica Castro,Consumer,India,South,Oklahoma,Moraleston,67788,Office Supplies,Paper,PROD-1705,Attention Paper,2937.45,3,0.2,303.76,198.68
+DN-200136,2025-05-13,2025-05-27,CUST-1587,Brian Miller,Home Office,India,East,North Carolina,East Linda,90185,Office Supplies,Paper,PROD-6770,Decade Paper,2379.61,2,0.2,455.99,175.64
+DN-200137,2023-12-23,2023-12-30,CUST-1312,Vanessa Ibarra,Home Office,India,East,Vermont,Smithstad,57030,Furniture,Bookcases,PROD-5551,Reveal Bookcases,376.04,20,0.1,45.02,199.76
+DN-200138,2023-12-30,2024-01-09,CUST-1596,William Rodriguez,Consumer,India,North,Iowa,South Erica,95839,Technology,Copiers,PROD-1235,Enjoy Copiers,549.57,11,0.1,117.01,152.55
+DN-200139,2024-01-10,2024-01-21,CUST-1380,Christopher Middleton,Home Office,India,North,North Carolina,West Sharonton,73273,Office Supplies,Labels,PROD-2372,Against Labels,4243.35,15,0.1,572.91,163.97
+DN-200140,2023-12-09,2023-12-12,CUST-1333,Daniel Anderson,Corporate,India,South,Mississippi,North Amber,52724,Furniture,Bookcases,PROD-3428,Much Bookcases,2968.44,13,0.1,596.72,89.96
+DN-200141,2024-12-08,2024-12-14,CUST-1267,Angela Bentley,Home Office,India,East,Missouri,South Robert,15641,Furniture,Bookcases,PROD-2039,Style Bookcases,3849.37,8,0.1,696.07,85.44
+DN-200142,2024-09-21,2024-10-01,CUST-1634,Kristie Jackson,Consumer,India,North,Wyoming,South Bethany,85767,Technology,Phones,PROD-5379,Painting Phones,2098.3,5,0.1,302.47,131.81
+DN-200143,2024-08-02,2024-08-06,CUST-1102,Susan Irwin,Corporate,India,West,Missouri,Ericaside,44296,Furniture,Bookcases,PROD-9391,Place Bookcases,1541.55,7,0.2,80.19,69.94
+DN-200144,2024-10-04,2024-10-18,CUST-1529,Jasmine Casey,Consumer,India,North,South Carolina,New Bryan,47814,Office Supplies,Paper,PROD-1610,Its Paper,192.11,11,0.15,32.65,178.51
+DN-200145,2024-01-16,2024-01-28,CUST-1603,James Miller,Home Office,India,West,New Jersey,Victorside,88311,Furniture,Chairs,PROD-4814,Firm Chairs,618.07,5,0.2,74.79,147.09
+DN-200146,2025-03-19,2025-03-23,CUST-1057,Kimberly Wood,Corporate,India,West,Vermont,North Alexis,51348,Office Supplies,Labels,PROD-6811,National Labels,1137.86,1,0.0,280.29,16.13
+DN-200147,2024-08-21,2024-08-30,CUST-1041,Krystal Garcia,Consumer,India,South,Kentucky,East Shane,20683,Furniture,Bookcases,PROD-3839,Note Bookcases,223.77,17,0.05,19.53,64.87
+DN-200148,2025-04-21,2025-04-30,CUST-1381,Jennifer Mendoza,Corporate,India,West,South Dakota,New Sara,72568,Technology,Phones,PROD-4198,Reflect Phones,2991.88,7,0.2,261.83,187.26
+DN-200149,2025-02-14,2025-02-24,CUST-1486,Brandon Young,Corporate,India,North,Vermont,Barnettborough,88926,Office Supplies,Binders,PROD-2716,Who Binders,3312.83,19,0.2,637.23,92.17
+DN-200150,2025-11-29,2025-12-09,CUST-1352,Scott Duncan,Corporate,India,North,New Hampshire,New Thomas,76151,Technology,Accessories,PROD-4199,Section Accessories,3523.04,16,0.2,458.62,114.57
+DN-200151,2025-05-02,2025-05-16,CUST-1490,Nicole Moore,Home Office,India,West,Virginia,Jamesport,11281,Technology,Accessories,PROD-3709,Baby Accessories,4168.79,17,0.1,610.4,163.08
+DN-200152,2025-08-18,2025-08-27,CUST-1266,Kevin Cox,Corporate,India,East,California,Elizabethland,07345,Furniture,Bookcases,PROD-1751,But Bookcases,3920.48,15,0.1,340.24,94.39
+DN-200153,2025-11-21,2025-11-29,CUST-1344,Lynn Fowler,Home Office,India,South,Nebraska,West Megan,57398,Office Supplies,Paper,PROD-1888,Sound Paper,3227.64,12,0.0,326.51,112.81
+DN-200154,2024-01-30,2024-02-04,CUST-1388,Christina Smith,Consumer,India,East,Massachusetts,North Christopher,68756,Office Supplies,Paper,PROD-1814,Especially Paper,1082.39,3,0.1,72.06,197.92
+DN-200155,2025-09-26,2025-09-28,CUST-1132,Jennifer Orozco,Home Office,India,East,Vermont,Claymouth,70936,Office Supplies,Labels,PROD-6583,Again Labels,1201.23,6,0.2,192.17,131.75
+DN-200156,2024-10-10,2024-10-15,CUST-1388,Matthew Sharp,Corporate,India,West,Nevada,Moralesview,23737,Furniture,Chairs,PROD-7679,Picture Chairs,4690.65,20,0.0,813.86,129.65
+DN-200157,2024-08-11,2024-08-23,CUST-1405,Jesse Mclaughlin,Corporate,India,South,Iowa,Lake Markmouth,55978,Technology,Phones,PROD-5902,Cup Phones,3731.88,12,0.0,718.51,140.61
+DN-200158,2025-03-04,2025-03-12,CUST-1175,Patricia Ruiz,Home Office,India,South,Idaho,West Brenda,40227,Furniture,Tables,PROD-8159,Low Tables,2791.78,17,0.15,269.38,124.71
+DN-200159,2025-07-25,2025-08-05,CUST-1300,Linda Everett,Home Office,India,East,Nevada,South Leahberg,58148,Office Supplies,Binders,PROD-6090,Win Binders,3773.66,16,0.0,566.92,175.34
+DN-200160,2025-09-24,2025-10-06,CUST-1272,Cynthia Hernandez,Corporate,India,East,Maryland,Port Stephanie,12729,Furniture,Chairs,PROD-2679,Authority Chairs,3004.75,17,0.2,198.58,65.49
+DN-200161,2024-01-24,2024-01-26,CUST-1224,Shane Smith,Consumer,India,North,Montana,Lake Melissa,47774,Office Supplies,Labels,PROD-1344,Up Labels,377.52,1,0.0,59.49,73.22
+DN-200162,2023-12-25,2024-01-04,CUST-1010,Betty Fry,Home Office,India,South,Vermont,New Brianville,06245,Office Supplies,Binders,PROD-5362,Particular Binders,1512.05,18,0.2,121.3,54.37
+DN-200163,2024-07-08,2024-07-15,CUST-1062,Kevin Charles,Consumer,India,West,Alabama,South Margaretchester,79138,Furniture,Tables,PROD-6352,Body Tables,2063.46,1,0.2,143.63,131.63
+DN-200164,2024-06-12,2024-06-16,CUST-1231,Alex Meadows,Consumer,India,East,South Dakota,Thomasport,97536,Furniture,Chairs,PROD-6142,Speak Chairs,4396.36,5,0.0,952.23,38.51
+DN-200165,2024-01-19,2024-01-31,CUST-1294,Adam Carr,Corporate,India,North,Nevada,Lake James,64602,Technology,Phones,PROD-8250,Hear Phones,1041.14,8,0.05,73.03,48.45
+DN-200166,2024-04-02,2024-04-04,CUST-1761,Mary King,Consumer,India,East,Louisiana,Bakermouth,55875,Technology,Accessories,PROD-9637,Soon Accessories,2143.08,8,0.0,417.44,155.34
+DN-200167,2024-11-03,2024-11-09,CUST-1366,Cameron Lewis,Corporate,India,West,Maryland,Chadhaven,36069,Technology,Accessories,PROD-2464,Station Accessories,2159.16,8,0.15,413.81,183.06
+DN-200168,2025-08-16,2025-08-27,CUST-1117,Natalie Cameron,Consumer,India,North,Iowa,Lake Elizabeth,40989,Office Supplies,Paper,PROD-9720,Size Paper,1553.87,11,0.1,184.39,79.23
+DN-200169,2024-10-24,2024-10-31,CUST-1483,Amber Rodriguez,Home Office,India,North,Rhode Island,Mcleanhaven,50599,Office Supplies,Binders,PROD-5954,Fire Binders,881.68,19,0.05,187.89,145.17
+DN-200170,2024-05-07,2024-05-10,CUST-1469,Taylor Thomas,Home Office,India,South,Ohio,Lake Brandi,20054,Furniture,Chairs,PROD-2305,Hear Chairs,4072.64,9,0.05,468.89,69.89
+DN-200171,2024-09-14,2024-09-28,CUST-1485,Gregory Roberts,Corporate,India,North,Vermont,Johnsonshire,98051,Office Supplies,Binders,PROD-6787,Even Binders,4437.42,4,0.05,787.9,23.15
+DN-200172,2024-06-14,2024-06-22,CUST-1548,Kelsey Atkins,Consumer,India,North,Washington,New Veronica,77021,Technology,Phones,PROD-6832,Here Phones,3690.11,12,0.2,699.29,77.51
+DN-200173,2025-05-04,2025-05-15,CUST-1682,Robert Moore,Corporate,India,East,Mississippi,Lake Robertostad,37781,Technology,Phones,PROD-4025,Establish Phones,4745.38,2,0.1,969.7,145.2
+DN-200174,2024-07-08,2024-07-09,CUST-1253,Meghan Fitzgerald,Corporate,India,East,Pennsylvania,Simpsonbury,22194,Technology,Accessories,PROD-5003,Effect Accessories,1830.71,2,0.05,414.56,142.57
+DN-200175,2023-12-12,2023-12-16,CUST-1100,Latoya Steele,Consumer,India,South,Kansas,New Logan,51748,Office Supplies,Labels,PROD-5366,Son Labels,747.26,8,0.0,83.91,107.03
+DN-200176,2025-06-10,2025-06-20,CUST-1555,Michael Bryan,Corporate,India,West,New York,Wolfebury,27369,Technology,Copiers,PROD-8782,Pick Copiers,955.26,12,0.05,123.98,24.09
+DN-200177,2024-07-03,2024-07-07,CUST-1782,Randy Hernandez,Consumer,India,South,North Dakota,West Carla,99555,Furniture,Chairs,PROD-3680,Thus Chairs,2454.3,6,0.0,507.23,25.67
+DN-200178,2024-08-05,2024-08-16,CUST-1713,Brad Proctor,Consumer,India,North,California,Port Lisaberg,69321,Office Supplies,Labels,PROD-4216,Popular Labels,3028.0,6,0.2,456.09,168.76
+DN-200179,2025-11-28,2025-11-29,CUST-1223,Elizabeth Yoder,Corporate,India,West,Nebraska,West Josefort,00764,Technology,Phones,PROD-1858,Religious Phones,4273.69,16,0.2,409.93,102.76
+DN-200180,2025-05-12,2025-05-18,CUST-1681,James Martin,Home Office,India,East,California,Kennethfort,15302,Technology,Accessories,PROD-2467,Trouble Accessories,2430.55,14,0.0,248.92,198.33
+DN-200181,2025-09-27,2025-10-11,CUST-1331,Samantha Kaufman,Consumer,India,South,North Dakota,Lake Jasontown,08726,Office Supplies,Binders,PROD-6129,Else Binders,1349.37,9,0.1,291.98,89.03
+DN-200182,2023-12-18,2023-12-23,CUST-1167,Shannon Hoover,Home Office,India,East,Connecticut,North Peter,48466,Furniture,Chairs,PROD-8068,Significant Chairs,2181.57,20,0.05,218.99,155.95
+DN-200183,2025-07-07,2025-07-15,CUST-1590,Devin Crawford,Corporate,India,East,West Virginia,Amyside,31959,Technology,Phones,PROD-6286,Window Phones,756.94,4,0.15,78.09,151.45
+DN-200184,2025-11-18,2025-12-02,CUST-1197,William Garcia,Corporate,India,West,Nevada,Mahoneyton,91094,Furniture,Tables,PROD-4979,Bad Tables,236.89,8,0.0,46.96,17.32
+DN-200185,2025-05-08,2025-05-16,CUST-1584,Meghan Castillo,Corporate,India,East,Wyoming,Wilsonberg,43777,Technology,Phones,PROD-9145,Customer Phones,2018.48,13,0.2,314.71,167.84
+DN-200186,2025-03-11,2025-03-14,CUST-1608,Nancy Murray,Home Office,India,East,Ohio,South Daniel,11719,Furniture,Bookcases,PROD-7034,Thing Bookcases,4116.96,15,0.05,733.48,135.84
+DN-200187,2024-10-11,2024-10-25,CUST-1091,Hannah Key,Corporate,India,East,South Dakota,Jamesstad,21224,Furniture,Chairs,PROD-3206,Ago Chairs,2238.92,2,0.1,329.39,194.27
+DN-200188,2024-05-31,2024-06-10,CUST-1503,James Mitchell,Corporate,India,North,Wisconsin,Port Calvin,54814,Technology,Phones,PROD-1973,Claim Phones,2248.33,6,0.2,164.89,86.06
+DN-200189,2025-03-27,2025-03-29,CUST-1323,Robert Black,Corporate,India,South,New Mexico,East Juliashire,50629,Furniture,Tables,PROD-3156,Try Tables,943.37,20,0.2,84.25,115.33
+DN-200190,2025-02-15,2025-02-23,CUST-1469,Amanda Griffin,Home Office,India,East,Hawaii,Butlerberg,28073,Furniture,Bookcases,PROD-9311,Force Bookcases,4778.09,19,0.05,483.46,39.37
+DN-200191,2023-12-12,2023-12-26,CUST-1349,Brendan Beltran,Consumer,India,West,Oregon,Dustinmouth,44249,Office Supplies,Labels,PROD-9401,Officer Labels,3686.27,20,0.15,438.29,111.31
+DN-200192,2024-12-12,2024-12-26,CUST-1212,Cassandra Mendez,Consumer,India,North,Utah,South Mallory,87833,Technology,Phones,PROD-2594,Hand Phones,2714.3,5,0.15,298.62,100.26
+DN-200193,2025-05-23,2025-06-06,CUST-1608,Christina Leonard,Consumer,India,South,New Jersey,Jackborough,19287,Technology,Accessories,PROD-9000,Early Accessories,1979.19,12,0.05,410.6,61.92
+DN-200194,2024-01-03,2024-01-12,CUST-1063,Larry Henderson,Home Office,India,North,Nebraska,West Jaredborough,79897,Technology,Phones,PROD-8301,Not Phones,4256.42,15,0.1,872.54,29.31
+DN-200195,2024-01-30,2024-02-11,CUST-1480,Erika Chavez,Corporate,India,West,Idaho,Stoneville,74292,Office Supplies,Paper,PROD-9314,Eye Paper,525.34,13,0.2,93.79,177.85
+DN-200196,2025-08-25,2025-09-06,CUST-1490,Philip Patterson,Home Office,India,South,Kentucky,Andreachester,56222,Office Supplies,Binders,PROD-6733,Of Binders,4857.68,20,0.05,438.38,164.09
+DN-200197,2024-07-14,2024-07-22,CUST-1666,Thomas Taylor,Consumer,India,North,Ohio,Garnerberg,44166,Technology,Phones,PROD-7966,When Phones,310.29,5,0.1,45.25,188.15
+DN-200198,2025-01-16,2025-01-17,CUST-1397,Robert Benson,Corporate,India,West,Indiana,Lake Joshua,38880,Office Supplies,Labels,PROD-5965,Suggest Labels,3235.62,13,0.1,640.19,65.03
+DN-200199,2024-03-17,2024-03-25,CUST-1185,Jason Fernandez,Corporate,India,South,Wyoming,Erinfurt,77641,Office Supplies,Binders,PROD-9816,Her Binders,660.76,11,0.1,148.04,103.91
+DN-200200,2025-10-29,2025-11-07,CUST-1651,Miguel Meyers,Corporate,India,East,Georgia,South Christopher,03325,Technology,Copiers,PROD-8579,Follow Copiers,1650.25,13,0.2,305.67,41.56
+DN-200201,2025-06-07,2025-06-11,CUST-1609,Kayla Jordan,Consumer,India,North,Massachusetts,Justinborough,72130,Office Supplies,Labels,PROD-2008,Move Labels,1674.99,1,0.1,183.77,124.05
+DN-200202,2025-10-12,2025-10-26,CUST-1419,Monica Wilson,Consumer,India,East,Connecticut,New Dianafurt,98266,Furniture,Tables,PROD-7511,Next Tables,4977.56,13,0.05,244.36,133.75
+DN-200203,2024-11-28,2024-12-08,CUST-1799,Andrew Johnson,Home Office,India,South,Alabama,New Crystalport,60378,Furniture,Chairs,PROD-6247,Training Chairs,1954.22,10,0.0,267.32,163.58
+DN-200204,2024-03-10,2024-03-23,CUST-1418,Erin Olson,Consumer,India,North,Minnesota,Lopezburgh,82913,Technology,Copiers,PROD-3939,Much Copiers,3779.67,5,0.15,441.43,113.02
+DN-200205,2025-09-19,2025-10-01,CUST-1536,Felicia Thomas,Corporate,India,South,Alabama,West John,55814,Furniture,Chairs,PROD-3699,Course Chairs,4851.66,6,0.05,340.92,121.14
+DN-200206,2024-04-17,2024-04-24,CUST-1138,Elizabeth Henderson,Corporate,India,East,New Jersey,Holmesshire,77031,Technology,Phones,PROD-1339,Down Phones,1825.2,6,0.05,168.2,104.42
+DN-200207,2025-04-19,2025-04-20,CUST-1668,Beverly Henderson,Consumer,India,South,Maine,Lopezbury,91415,Technology,Accessories,PROD-3339,End Accessories,1084.75,5,0.1,223.3,76.22
+DN-200208,2024-02-10,2024-02-17,CUST-1487,Ashley Murphy,Consumer,India,West,New York,North Shawn,40583,Furniture,Bookcases,PROD-4946,Also Bookcases,1070.38,1,0.1,56.29,165.74
+DN-200209,2024-06-16,2024-06-18,CUST-1109,Jeffrey Palmer,Consumer,India,West,Rhode Island,Vanessabury,73918,Office Supplies,Binders,PROD-8297,Analysis Binders,3607.22,19,0.2,554.07,101.75
+DN-200210,2024-09-18,2024-09-21,CUST-1442,Jennifer Johnson,Corporate,India,East,Delaware,Melissaside,75159,Office Supplies,Paper,PROD-8146,Fear Paper,1871.83,18,0.05,158.49,37.52
+DN-200211,2024-08-07,2024-08-08,CUST-1247,Maria Le,Home Office,India,West,North Dakota,South Melindatown,38397,Office Supplies,Labels,PROD-8221,Spend Labels,2860.38,2,0.05,578.84,165.59
+DN-200212,2023-12-13,2023-12-14,CUST-1441,Clinton Mercado,Corporate,India,West,Pennsylvania,New Kyle,09922,Furniture,Chairs,PROD-7133,Resource Chairs,4533.55,11,0.2,723.54,106.2
+DN-200213,2024-04-16,2024-04-28,CUST-1536,Lisa Cruz,Corporate,India,North,Hawaii,Howardside,92310,Office Supplies,Binders,PROD-5021,Responsibility Binders,3196.58,4,0.15,652.56,162.99
+DN-200214,2024-12-14,2024-12-17,CUST-1155,John Johnson,Corporate,India,North,Minnesota,Anthonyburgh,04969,Office Supplies,Labels,PROD-1438,Wear Labels,2441.25,19,0.15,141.87,113.38
+DN-200215,2025-05-02,2025-05-04,CUST-1132,Jamie Ross,Home Office,India,West,Colorado,Lake David,46590,Technology,Copiers,PROD-9927,School Copiers,4759.98,8,0.2,479.7,168.18
+DN-200216,2024-10-25,2024-11-02,CUST-1120,Emma Jensen,Consumer,India,South,Wisconsin,Michaelmouth,11592,Technology,Copiers,PROD-7050,Head Copiers,566.56,12,0.0,128.39,47.22
+DN-200217,2025-11-11,2025-11-22,CUST-1606,James Mccall,Consumer,India,North,North Dakota,Lake Seanfurt,30804,Technology,Accessories,PROD-4841,Degree Accessories,502.73,16,0.2,25.08,91.51
+DN-200218,2024-10-06,2024-10-13,CUST-1644,Charles Leblanc,Consumer,India,North,Nebraska,South Angela,36010,Office Supplies,Labels,PROD-8837,Themselves Labels,2217.54,9,0.1,408.93,190.34
+DN-200219,2025-03-02,2025-03-11,CUST-1057,Yesenia Mercado,Corporate,India,South,Georgia,Lake Kimberlyfurt,14392,Technology,Copiers,PROD-8175,Its Copiers,2304.94,19,0.2,159.54,106.89
+DN-200220,2025-10-10,2025-10-17,CUST-1778,Linda Tucker,Home Office,India,West,Arkansas,Fletcherbury,74815,Technology,Copiers,PROD-7527,Art Copiers,2413.15,8,0.1,116.02,198.7
+DN-200221,2025-04-24,2025-05-08,CUST-1119,Charles Robles,Corporate,India,East,Louisiana,Angelahaven,61368,Office Supplies,Labels,PROD-5964,Course Labels,735.77,17,0.05,174.57,171.67
+DN-200222,2025-03-06,2025-03-14,CUST-1748,William Cisneros,Home Office,India,East,Hawaii,North Kayla,71715,Technology,Accessories,PROD-3050,Television Accessories,3569.42,1,0.2,257.86,61.05
+DN-200223,2024-02-10,2024-02-23,CUST-1474,Jeff Perez,Corporate,India,North,Kansas,West Glen,84032,Technology,Accessories,PROD-9223,Morning Accessories,3472.73,19,0.15,213.74,140.2
+DN-200224,2025-08-16,2025-08-26,CUST-1653,Shane Gordon,Home Office,India,West,Wisconsin,Port Alicetown,50716,Furniture,Bookcases,PROD-9165,Check Bookcases,2672.32,19,0.0,234.08,20.55
+DN-200225,2024-04-03,2024-04-16,CUST-1044,Sierra Perez,Consumer,India,East,Nebraska,Lake Amytown,65319,Furniture,Chairs,PROD-9737,Plant Chairs,793.4,7,0.0,119.6,180.66
+DN-200226,2025-07-04,2025-07-11,CUST-1274,Emily Hendrix,Home Office,India,South,Iowa,Leeport,40939,Office Supplies,Labels,PROD-5065,Own Labels,394.3,20,0.1,21.78,198.42
+DN-200227,2025-02-20,2025-03-02,CUST-1290,Dan Sharp,Corporate,India,West,Oklahoma,West Timothy,20288,Office Supplies,Binders,PROD-4035,Finish Binders,1113.19,2,0.15,227.73,88.76
+DN-200228,2024-12-03,2024-12-12,CUST-1152,Krista Hickman,Consumer,India,South,Wisconsin,Smithbury,37584,Furniture,Chairs,PROD-6988,Seem Chairs,381.68,15,0.1,73.11,51.62
+DN-200229,2024-05-12,2024-05-24,CUST-1722,Cassidy Carrillo,Home Office,India,West,Minnesota,Emilyport,99536,Furniture,Tables,PROD-1030,Traditional Tables,2387.23,9,0.1,535.44,180.66
+DN-200230,2024-04-19,2024-05-01,CUST-1652,Stephanie Curtis,Corporate,India,North,Virginia,West Amychester,38773,Office Supplies,Paper,PROD-9770,Air Paper,4331.75,5,0.05,911.23,132.63
+DN-200231,2024-10-04,2024-10-16,CUST-1640,Amy Torres,Corporate,India,South,Washington,North Reneeview,85773,Technology,Accessories,PROD-2611,Feel Accessories,1281.73,16,0.2,75.05,104.33
+DN-200232,2025-11-28,2025-12-09,CUST-1610,Tiffany Mitchell,Home Office,India,West,Alabama,South Aaronfort,61398,Office Supplies,Labels,PROD-7911,Room Labels,4194.05,1,0.15,852.27,36.88
+DN-200233,2024-04-14,2024-04-15,CUST-1300,Donald Valdez,Corporate,India,West,New Mexico,Aprilhaven,32768,Technology,Phones,PROD-4302,Green Phones,3011.16,16,0.2,323.89,106.66
+DN-200234,2024-03-24,2024-03-30,CUST-1157,Tasha Davis,Home Office,India,East,Iowa,Powerschester,59804,Technology,Copiers,PROD-1401,Night Copiers,2829.55,4,0.1,358.65,152.55
+DN-200235,2024-09-21,2024-09-24,CUST-1087,Austin Weber,Corporate,India,West,Alaska,Samanthaside,94070,Furniture,Tables,PROD-3129,Attorney Tables,3886.95,18,0.15,490.28,169.85
+DN-200236,2024-07-31,2024-08-09,CUST-1029,Nicholas Lopez,Corporate,India,North,Maine,Christopherchester,08304,Office Supplies,Labels,PROD-2376,Thank Labels,1286.79,2,0.15,73.02,126.05
+DN-200237,2024-11-25,2024-12-08,CUST-1044,Charles Johnson,Consumer,India,North,Idaho,Bryanburgh,44713,Furniture,Bookcases,PROD-6025,Government Bookcases,1804.45,3,0.2,208.04,77.94
+DN-200238,2024-11-04,2024-11-18,CUST-1788,Brenda Carter,Consumer,India,East,New York,Justinfort,93261,Technology,Phones,PROD-6362,Perform Phones,3034.9,8,0.05,323.37,198.58
+DN-200239,2025-06-07,2025-06-13,CUST-1732,Justin Vasquez,Corporate,India,North,Michigan,East Michael,22023,Technology,Accessories,PROD-5140,Always Accessories,4373.39,8,0.05,1015.66,173.6
+DN-200240,2024-03-01,2024-03-06,CUST-1409,Jody Bartlett,Consumer,India,South,North Dakota,South Sara,04836,Furniture,Bookcases,PROD-2212,Age Bookcases,1615.17,7,0.05,88.59,51.04
+DN-200241,2024-03-30,2024-04-11,CUST-1319,Kyle Harmon,Consumer,India,East,California,Port Angelaville,36854,Technology,Copiers,PROD-8304,Writer Copiers,1715.66,3,0.0,368.29,32.77
+DN-200242,2025-03-24,2025-04-05,CUST-1570,Christina Higgins,Corporate,India,North,Michigan,Lake Michelle,51825,Technology,Phones,PROD-8506,Beat Phones,2191.86,4,0.05,110.58,68.48
+DN-200243,2025-05-20,2025-05-30,CUST-1302,James Johnson,Corporate,India,East,California,Kathyshire,03050,Office Supplies,Paper,PROD-5710,Seat Paper,285.25,1,0.15,14.18,24.61
+DN-200244,2025-03-13,2025-03-24,CUST-1312,Lauren Fleming,Consumer,India,South,Oklahoma,Port Jayberg,24425,Technology,Phones,PROD-4163,Local Phones,199.12,5,0.2,26.96,178.01
+DN-200245,2024-01-01,2024-01-09,CUST-1747,Timothy Davis,Consumer,India,South,South Carolina,Lake Allisonland,96225,Office Supplies,Binders,PROD-9718,Speak Binders,4749.78,1,0.05,350.5,13.04
+DN-200246,2024-04-24,2024-04-30,CUST-1591,Connie Sutton,Consumer,India,East,Michigan,Olsonburgh,71219,Furniture,Tables,PROD-1129,Suggest Tables,2741.74,12,0.1,610.37,83.24
+DN-200247,2025-01-22,2025-01-31,CUST-1542,Christopher Lewis,Home Office,India,West,Iowa,Bryanland,85694,Office Supplies,Binders,PROD-3948,Fly Binders,3810.81,19,0.15,248.19,127.38
+DN-200248,2025-05-27,2025-05-28,CUST-1530,Megan Hobbs,Consumer,India,East,Illinois,Port Stevenmouth,51650,Furniture,Chairs,PROD-6220,Yet Chairs,2014.64,14,0.2,233.62,105.49
+DN-200249,2024-02-10,2024-02-23,CUST-1706,Kimberly Bell,Consumer,India,South,Minnesota,Fuentesville,54238,Technology,Accessories,PROD-9944,Wish Accessories,1978.58,9,0.2,93.19,46.92
+DN-200250,2025-11-28,2025-12-05,CUST-1307,Vanessa French,Home Office,India,North,South Dakota,Ryanside,04379,Technology,Accessories,PROD-4124,Above Accessories,2702.36,18,0.05,246.4,50.08
+DN-200251,2024-05-22,2024-05-23,CUST-1674,Laura Gray,Corporate,India,East,New Hampshire,Joshuaside,43207,Furniture,Chairs,PROD-2620,Different Chairs,4201.53,2,0.2,457.19,191.58
+DN-200252,2024-07-16,2024-07-26,CUST-1480,Gina Simmons,Home Office,India,North,New Mexico,East Bryan,76351,Technology,Accessories,PROD-4669,Between Accessories,364.07,11,0.2,42.22,107.32
+DN-200253,2024-12-16,2024-12-23,CUST-1597,Jesus Wells,Consumer,India,West,Alaska,Victoriaberg,20621,Office Supplies,Paper,PROD-6830,Several Paper,1962.02,19,0.05,233.82,127.92
+DN-200254,2024-03-23,2024-03-26,CUST-1704,Amy Richardson,Home Office,India,East,Vermont,Johnport,72512,Furniture,Chairs,PROD-7872,Door Chairs,4382.75,16,0.0,1076.59,97.46
+DN-200255,2024-03-27,2024-04-07,CUST-1664,Nathan Robinson,Consumer,India,West,Kentucky,West Meghan,77240,Office Supplies,Labels,PROD-2496,Population Labels,4446.54,2,0.1,874.48,109.56
+DN-200256,2025-08-26,2025-09-09,CUST-1344,Julie Stanley,Consumer,India,South,Louisiana,Adamview,34242,Office Supplies,Labels,PROD-6105,Size Labels,3594.1,8,0.15,610.93,15.26
+DN-200257,2025-05-02,2025-05-07,CUST-1124,Michael Huynh,Corporate,India,East,Missouri,East Phyllis,75766,Furniture,Bookcases,PROD-2383,Position Bookcases,1656.84,17,0.05,147.61,150.62
+DN-200258,2024-05-28,2024-06-05,CUST-1381,Seth Reese,Corporate,India,West,New York,East Henry,82582,Technology,Accessories,PROD-2683,Serve Accessories,2835.33,19,0.0,670.79,16.47
+DN-200259,2023-12-25,2023-12-30,CUST-1038,Michael Ross,Corporate,India,East,Illinois,East Christine,08098,Furniture,Bookcases,PROD-8821,Suffer Bookcases,3108.52,11,0.0,438.13,74.95
+DN-200260,2024-07-24,2024-07-30,CUST-1753,Christopher Stephenson,Home Office,India,North,New York,Tonyside,91742,Furniture,Tables,PROD-9389,Forget Tables,1030.98,5,0.05,94.41,85.05
+DN-200261,2024-06-01,2024-06-07,CUST-1005,Hunter Marks,Corporate,India,South,Nevada,North Kennethborough,55452,Furniture,Tables,PROD-4639,Voice Tables,4084.48,9,0.2,798.11,93.2
+DN-200262,2024-01-16,2024-01-26,CUST-1733,Stephen Jones,Corporate,India,West,Alabama,Reynoldsburgh,55470,Office Supplies,Labels,PROD-7980,List Labels,1395.75,11,0.2,262.52,24.88
+DN-200263,2025-02-07,2025-02-10,CUST-1441,Robert Rogers,Consumer,India,South,Washington,Port Brian,17510,Office Supplies,Paper,PROD-8885,Prevent Paper,1463.58,12,0.15,278.69,114.78
+DN-200264,2024-09-24,2024-09-28,CUST-1368,Ronald Hanson,Home Office,India,South,Ohio,North Brandiport,79417,Office Supplies,Binders,PROD-2187,Next Binders,1353.35,13,0.05,132.16,156.3
+DN-200265,2025-07-30,2025-08-04,CUST-1503,Casey Silva,Consumer,India,South,Massachusetts,West Jenniferchester,39766,Office Supplies,Binders,PROD-4598,Task Binders,802.71,13,0.0,67.84,28.01
+DN-200266,2025-06-20,2025-07-02,CUST-1671,Kristina Sellers,Corporate,India,North,Arkansas,South Leah,30000,Furniture,Tables,PROD-1840,Read Tables,2669.96,7,0.1,406.34,31.0
+DN-200267,2024-10-27,2024-11-10,CUST-1392,Christine Edwards MD,Home Office,India,West,Arizona,Davidfurt,24162,Office Supplies,Binders,PROD-4755,Appear Binders,4096.8,15,0.2,392.96,91.2
+DN-200268,2025-12-01,2025-12-13,CUST-1764,Daniel Coffey,Corporate,India,East,Maryland,Garzaberg,12703,Furniture,Chairs,PROD-1865,Bed Chairs,1685.17,12,0.15,90.89,122.67
+DN-200269,2024-10-26,2024-11-05,CUST-1182,Vicki Smith,Consumer,India,North,Utah,New Joel,79679,Technology,Phones,PROD-8819,Point Phones,4736.0,8,0.1,738.7,183.23
+DN-200270,2025-12-03,2025-12-06,CUST-1792,Nicholas Wilson,Consumer,India,East,Maine,Danaland,26385,Furniture,Bookcases,PROD-3265,Similar Bookcases,3251.36,14,0.15,332.11,158.22
+DN-200271,2025-06-02,2025-06-04,CUST-1025,Crystal Valencia,Corporate,India,South,North Dakota,Lake Kirstenmouth,29858,Furniture,Chairs,PROD-7491,Two Chairs,2246.14,19,0.1,273.37,173.26
+DN-200272,2025-04-12,2025-04-18,CUST-1084,Calvin Christensen,Home Office,India,North,Nevada,Port Larry,42725,Furniture,Bookcases,PROD-8699,Matter Bookcases,4741.14,3,0.0,298.83,44.84
+DN-200273,2024-06-21,2024-07-03,CUST-1472,Stephanie Wallace,Corporate,India,East,South Carolina,Port Sean,37325,Technology,Copiers,PROD-5325,Get Copiers,2806.16,4,0.15,340.31,23.52
+DN-200274,2024-10-21,2024-10-24,CUST-1703,Katie Jackson,Home Office,India,North,Washington,Haleytown,35237,Technology,Copiers,PROD-7202,Speak Copiers,3204.78,10,0.1,589.0,174.2
+DN-200275,2023-12-23,2024-01-04,CUST-1636,Justin Fisher,Corporate,India,East,Nebraska,Kingburgh,74370,Technology,Phones,PROD-9726,Role Phones,1613.0,13,0.0,268.98,139.88
+DN-200276,2025-11-07,2025-11-19,CUST-1667,Jane Mcfarland,Consumer,India,West,Missouri,East Danielle,64713,Office Supplies,Labels,PROD-3019,Home Labels,4295.69,1,0.0,1000.82,157.26
+DN-200277,2025-08-06,2025-08-13,CUST-1781,Kristina Harrison,Corporate,India,South,Iowa,East Lisaville,58252,Office Supplies,Labels,PROD-1665,Western Labels,758.68,10,0.2,115.46,88.08
+DN-200278,2025-09-26,2025-09-29,CUST-1584,Angie Thompson,Corporate,India,East,Utah,New Julie,67723,Technology,Copiers,PROD-5199,Four Copiers,3718.81,2,0.15,498.86,122.75
+DN-200279,2024-05-03,2024-05-09,CUST-1175,Daniel Hernandez,Corporate,India,West,Washington,East Steventon,73169,Technology,Copiers,PROD-3057,Image Copiers,2541.48,3,0.2,340.89,127.03
+DN-200280,2024-08-28,2024-09-04,CUST-1501,Lauren Lamb,Home Office,India,North,California,Vickiborough,31312,Technology,Copiers,PROD-5762,Source Copiers,839.96,9,0.15,74.85,58.54
+DN-200281,2023-12-15,2023-12-17,CUST-1688,Jon Howard,Consumer,India,West,Delaware,Lake Shannon,03882,Furniture,Tables,PROD-4946,Anything Tables,3923.17,2,0.05,245.93,164.76
+DN-200282,2024-03-13,2024-03-25,CUST-1039,Deborah Murphy,Home Office,India,North,Arkansas,Randymouth,46654,Furniture,Tables,PROD-7798,Home Tables,775.38,12,0.0,46.52,161.6
+DN-200283,2025-01-07,2025-01-20,CUST-1629,Christopher Holloway,Home Office,India,South,Indiana,South Nancyton,35539,Furniture,Bookcases,PROD-9017,Stay Bookcases,4383.19,6,0.1,851.08,85.63
+DN-200284,2025-05-13,2025-05-26,CUST-1579,Dominique Schroeder,Home Office,India,South,New Jersey,Lake Derekchester,29439,Office Supplies,Labels,PROD-2154,Imagine Labels,4657.32,2,0.0,985.65,66.6
+DN-200285,2025-03-11,2025-03-13,CUST-1001,Kimberly Hernandez,Home Office,India,North,Illinois,Heatherville,37375,Technology,Accessories,PROD-9990,With Accessories,1559.72,20,0.1,198.95,32.27
+DN-200286,2025-09-26,2025-09-30,CUST-1314,Matthew Coleman,Home Office,India,South,Mississippi,Snyderland,26485,Technology,Copiers,PROD-1394,Often Copiers,1861.88,15,0.0,462.95,164.2
+DN-200287,2024-05-13,2024-05-18,CUST-1117,Derrick Lin,Corporate,India,East,Ohio,East Sylvia,73189,Furniture,Tables,PROD-3308,May Tables,2813.12,20,0.0,270.1,169.59
+DN-200288,2024-12-07,2024-12-18,CUST-1131,Sherry Green,Corporate,India,East,Wyoming,Lynnville,17266,Office Supplies,Labels,PROD-8208,Argue Labels,604.09,2,0.2,52.71,107.88
+DN-200289,2024-06-26,2024-06-30,CUST-1235,Deanna Marquez,Home Office,India,South,North Dakota,Lake Jonathanstad,15442,Office Supplies,Paper,PROD-5201,Sure Paper,4362.91,16,0.2,272.62,155.29
+DN-200290,2024-03-07,2024-03-16,CUST-1283,Timothy Craig,Consumer,India,South,Missouri,Silvaberg,11850,Furniture,Tables,PROD-7636,Left Tables,753.92,15,0.2,110.54,161.51
+DN-200291,2024-05-19,2024-05-23,CUST-1280,Steven Sullivan,Corporate,India,East,Louisiana,Toddmouth,51848,Office Supplies,Labels,PROD-5125,Continue Labels,2856.07,5,0.0,269.23,185.42
+DN-200292,2025-08-07,2025-08-16,CUST-1017,Brandon Townsend,Corporate,India,North,Louisiana,Holmesview,58252,Furniture,Bookcases,PROD-4291,Those Bookcases,1334.85,8,0.0,180.51,80.12
+DN-200293,2024-12-19,2025-01-01,CUST-1785,Nathaniel Woods,Consumer,India,North,Virginia,East Lee,30038,Furniture,Tables,PROD-6555,Build Tables,2887.21,14,0.1,649.38,159.97
+DN-200294,2024-08-25,2024-09-01,CUST-1773,Crystal Mccarthy,Home Office,India,East,New Hampshire,Jeanville,10426,Office Supplies,Labels,PROD-2229,Expect Labels,4648.88,14,0.05,762.0,177.37
+DN-200295,2024-09-20,2024-10-02,CUST-1030,Mr. Bill Conner,Consumer,India,North,Texas,Martinburgh,87204,Furniture,Bookcases,PROD-4691,Play Bookcases,3876.45,18,0.15,723.61,90.43
+DN-200296,2025-09-02,2025-09-03,CUST-1070,Elizabeth Taylor,Corporate,India,South,Connecticut,North Alexandria,52864,Technology,Copiers,PROD-4402,Sound Copiers,4219.0,16,0.15,533.44,87.93
+DN-200297,2025-09-27,2025-09-30,CUST-1732,Wendy Vargas,Home Office,India,West,New Hampshire,East Tony,16086,Furniture,Bookcases,PROD-6059,Term Bookcases,4844.11,2,0.1,473.47,36.38
+DN-200298,2025-09-29,2025-10-08,CUST-1312,Frank Smith,Corporate,India,South,Mississippi,Lindamouth,87902,Office Supplies,Paper,PROD-9542,Budget Paper,1639.8,9,0.0,183.85,184.53
+DN-200299,2025-07-16,2025-07-21,CUST-1510,Laura Parker,Corporate,India,East,Minnesota,Evansstad,67894,Furniture,Tables,PROD-5311,Yeah Tables,4006.62,11,0.05,387.4,177.5
+DN-200300,2025-03-02,2025-03-13,CUST-1507,Amanda Day,Home Office,India,South,Arkansas,North Theresachester,44678,Office Supplies,Binders,PROD-2519,School Binders,2935.05,11,0.0,453.7,68.04
+DN-200301,2025-02-03,2025-02-16,CUST-1112,Jeffrey Johnson,Home Office,India,East,Hawaii,Patrickton,74367,Furniture,Chairs,PROD-6642,Task Chairs,1245.09,12,0.2,136.37,145.35
+DN-200302,2025-05-21,2025-05-23,CUST-1034,Dr. Steven Hendricks,Corporate,India,North,California,New Keith,58050,Technology,Accessories,PROD-1427,Operation Accessories,883.93,9,0.2,152.73,171.9
+DN-200303,2025-02-17,2025-02-22,CUST-1645,Ronald Diaz,Consumer,India,North,New Hampshire,North Georgetown,76543,Furniture,Tables,PROD-7395,Account Tables,4359.41,18,0.0,549.28,92.87
+DN-200304,2024-01-26,2024-01-30,CUST-1342,Kimberly Burnett,Corporate,India,West,Wisconsin,Bakerland,73867,Technology,Phones,PROD-9378,Daughter Phones,3387.56,11,0.15,642.71,44.07
+DN-200305,2024-08-03,2024-08-12,CUST-1497,Joseph Smith,Consumer,India,West,South Dakota,Samanthashire,99181,Technology,Accessories,PROD-4574,Test Accessories,1315.45,1,0.1,66.91,158.37
+DN-200306,2024-06-07,2024-06-17,CUST-1259,Jennifer Williams,Corporate,India,West,Mississippi,West Olivia,19689,Office Supplies,Binders,PROD-5870,Claim Binders,3955.72,16,0.05,801.64,114.27
+DN-200307,2024-04-13,2024-04-14,CUST-1690,Timothy Raymond,Corporate,India,North,South Dakota,North Sarahview,39574,Technology,Copiers,PROD-5867,Job Copiers,63.53,13,0.1,3.97,40.77
+DN-200308,2025-11-18,2025-11-22,CUST-1075,Jeffrey Anderson,Consumer,India,West,California,Beverlyfort,46445,Technology,Copiers,PROD-1381,Somebody Copiers,1140.55,13,0.0,210.25,110.27
+DN-200309,2025-08-28,2025-09-10,CUST-1792,Sydney Baird,Consumer,India,North,New Jersey,North Timothyshire,99057,Technology,Accessories,PROD-7789,I Accessories,994.88,8,0.0,171.41,112.6
+DN-200310,2024-11-12,2024-11-26,CUST-1682,Jesse Sanders,Home Office,India,East,Michigan,Port Kyle,06293,Furniture,Bookcases,PROD-5190,While Bookcases,4112.89,8,0.1,643.69,179.73
+DN-200311,2025-12-04,2025-12-07,CUST-1730,Melissa Flores,Home Office,India,East,South Carolina,Gregoryshire,46807,Office Supplies,Labels,PROD-5514,Light Labels,2526.39,8,0.05,377.82,14.17
+DN-200312,2024-07-16,2024-07-21,CUST-1173,Anna Armstrong,Home Office,India,East,South Carolina,Port Mary,10910,Furniture,Chairs,PROD-1537,Be Chairs,3062.04,13,0.1,279.73,130.69
+DN-200313,2024-12-24,2024-12-25,CUST-1787,Nicholas Clark,Consumer,India,South,Kentucky,Thomasland,01549,Technology,Accessories,PROD-8152,Number Accessories,1541.72,12,0.15,269.63,77.65
+DN-200314,2024-06-25,2024-06-30,CUST-1287,Jasmine Cobb,Corporate,India,West,North Carolina,Bernardchester,37082,Technology,Phones,PROD-6842,American Phones,750.41,2,0.0,76.57,157.26
+DN-200315,2024-07-06,2024-07-14,CUST-1315,Jesse Carpenter,Consumer,India,East,New York,Timothyfurt,65376,Office Supplies,Binders,PROD-9116,Service Binders,3932.8,14,0.15,671.4,187.22
+DN-200316,2025-04-16,2025-04-29,CUST-1199,Shelby Hurley,Home Office,India,West,Delaware,East Nicole,33784,Office Supplies,Paper,PROD-2574,Fast Paper,450.45,6,0.1,94.38,118.0
+DN-200317,2025-11-27,2025-12-04,CUST-1127,Katelyn Fields,Corporate,India,North,Colorado,Lauraton,99635,Office Supplies,Labels,PROD-4294,Safe Labels,607.79,8,0.15,65.47,140.37
+DN-200318,2024-07-18,2024-07-28,CUST-1099,Ashley Hodges,Home Office,India,East,Washington,Millerton,50718,Office Supplies,Labels,PROD-8200,Top Labels,4058.44,6,0.15,607.69,102.0
+DN-200319,2024-06-11,2024-06-12,CUST-1516,Dr. Cynthia Evans,Consumer,India,South,South Dakota,West Lisa,78315,Furniture,Chairs,PROD-5484,Side Chairs,4864.02,18,0.0,247.97,64.24
+DN-200320,2024-07-12,2024-07-13,CUST-1320,Laura Martinez,Home Office,India,South,North Dakota,North Chadton,71001,Furniture,Chairs,PROD-3562,Image Chairs,2967.66,9,0.05,182.1,46.73
+DN-200321,2024-05-18,2024-05-28,CUST-1427,Phillip Long,Consumer,India,West,Hawaii,North Danielberg,37904,Technology,Accessories,PROD-3836,How Accessories,3035.97,16,0.05,261.83,139.68
+DN-200322,2024-08-12,2024-08-16,CUST-1625,Lynn Eaton,Home Office,India,South,South Carolina,New Alexanderfurt,98009,Technology,Accessories,PROD-2069,Security Accessories,4958.37,19,0.1,1106.38,77.54
+DN-200323,2024-09-16,2024-09-19,CUST-1673,Michael Alexander,Home Office,India,West,Kansas,Howardborough,19224,Office Supplies,Labels,PROD-4616,Glass Labels,4641.29,18,0.2,272.93,178.04
+DN-200324,2025-02-16,2025-02-22,CUST-1230,Brandon Booker,Corporate,India,West,Delaware,Jeffreyville,97519,Office Supplies,Labels,PROD-4004,Hold Labels,309.03,2,0.1,61.91,98.04
+DN-200325,2025-10-15,2025-10-27,CUST-1478,Stacy Oconnell,Home Office,India,East,Minnesota,Kimberlyton,96577,Office Supplies,Binders,PROD-8493,Agree Binders,1044.85,16,0.2,88.97,49.53
+DN-200326,2025-08-20,2025-08-24,CUST-1290,Robert Decker,Consumer,India,North,Hawaii,North Lori,25927,Technology,Phones,PROD-7953,Process Phones,2584.66,10,0.15,424.84,81.38
+DN-200327,2025-09-17,2025-09-29,CUST-1055,Rebecca Gray,Corporate,India,East,Kansas,New Shawnbury,11305,Technology,Phones,PROD-8023,Respond Phones,111.81,15,0.1,13.48,133.02
+DN-200328,2024-05-26,2024-06-04,CUST-1053,Robin Miranda,Home Office,India,West,West Virginia,West Shawn,54048,Furniture,Chairs,PROD-9428,Large Chairs,2505.06,16,0.1,360.38,91.04
+DN-200329,2025-09-26,2025-10-06,CUST-1683,Paul Gregory,Corporate,India,West,Rhode Island,Rodriguezview,62383,Furniture,Bookcases,PROD-1133,Again Bookcases,2820.94,2,0.05,480.82,69.96
+DN-200330,2024-04-22,2024-04-30,CUST-1720,Victoria Porter,Consumer,India,West,Montana,Williamstad,09408,Furniture,Chairs,PROD-5122,Evening Chairs,4968.5,13,0.0,757.63,23.48
+DN-200331,2025-01-01,2025-01-15,CUST-1496,Michelle Chen,Corporate,India,South,Maine,North Tracymouth,59575,Furniture,Bookcases,PROD-7706,Into Bookcases,1141.73,16,0.05,90.86,47.45
+DN-200332,2025-10-19,2025-10-25,CUST-1658,David King,Home Office,India,East,Arkansas,Fitzgeraldstad,18660,Office Supplies,Labels,PROD-9288,Inside Labels,1214.38,7,0.1,81.59,156.24
+DN-200333,2023-12-16,2023-12-29,CUST-1038,Evan Adams,Home Office,India,East,Hawaii,Mirandaborough,92168,Furniture,Bookcases,PROD-3925,Learn Bookcases,2307.79,3,0.15,381.02,165.53
+DN-200334,2024-01-19,2024-02-01,CUST-1732,Heather Lee,Consumer,India,East,Georgia,Pennyfurt,44945,Technology,Copiers,PROD-6876,Task Copiers,2287.36,7,0.15,277.49,162.68
+DN-200335,2025-01-12,2025-01-18,CUST-1011,Roberta Cooper,Corporate,India,South,Maine,Lake Samantha,75607,Technology,Accessories,PROD-7135,Key Accessories,4178.4,1,0.0,581.06,169.97
+DN-200336,2025-01-24,2025-01-29,CUST-1717,Samantha Morgan,Consumer,India,East,Indiana,East Karla,80543,Technology,Copiers,PROD-4592,Attention Copiers,3734.6,11,0.05,863.53,19.68
+DN-200337,2023-12-25,2024-01-06,CUST-1187,Linda Brown,Home Office,India,West,Ohio,Sarahmouth,12919,Office Supplies,Labels,PROD-1601,Tv Labels,1366.38,19,0.2,252.13,61.59
+DN-200338,2024-02-11,2024-02-23,CUST-1656,Nancy Reese,Consumer,India,North,New York,Petersonfort,71582,Furniture,Tables,PROD-6692,Maintain Tables,1386.36,16,0.0,176.28,68.0
+DN-200339,2025-02-07,2025-02-20,CUST-1255,Jonathan Meadows,Consumer,India,West,Idaho,Smithburgh,44850,Technology,Accessories,PROD-1170,Common Accessories,78.85,5,0.15,12.85,185.51
+DN-200340,2024-05-06,2024-05-12,CUST-1080,Thomas Simpson,Home Office,India,South,Missouri,West Heathertown,58033,Technology,Copiers,PROD-3528,Prepare Copiers,4960.95,13,0.05,811.75,149.06
+DN-200341,2024-11-08,2024-11-12,CUST-1133,James Long,Consumer,India,North,New Hampshire,East Monica,48128,Furniture,Chairs,PROD-5558,Dinner Chairs,4997.75,12,0.0,1148.23,143.1
+DN-200342,2023-12-14,2023-12-16,CUST-1468,Frank Jones,Home Office,India,West,Alabama,Paulton,98636,Technology,Accessories,PROD-6069,Onto Accessories,3438.85,13,0.15,587.88,158.92
+DN-200343,2024-11-28,2024-12-03,CUST-1487,Jaime Frank,Consumer,India,East,Texas,Vangview,37847,Furniture,Tables,PROD-4767,Measure Tables,3491.3,2,0.15,183.81,11.43
+DN-200344,2025-08-05,2025-08-13,CUST-1003,Sylvia Garcia,Home Office,India,South,Massachusetts,Joshuaberg,17348,Furniture,Bookcases,PROD-7423,Itself Bookcases,4033.33,20,0.15,323.97,171.91
+DN-200345,2025-08-29,2025-09-03,CUST-1188,Mathew Perez,Home Office,India,South,Vermont,South Lindabury,65910,Furniture,Chairs,PROD-6412,Weight Chairs,4951.26,3,0.0,1170.73,180.14
+DN-200346,2024-07-29,2024-08-02,CUST-1337,Benjamin Bowers,Home Office,India,West,Kansas,Riveraton,31595,Technology,Phones,PROD-8067,Interest Phones,2879.55,6,0.05,474.89,77.31
+DN-200347,2024-06-12,2024-06-23,CUST-1506,Raymond Ruiz,Home Office,India,North,New Jersey,Wallaceberg,08933,Office Supplies,Paper,PROD-4582,Them Paper,363.88,9,0.1,42.05,79.99
+DN-200348,2024-11-04,2024-11-11,CUST-1530,John Harding,Home Office,India,North,Minnesota,Wilsonchester,41150,Furniture,Tables,PROD-6695,Past Tables,2657.39,16,0.1,451.2,95.01
+DN-200349,2023-12-14,2023-12-18,CUST-1312,Richard Fitzgerald,Corporate,India,South,Utah,East Seth,13829,Furniture,Tables,PROD-9339,Expect Tables,3099.38,6,0.2,277.73,199.16
+DN-200350,2024-03-28,2024-04-02,CUST-1654,Amy Fox,Home Office,India,North,Wisconsin,Lake Lawrenceville,37755,Furniture,Bookcases,PROD-8408,Skin Bookcases,2870.88,8,0.15,332.34,36.77
+DN-200351,2024-12-08,2024-12-17,CUST-1299,Dalton Pollard,Home Office,India,West,Alaska,Tammiestad,89330,Furniture,Bookcases,PROD-8161,General Bookcases,692.69,17,0.05,89.23,21.9
+DN-200352,2024-12-10,2024-12-19,CUST-1534,Eileen Hall,Consumer,India,North,Utah,Steelechester,94010,Technology,Phones,PROD-4105,Save Phones,141.87,8,0.05,25.86,110.02
+DN-200353,2025-01-29,2025-02-07,CUST-1425,Amy Robinson MD,Consumer,India,South,New Mexico,West Jeanette,08396,Furniture,Chairs,PROD-9362,Site Chairs,2686.84,2,0.05,566.36,27.15
+DN-200354,2023-12-31,2024-01-03,CUST-1558,Jerry Walsh,Corporate,India,South,Alabama,Pearsonfort,55105,Office Supplies,Paper,PROD-3257,Mention Paper,514.16,14,0.1,78.09,18.06
+DN-200355,2024-02-07,2024-02-21,CUST-1690,Nicholas Rich,Corporate,India,North,Washington,Toddshire,12632,Technology,Copiers,PROD-6152,Season Copiers,1591.38,10,0.15,150.64,83.14
+DN-200356,2024-10-02,2024-10-13,CUST-1123,Linda Strickland,Home Office,India,North,Arkansas,East Lisa,66436,Technology,Phones,PROD-7946,Bank Phones,414.36,4,0.0,41.07,183.56
+DN-200357,2024-07-10,2024-07-16,CUST-1220,Michelle Malone,Corporate,India,East,South Carolina,East Jillianshire,91430,Office Supplies,Paper,PROD-9346,Support Paper,1091.58,15,0.15,61.89,15.86
+DN-200358,2024-10-09,2024-10-21,CUST-1637,Thomas Oconnor,Corporate,India,South,Oklahoma,Michaelshire,41206,Technology,Accessories,PROD-7788,Both Accessories,4969.77,20,0.15,528.05,171.88
+DN-200359,2025-03-24,2025-03-28,CUST-1253,Tina Porter,Corporate,India,North,Maryland,Bushhaven,19749,Office Supplies,Paper,PROD-8768,Where Paper,2492.75,12,0.0,420.37,141.69
+DN-200360,2024-04-06,2024-04-10,CUST-1706,Jesse Butler,Corporate,India,West,Missouri,South Jonathanmouth,80609,Furniture,Tables,PROD-2010,Lose Tables,4706.27,6,0.15,540.13,109.87
+DN-200361,2024-02-13,2024-02-22,CUST-1730,Jason Keller,Consumer,India,North,Virginia,Kimville,51287,Technology,Phones,PROD-9237,Budget Phones,2740.53,15,0.1,271.79,35.6
+DN-200362,2025-11-29,2025-12-07,CUST-1445,Jennifer Martinez,Home Office,India,East,Oklahoma,West Latasha,94016,Office Supplies,Labels,PROD-6952,Develop Labels,4287.76,9,0.05,748.31,119.66
+DN-200363,2025-04-04,2025-04-18,CUST-1278,Hannah Keller,Home Office,India,West,California,East Elizabethville,77211,Office Supplies,Paper,PROD-8271,Information Paper,375.83,11,0.15,74.15,138.67
+DN-200364,2024-09-25,2024-10-04,CUST-1233,Louis Peters,Home Office,India,East,New Jersey,Spencerville,47024,Furniture,Chairs,PROD-3572,Teach Chairs,1308.94,8,0.15,243.33,138.04
+DN-200365,2025-01-16,2025-01-20,CUST-1140,Adrienne Richardson,Consumer,India,North,Idaho,Port Lauraton,41712,Furniture,Tables,PROD-7217,Parent Tables,3987.06,8,0.1,612.76,60.99
+DN-200366,2024-09-21,2024-09-24,CUST-1124,Yolanda Dixon,Home Office,India,West,Louisiana,North Kathryn,74781,Office Supplies,Labels,PROD-5930,Whatever Labels,3458.06,18,0.0,630.85,139.56
+DN-200367,2024-03-14,2024-03-27,CUST-1170,Courtney Campbell,Home Office,India,West,Massachusetts,West Karen,60428,Office Supplies,Binders,PROD-1942,Speak Binders,1825.47,11,0.1,93.98,198.74
+DN-200368,2025-03-12,2025-03-13,CUST-1353,Charles Romero,Corporate,India,South,Montana,West Eric,89133,Office Supplies,Labels,PROD-5486,Way Labels,885.28,10,0.2,83.32,165.2
+DN-200369,2025-11-17,2025-11-18,CUST-1132,Maurice Reynolds,Consumer,India,West,Iowa,East Stephanie,76099,Office Supplies,Paper,PROD-8717,Thus Paper,878.74,1,0.1,42.33,131.2
+DN-200370,2025-07-10,2025-07-11,CUST-1431,Amy Olson,Home Office,India,West,Alaska,Matthewport,34217,Furniture,Bookcases,PROD-9342,Once Bookcases,4299.65,13,0.0,322.05,119.1
+DN-200371,2023-12-22,2024-01-04,CUST-1393,Ryan Lewis,Consumer,India,West,Nebraska,Mcgrathton,79889,Furniture,Tables,PROD-1532,Design Tables,4147.08,16,0.2,377.68,196.16
+DN-200372,2024-04-14,2024-04-22,CUST-1483,Maria Lozano,Corporate,India,West,Kentucky,Alexandraville,27918,Technology,Copiers,PROD-2648,Food Copiers,2110.12,18,0.2,184.05,27.69
+DN-200373,2025-02-11,2025-02-14,CUST-1360,Marcus Hill,Consumer,India,North,Maryland,Kayleeport,80190,Office Supplies,Paper,PROD-2815,Strong Paper,2982.64,11,0.0,668.29,48.67
+DN-200374,2024-10-26,2024-10-29,CUST-1165,Rebecca Cruz,Corporate,India,North,Utah,Martinfort,70639,Furniture,Bookcases,PROD-5804,Go Bookcases,2807.1,3,0.15,388.94,164.65
+DN-200375,2025-03-05,2025-03-12,CUST-1373,Rhonda Wood,Home Office,India,West,Washington,New Yvonne,46302,Furniture,Bookcases,PROD-3335,Present Bookcases,51.67,10,0.05,8.85,38.5
+DN-200376,2024-04-21,2024-05-03,CUST-1250,Brandon Zamora,Corporate,India,South,Arkansas,Gregoryport,90234,Furniture,Tables,PROD-9297,Room Tables,2762.9,13,0.2,393.04,90.58
+DN-200377,2025-09-27,2025-10-06,CUST-1698,Martin Bell,Home Office,India,West,Alabama,South Derek,25062,Office Supplies,Paper,PROD-8823,Occur Paper,670.65,7,0.15,32.51,187.26
+DN-200378,2025-08-21,2025-09-03,CUST-1144,Alex Rodriguez,Corporate,India,South,Colorado,East Wendy,74154,Furniture,Tables,PROD-8246,Race Tables,3156.96,2,0.1,544.42,136.7
+DN-200379,2024-09-23,2024-10-03,CUST-1794,Jesus Jones,Home Office,India,West,Maine,Port Devin,03558,Office Supplies,Binders,PROD-2056,Campaign Binders,3318.38,20,0.15,650.41,169.71
+DN-200380,2024-02-19,2024-02-20,CUST-1031,Sandra Gonzalez,Home Office,India,North,Alaska,Port Tammiemouth,91163,Furniture,Chairs,PROD-9984,System Chairs,1295.07,7,0.15,129.39,62.92
+DN-200381,2024-12-03,2024-12-07,CUST-1703,Ruth Lam,Consumer,India,West,Michigan,Amandaville,80372,Furniture,Tables,PROD-2888,Billion Tables,2142.59,11,0.2,402.06,199.95
+DN-200382,2025-10-12,2025-10-13,CUST-1152,Brenda Smith,Corporate,India,South,Massachusetts,New Megan,78065,Furniture,Chairs,PROD-3625,Gun Chairs,2304.36,17,0.0,265.95,162.79
+DN-200383,2025-08-29,2025-09-03,CUST-1675,Morgan Morris,Corporate,India,South,Ohio,Allenhaven,33352,Office Supplies,Binders,PROD-1718,Option Binders,1476.04,1,0.2,133.61,170.47
+DN-200384,2024-08-20,2024-08-22,CUST-1240,Kimberly Hall,Corporate,India,West,Maryland,Velazquezbury,57202,Office Supplies,Binders,PROD-2267,Responsibility Binders,697.99,1,0.05,54.04,139.04
+DN-200385,2024-08-11,2024-08-21,CUST-1632,Marilyn Mcdaniel,Corporate,India,North,Nevada,Jamesstad,65789,Furniture,Chairs,PROD-6989,Kid Chairs,3275.86,6,0.1,628.47,25.32
+DN-200386,2024-07-30,2024-08-06,CUST-1305,Christopher Jackson,Home Office,India,South,Alaska,East Alejandra,72090,Office Supplies,Binders,PROD-5877,Happy Binders,4143.6,18,0.0,455.27,29.08
+DN-200387,2024-07-06,2024-07-14,CUST-1410,Anne Diaz,Home Office,India,North,Kansas,South Mary,52102,Furniture,Tables,PROD-8811,Color Tables,4829.44,1,0.1,820.67,99.07
+DN-200388,2024-06-07,2024-06-11,CUST-1489,David French,Home Office,India,South,Utah,New Kristin,26292,Technology,Copiers,PROD-9755,Work Copiers,3227.11,5,0.15,520.23,152.05
+DN-200389,2024-12-13,2024-12-21,CUST-1234,Jessica Jones,Consumer,India,South,Iowa,South Dorothy,17346,Furniture,Tables,PROD-2093,Act Tables,3493.89,7,0.15,345.14,87.33
+DN-200390,2025-03-02,2025-03-16,CUST-1472,Adam Patterson,Home Office,India,West,Vermont,Portermouth,48127,Office Supplies,Binders,PROD-4335,So Binders,4929.21,9,0.05,1008.24,108.44
+DN-200391,2024-03-25,2024-04-07,CUST-1779,Kimberly Adams,Corporate,India,South,Pennsylvania,Port Hectorfurt,05883,Office Supplies,Binders,PROD-1085,Meet Binders,4352.34,8,0.05,984.89,146.48
+DN-200392,2025-01-02,2025-01-06,CUST-1311,Brittany Roth,Corporate,India,East,Vermont,Beckerfurt,83365,Furniture,Chairs,PROD-5090,Reason Chairs,3003.23,10,0.05,598.32,143.05
+DN-200393,2023-12-21,2023-12-27,CUST-1747,Laura Delgado,Consumer,India,West,Vermont,Lake Kimbury,83756,Office Supplies,Paper,PROD-2840,Program Paper,4856.02,20,0.1,272.47,55.87
+DN-200394,2024-06-25,2024-07-02,CUST-1144,Deanna Kelly,Home Office,India,West,Idaho,Lake Nathanport,47404,Office Supplies,Labels,PROD-6769,Would Labels,4948.85,3,0.0,1194.93,113.93
+DN-200395,2025-07-15,2025-07-21,CUST-1295,Joyce Arroyo,Home Office,India,East,California,North Angelaville,70184,Technology,Accessories,PROD-7129,High Accessories,4415.63,1,0.0,562.42,191.91
+DN-200396,2024-02-03,2024-02-14,CUST-1780,Miguel Black,Home Office,India,West,Idaho,North John,10667,Office Supplies,Binders,PROD-9055,Special Binders,1622.8,14,0.15,229.48,116.71
+DN-200397,2025-05-13,2025-05-17,CUST-1175,Chelsea Johnson,Home Office,India,North,Colorado,North Alyssashire,31893,Office Supplies,Paper,PROD-4143,Rather Paper,1608.01,4,0.2,107.35,90.12
+DN-200398,2024-08-20,2024-08-30,CUST-1743,Christina Mcdonald,Consumer,India,North,Connecticut,New Benjamin,03942,Office Supplies,Binders,PROD-5578,Cup Binders,2874.35,6,0.15,523.43,13.21
+DN-200399,2024-10-13,2024-10-22,CUST-1142,Jill Bowers,Consumer,India,West,Georgia,Jillhaven,60377,Furniture,Tables,PROD-9313,Eight Tables,4584.91,16,0.2,886.19,18.49
+DN-200400,2024-03-23,2024-04-04,CUST-1751,Cindy Johnson,Corporate,India,West,Texas,Millerport,78941,Office Supplies,Binders,PROD-9723,Store Binders,2164.94,14,0.0,480.76,124.15
+DN-200401,2024-09-29,2024-10-04,CUST-1334,Kayla Dixon,Home Office,India,North,Illinois,Jenniferfurt,67217,Furniture,Bookcases,PROD-1900,Draw Bookcases,1130.55,4,0.05,118.54,88.45
+DN-200402,2024-04-30,2024-05-02,CUST-1537,Johnny Turner,Corporate,India,North,Connecticut,Hopkinschester,44419,Office Supplies,Paper,PROD-3450,Send Paper,3919.32,13,0.2,362.29,63.58
+DN-200403,2025-06-26,2025-06-28,CUST-1543,Daniel Montgomery,Consumer,India,North,New Hampshire,New Tricia,13448,Technology,Phones,PROD-4362,And Phones,3063.71,12,0.15,398.64,156.07
+DN-200404,2024-06-01,2024-06-13,CUST-1136,Shawn Anderson,Corporate,India,North,Delaware,Johnsonborough,16576,Furniture,Tables,PROD-6111,Enter Tables,3439.2,12,0.1,731.85,87.28
+DN-200405,2025-04-06,2025-04-14,CUST-1378,Susan Martin,Corporate,India,West,Massachusetts,New Meghan,84013,Furniture,Chairs,PROD-8828,Finally Chairs,1289.52,9,0.15,265.43,99.59
+DN-200406,2024-01-24,2024-01-29,CUST-1544,Angela Garza,Corporate,India,East,Wisconsin,East Edwin,53608,Office Supplies,Binders,PROD-8321,Decide Binders,767.6,16,0.05,164.35,54.21
+DN-200407,2024-02-15,2024-02-26,CUST-1567,Janet White,Home Office,India,East,California,West Nathanhaven,11646,Furniture,Tables,PROD-7715,Every Tables,1556.59,8,0.2,64.76,134.54
+DN-200408,2024-12-06,2024-12-08,CUST-1270,Lisa Jimenez,Corporate,India,West,Massachusetts,Lake Jimmyton,08720,Office Supplies,Binders,PROD-7999,Price Binders,1302.8,17,0.05,141.59,49.14
+DN-200409,2024-12-30,2025-01-01,CUST-1114,Tracy Ramos,Corporate,India,South,South Dakota,North Micheal,44427,Office Supplies,Labels,PROD-9535,Land Labels,4007.1,17,0.05,906.39,169.99
+DN-200410,2024-02-06,2024-02-10,CUST-1722,Ms. Tammy Jenkins DDS,Corporate,India,East,Arizona,Reillyfort,54966,Technology,Copiers,PROD-5239,Whatever Copiers,2465.99,2,0.15,138.54,15.07
+DN-200411,2025-07-17,2025-07-23,CUST-1415,Thomas Flores,Corporate,India,South,Ohio,East Paul,64079,Office Supplies,Paper,PROD-6734,Pick Paper,4331.59,11,0.1,288.81,80.64
+DN-200412,2024-09-26,2024-09-30,CUST-1743,David Brown,Home Office,India,North,Connecticut,Lake Leroystad,64080,Technology,Copiers,PROD-5232,Son Copiers,133.91,11,0.0,17.37,97.55
+DN-200413,2025-06-17,2025-06-22,CUST-1382,Adriana Lang,Consumer,India,West,North Carolina,Maxwelltown,64423,Furniture,Chairs,PROD-7207,Mouth Chairs,4445.75,11,0.0,1094.99,186.01
+DN-200414,2025-03-27,2025-04-07,CUST-1241,Teresa Spencer,Consumer,India,East,Washington,Castilloland,31522,Furniture,Chairs,PROD-8949,Somebody Chairs,4336.16,10,0.1,366.26,156.2
+DN-200415,2025-10-20,2025-10-24,CUST-1630,Jessica Rivera,Consumer,India,West,New York,West Daniellefort,39129,Office Supplies,Labels,PROD-8593,Region Labels,2331.72,12,0.15,266.74,194.85
+DN-200416,2024-07-23,2024-07-29,CUST-1057,Adam Kelley,Corporate,India,North,Idaho,Port David,29106,Technology,Accessories,PROD-9931,Likely Accessories,3588.51,16,0.1,253.57,48.58
+DN-200417,2024-09-05,2024-09-13,CUST-1499,Jacqueline Ali,Corporate,India,East,Minnesota,South Johnside,63755,Office Supplies,Labels,PROD-2312,As Labels,2487.57,9,0.2,433.21,31.56
+DN-200418,2025-07-13,2025-07-26,CUST-1135,Kimberly Williams,Corporate,India,North,West Virginia,Leeshire,96113,Technology,Phones,PROD-7263,Social Phones,526.5,18,0.05,119.75,10.73
+DN-200419,2025-10-31,2025-11-10,CUST-1116,Dennis Moss,Consumer,India,North,Illinois,Brownville,72065,Technology,Accessories,PROD-3037,Tell Accessories,3401.12,18,0.1,408.19,84.96
+DN-200420,2025-02-01,2025-02-15,CUST-1663,Colleen Le,Corporate,India,East,Minnesota,Michellemouth,31055,Technology,Accessories,PROD-8219,Open Accessories,2019.61,18,0.2,123.89,124.84
+DN-200421,2025-01-05,2025-01-19,CUST-1109,Sarah Lewis,Corporate,India,East,Montana,Port Edwardborough,94949,Technology,Phones,PROD-5337,By Phones,4889.64,2,0.0,1007.67,41.63
+DN-200422,2025-10-10,2025-10-11,CUST-1005,David Powell,Corporate,India,East,Kentucky,New Timothyburgh,34856,Furniture,Chairs,PROD-7911,Ability Chairs,2223.68,1,0.15,302.22,86.33
+DN-200423,2025-10-31,2025-11-07,CUST-1059,Derek King,Consumer,India,South,Alabama,Lake Elizabethborough,72164,Furniture,Bookcases,PROD-8963,Better Bookcases,3264.29,11,0.05,333.96,36.45
+DN-200424,2025-07-07,2025-07-21,CUST-1144,Jennifer Galvan,Home Office,India,South,Ohio,Allenbury,83288,Furniture,Bookcases,PROD-4882,Total Bookcases,3646.44,7,0.0,789.39,50.39
+DN-200425,2025-06-30,2025-07-08,CUST-1373,Charlene Lewis,Corporate,India,West,Kentucky,West Joshua,37561,Technology,Phones,PROD-7881,Produce Phones,4478.94,13,0.1,700.58,189.04
+DN-200426,2025-05-27,2025-06-10,CUST-1332,Marc Thomas,Consumer,India,South,Colorado,South Jerry,68325,Office Supplies,Paper,PROD-3117,Finish Paper,4423.63,15,0.2,790.12,114.0
+DN-200427,2024-08-19,2024-08-21,CUST-1755,Jennifer Oliver,Home Office,India,North,Alaska,North Shawnfort,66046,Technology,Accessories,PROD-7634,Become Accessories,2237.4,14,0.2,246.71,81.56
+DN-200428,2024-01-03,2024-01-17,CUST-1050,Gregory Barnett,Corporate,India,East,Montana,North Brenda,44034,Furniture,Chairs,PROD-1320,Computer Chairs,1782.12,6,0.15,112.92,37.5
+DN-200429,2024-02-21,2024-02-24,CUST-1644,Don Thompson,Corporate,India,West,Texas,North Robert,10836,Technology,Accessories,PROD-4061,Management Accessories,1203.58,10,0.15,162.41,182.09
+DN-200430,2025-08-06,2025-08-11,CUST-1252,Jeffery Johnson,Consumer,India,East,Alaska,Philipview,37637,Office Supplies,Binders,PROD-4251,Open Binders,1024.96,10,0.0,103.87,42.03
+DN-200431,2025-09-08,2025-09-21,CUST-1793,Chad Edwards,Home Office,India,East,Georgia,South Duaneport,56450,Technology,Phones,PROD-8447,Marriage Phones,4457.6,13,0.0,1023.31,191.14
+DN-200432,2024-12-05,2024-12-15,CUST-1366,Alyssa Rice,Consumer,India,North,Tennessee,North Sheryl,55097,Technology,Copiers,PROD-3694,That Copiers,2300.34,5,0.1,486.8,198.29
+DN-200433,2024-11-14,2024-11-20,CUST-1257,Kylie Lee,Consumer,India,South,Tennessee,Luishaven,60857,Furniture,Tables,PROD-4491,Book Tables,3152.76,1,0.0,743.59,133.16
+DN-200434,2025-03-20,2025-03-25,CUST-1228,Sydney Gutierrez,Home Office,India,North,Illinois,New Sandy,83098,Technology,Phones,PROD-3451,Be Phones,4272.72,6,0.0,586.02,42.63
+DN-200435,2024-10-29,2024-10-30,CUST-1458,Fernando Johnson,Home Office,India,East,Massachusetts,West Joseph,16554,Technology,Accessories,PROD-3091,Experience Accessories,4855.69,20,0.2,235.18,31.6
+DN-200436,2025-04-22,2025-04-26,CUST-1527,Michael Smith,Corporate,India,North,Maryland,Fordstad,65859,Technology,Accessories,PROD-3472,Also Accessories,1368.82,14,0.1,89.88,191.61
+DN-200437,2024-12-19,2024-12-28,CUST-1189,Christopher Munoz,Consumer,India,East,Illinois,Rachelstad,73749,Furniture,Chairs,PROD-1566,Imagine Chairs,195.84,8,0.0,38.2,101.62
+DN-200438,2025-08-09,2025-08-20,CUST-1512,Monica Flores,Corporate,India,North,Kansas,Rodriguezbury,57497,Furniture,Chairs,PROD-6755,Fall Chairs,3605.68,3,0.1,256.0,46.84
+DN-200439,2025-03-22,2025-03-29,CUST-1459,Richard Lewis,Corporate,India,North,Indiana,West Benjamin,48108,Furniture,Chairs,PROD-2558,Film Chairs,1217.96,10,0.2,120.78,33.19
+DN-200440,2025-08-08,2025-08-14,CUST-1256,Sarah Whitaker,Home Office,India,East,South Dakota,Lake Dawnchester,79260,Technology,Accessories,PROD-3040,Art Accessories,4511.94,14,0.05,612.02,35.95
+DN-200441,2024-06-24,2024-07-08,CUST-1082,Stephanie Garcia,Corporate,India,North,Texas,New Jessica,03984,Office Supplies,Binders,PROD-4996,Upon Binders,4629.88,9,0.2,564.15,147.81
+DN-200442,2025-04-09,2025-04-23,CUST-1396,Reginald Benson,Consumer,India,North,New Jersey,Nicholasside,45613,Technology,Accessories,PROD-8443,Develop Accessories,2436.02,13,0.05,387.16,195.75
+DN-200443,2025-09-08,2025-09-13,CUST-1333,Albert Payne,Home Office,India,South,Maine,Watkinsport,82845,Technology,Phones,PROD-7593,Win Phones,1365.62,4,0.05,117.82,80.95
+DN-200444,2025-09-12,2025-09-18,CUST-1578,Bryan Anderson,Consumer,India,North,North Carolina,Port Randallshire,14850,Technology,Accessories,PROD-3197,Hospital Accessories,2298.54,17,0.05,459.66,173.16
+DN-200445,2024-08-25,2024-09-04,CUST-1160,John Klein,Corporate,India,North,New Hampshire,South Matthewborough,18484,Office Supplies,Binders,PROD-6597,About Binders,1597.76,4,0.15,125.21,158.2
+DN-200446,2025-05-13,2025-05-27,CUST-1545,Alexander Sullivan,Consumer,India,West,Montana,South Mike,63450,Furniture,Tables,PROD-3281,Space Tables,1999.8,20,0.2,206.89,37.8
+DN-200447,2025-10-08,2025-10-10,CUST-1783,Cynthia Campbell,Home Office,India,South,Alaska,West Debra,37252,Furniture,Tables,PROD-8749,Process Tables,1924.48,11,0.1,279.69,175.77
+DN-200448,2025-05-30,2025-06-12,CUST-1537,Sally West,Home Office,India,East,South Dakota,Georgefurt,35545,Furniture,Tables,PROD-9549,Father Tables,1996.43,6,0.2,162.77,87.28
+DN-200449,2025-11-28,2025-12-06,CUST-1414,William Tanner,Consumer,India,West,California,Petershire,52544,Furniture,Bookcases,PROD-2302,Ok Bookcases,1151.33,11,0.15,168.49,135.3
+DN-200450,2024-11-21,2024-12-05,CUST-1365,Karen Mckenzie,Home Office,India,East,Illinois,West Reneeton,32031,Furniture,Tables,PROD-3250,Minute Tables,3774.7,13,0.2,753.31,18.82
+DN-200451,2024-06-15,2024-06-25,CUST-1152,Mr. Zachary Cook,Home Office,India,East,Maryland,South Markfurt,26105,Furniture,Chairs,PROD-4412,Standard Chairs,2132.17,17,0.1,427.18,153.68
+DN-200452,2024-12-10,2024-12-16,CUST-1676,Taylor Watkins,Home Office,India,West,Florida,West Edward,91711,Furniture,Tables,PROD-7238,Market Tables,402.99,15,0.05,46.47,192.07
+DN-200453,2024-03-09,2024-03-17,CUST-1528,Dylan Valdez,Corporate,India,West,Pennsylvania,Stevenshire,29697,Office Supplies,Binders,PROD-8500,Adult Binders,2361.15,5,0.1,405.3,142.11
+DN-200454,2023-12-20,2024-01-02,CUST-1541,Christopher Frazier,Corporate,India,West,Kentucky,New Michael,10587,Furniture,Tables,PROD-8630,Adult Tables,4031.85,15,0.2,646.77,37.51
+DN-200455,2024-08-08,2024-08-21,CUST-1709,Carrie Dawson,Consumer,India,South,Mississippi,Steventown,84943,Office Supplies,Paper,PROD-4669,Mrs Paper,4234.32,6,0.15,437.52,168.6
+DN-200456,2024-01-14,2024-01-26,CUST-1688,Jessica Rodriguez,Consumer,India,West,Utah,North Ronaldstad,73389,Technology,Accessories,PROD-6695,Company Accessories,3325.58,18,0.2,350.54,106.73
+DN-200457,2025-03-19,2025-03-21,CUST-1055,Edwin Brown,Consumer,India,East,Nebraska,Bellview,50585,Technology,Accessories,PROD-4481,The Accessories,2163.78,19,0.05,203.83,27.45
+DN-200458,2025-01-10,2025-01-21,CUST-1519,Kaitlyn Serrano,Corporate,India,East,Georgia,West Krista,17653,Technology,Accessories,PROD-2512,Much Accessories,2094.11,7,0.15,132.2,194.55
+DN-200459,2025-07-10,2025-07-23,CUST-1557,Amy Hughes,Consumer,India,North,Texas,Watsonmouth,48639,Furniture,Tables,PROD-5003,Manage Tables,4307.91,3,0.05,928.53,93.84
+DN-200460,2024-03-02,2024-03-13,CUST-1483,Jonathan Martinez DDS,Consumer,India,North,Minnesota,South Amystad,10976,Furniture,Tables,PROD-3055,Next Tables,3462.86,14,0.15,320.49,125.39
+DN-200461,2025-06-15,2025-06-26,CUST-1122,Valerie Miller,Home Office,India,North,Oregon,Sotoland,14949,Technology,Copiers,PROD-6984,Production Copiers,215.78,18,0.2,13.86,14.15
+DN-200462,2024-12-30,2024-12-31,CUST-1136,Wendy Blackwell,Corporate,India,West,Maine,New Johnmouth,02959,Technology,Phones,PROD-8379,Oil Phones,1574.81,7,0.15,321.65,22.17
+DN-200463,2024-08-20,2024-09-03,CUST-1005,Lisa Dominguez,Home Office,India,North,Alaska,South Michelle,17035,Office Supplies,Labels,PROD-4605,Create Labels,2856.4,13,0.0,698.22,24.37
+DN-200464,2025-07-29,2025-07-31,CUST-1250,Benjamin Krueger,Consumer,India,West,Kansas,Sherryberg,50000,Technology,Accessories,PROD-6096,Agent Accessories,2547.12,2,0.05,360.03,128.31
+DN-200465,2024-05-07,2024-05-16,CUST-1120,Michael Knight,Consumer,India,East,Wyoming,Bethanyfurt,87760,Technology,Phones,PROD-9140,Add Phones,3145.78,19,0.15,210.71,70.07
+DN-200466,2025-03-02,2025-03-07,CUST-1621,Charles Woods,Corporate,India,East,Florida,Port Stacy,78569,Technology,Accessories,PROD-2374,Lawyer Accessories,158.19,18,0.05,14.92,137.69
+DN-200467,2025-02-21,2025-03-02,CUST-1784,Valerie Hunt,Consumer,India,North,Kansas,Allisonhaven,24061,Furniture,Chairs,PROD-6431,Success Chairs,1238.26,7,0.2,81.98,25.97
+DN-200468,2024-05-19,2024-05-20,CUST-1308,Angela Miller,Home Office,India,East,Ohio,South Bretthaven,74776,Technology,Copiers,PROD-6469,Each Copiers,4339.2,12,0.15,458.62,49.11
+DN-200469,2025-08-24,2025-09-03,CUST-1512,Christina Christian,Consumer,India,South,Pennsylvania,Jamesland,34570,Office Supplies,Binders,PROD-3986,Ready Binders,133.01,12,0.05,16.6,45.95
+DN-200470,2024-08-11,2024-08-18,CUST-1678,Dana Wilson,Home Office,India,South,Missouri,West Kelly,79275,Office Supplies,Labels,PROD-7217,These Labels,263.49,19,0.0,56.24,49.48
+DN-200471,2024-02-02,2024-02-07,CUST-1151,Allison Davis,Home Office,India,West,West Virginia,North Markborough,97577,Technology,Accessories,PROD-4014,Star Accessories,4687.09,6,0.05,1017.61,192.56
+DN-200472,2024-05-04,2024-05-12,CUST-1661,Kyle Sanders,Consumer,India,West,California,Lake Marthachester,30642,Furniture,Tables,PROD-5376,Evidence Tables,1781.28,8,0.2,272.07,148.98
+DN-200473,2024-07-27,2024-08-07,CUST-1223,Sharon Porter DDS,Corporate,India,South,Mississippi,East Tonya,38562,Technology,Copiers,PROD-8049,National Copiers,4150.09,9,0.05,480.78,158.76
+DN-200474,2025-04-20,2025-04-27,CUST-1207,Denise Lee,Corporate,India,East,Massachusetts,Whitneybury,99255,Furniture,Chairs,PROD-4647,Hospital Chairs,2721.78,14,0.0,432.21,154.68
+DN-200475,2025-02-14,2025-02-23,CUST-1391,Brandon Woods,Home Office,India,West,Illinois,Matastad,97877,Furniture,Chairs,PROD-1965,Low Chairs,1984.03,18,0.05,257.17,169.44
+DN-200476,2025-05-11,2025-05-23,CUST-1631,Victoria Mccormick,Home Office,India,West,Maryland,North Feliciaborough,97849,Office Supplies,Labels,PROD-2723,Result Labels,1913.14,10,0.2,320.06,79.83
+DN-200477,2024-06-03,2024-06-17,CUST-1432,Laura Ward,Home Office,India,South,North Dakota,Port Karen,09342,Furniture,Chairs,PROD-4718,Speech Chairs,473.06,14,0.05,66.73,58.63
+DN-200478,2024-01-09,2024-01-16,CUST-1353,Troy Webster,Corporate,India,West,Illinois,Mitchellhaven,05501,Office Supplies,Binders,PROD-1893,Television Binders,1462.79,8,0.05,109.23,73.98
+DN-200479,2025-10-10,2025-10-24,CUST-1763,Janet Weber,Home Office,India,East,Iowa,Westshire,44303,Technology,Copiers,PROD-8395,Dark Copiers,2157.01,10,0.1,382.33,59.27
+DN-200480,2025-03-14,2025-03-21,CUST-1763,Dawn Moore,Corporate,India,North,Wisconsin,North Christopher,83791,Technology,Phones,PROD-2561,Quickly Phones,3314.41,5,0.05,378.84,37.33
+DN-200481,2025-05-01,2025-05-15,CUST-1458,Brian Thompson,Corporate,India,East,Texas,Sheppardberg,31525,Furniture,Tables,PROD-6173,Check Tables,4336.86,11,0.0,396.26,83.4
+DN-200482,2025-01-18,2025-01-28,CUST-1523,Douglas Parker,Home Office,India,North,Louisiana,Evansland,15200,Technology,Copiers,PROD-8671,Agent Copiers,4836.7,4,0.05,976.15,82.21
+DN-200483,2024-03-29,2024-04-05,CUST-1790,Terry Martin,Home Office,India,South,New Mexico,South Nathan,44570,Office Supplies,Paper,PROD-9904,Floor Paper,455.11,1,0.1,98.64,190.08
+DN-200484,2025-03-20,2025-03-23,CUST-1774,Jack Adkins,Corporate,India,West,Ohio,Jeremystad,21740,Furniture,Bookcases,PROD-4093,History Bookcases,3035.08,11,0.05,420.22,151.69
+DN-200485,2025-06-19,2025-06-27,CUST-1518,Donald Smith,Home Office,India,West,Minnesota,East Melissashire,45112,Furniture,Chairs,PROD-4151,But Chairs,100.24,10,0.15,16.09,45.05
+DN-200486,2023-12-30,2024-01-06,CUST-1297,Jamie Arias,Home Office,India,South,Virginia,Riveraborough,68730,Office Supplies,Binders,PROD-3797,Election Binders,4598.81,17,0.05,912.85,136.78
+DN-200487,2025-03-09,2025-03-19,CUST-1217,Nicole Brown,Home Office,India,South,Louisiana,South Jennifer,85602,Technology,Phones,PROD-4372,Fast Phones,3049.09,11,0.1,499.06,156.05
+DN-200488,2025-10-24,2025-10-31,CUST-1091,Richard Drake,Consumer,India,West,Michigan,Lake Tannermouth,11423,Furniture,Tables,PROD-6064,Public Tables,944.89,16,0.15,97.41,75.98
+DN-200489,2025-08-31,2025-09-09,CUST-1763,Christian Lee,Home Office,India,South,Alaska,Port Evanside,01874,Technology,Phones,PROD-4955,Popular Phones,2101.9,3,0.05,202.53,66.91
+DN-200490,2025-03-24,2025-03-30,CUST-1645,Katie Moore,Corporate,India,North,Utah,North Jameschester,90694,Office Supplies,Labels,PROD-8993,Despite Labels,4746.96,1,0.15,514.31,64.3
+DN-200491,2025-11-10,2025-11-17,CUST-1196,Jon Jimenez,Home Office,India,West,Nevada,Katherinestad,10692,Technology,Copiers,PROD-1421,Goal Copiers,1254.87,16,0.1,138.35,68.8
+DN-200492,2024-02-03,2024-02-12,CUST-1323,Matthew Thomas,Consumer,India,South,Colorado,South Dawn,18831,Furniture,Tables,PROD-8741,Expect Tables,1246.46,20,0.0,268.16,12.75
+DN-200493,2025-04-07,2025-04-15,CUST-1479,Jordan Garcia,Corporate,India,South,Utah,Douglasfurt,39009,Office Supplies,Binders,PROD-2699,Design Binders,1251.57,10,0.05,65.41,49.05
+DN-200494,2025-10-16,2025-10-21,CUST-1508,Laura Douglas,Corporate,India,East,California,East Ruth,23088,Furniture,Bookcases,PROD-8640,Example Bookcases,737.19,11,0.1,143.55,112.43
+DN-200495,2024-11-17,2024-11-18,CUST-1305,Marcia Williams MD,Consumer,India,East,Georgia,Powellview,34416,Office Supplies,Labels,PROD-9699,Public Labels,1152.31,1,0.1,245.67,31.07
+DN-200496,2025-02-14,2025-02-20,CUST-1259,Keith Bennett,Consumer,India,South,Kentucky,South Curtis,65396,Technology,Copiers,PROD-9269,Information Copiers,1561.45,11,0.15,306.98,174.39
+DN-200497,2024-01-28,2024-02-05,CUST-1335,Anna Benson,Consumer,India,South,Alabama,East Timothy,76071,Office Supplies,Binders,PROD-7989,Oil Binders,2752.31,4,0.1,609.43,154.57
+DN-200498,2025-08-24,2025-09-01,CUST-1167,Felicia Hobbs,Home Office,India,West,Arkansas,Hubershire,82301,Office Supplies,Labels,PROD-3296,Work Labels,3719.12,1,0.2,564.85,101.06
+DN-200499,2025-08-11,2025-08-20,CUST-1136,Scott Wilson,Consumer,India,North,Massachusetts,Annaton,56180,Technology,Accessories,PROD-7783,Quickly Accessories,4045.18,19,0.15,348.76,76.25
+DN-200500,2024-11-11,2024-11-20,CUST-1375,John Hartman,Home Office,India,North,Alabama,Curtisburgh,39812,Furniture,Tables,PROD-4647,To Tables,2508.09,12,0.1,440.55,151.11
+DN-200501,2024-08-10,2024-08-12,CUST-1632,Gary Robinson,Corporate,India,East,Idaho,Smithbury,86877,Technology,Phones,PROD-5810,Series Phones,2416.89,16,0.05,503.75,137.88
+DN-200502,2025-06-01,2025-06-10,CUST-1204,Amy Schwartz,Consumer,India,East,Missouri,Kaylaborough,10182,Office Supplies,Binders,PROD-4700,Forward Binders,2980.59,6,0.05,527.15,92.31
+DN-200503,2025-08-24,2025-08-30,CUST-1649,Erica Simpson,Home Office,India,South,Ohio,North Katherine,22285,Technology,Accessories,PROD-4032,Hand Accessories,4429.5,7,0.0,237.01,83.5
+DN-200504,2024-12-10,2024-12-17,CUST-1193,John Goodman,Consumer,India,North,Delaware,Port Jacquelinetown,25383,Office Supplies,Binders,PROD-5028,Manager Binders,357.04,13,0.0,44.24,115.0
+DN-200505,2025-08-12,2025-08-15,CUST-1390,Mary Sweeney,Home Office,India,North,Massachusetts,New Christina,99179,Technology,Accessories,PROD-9027,Gas Accessories,3178.87,15,0.05,752.33,116.72
+DN-200506,2025-02-21,2025-03-07,CUST-1616,Richard Ellis,Home Office,India,West,Washington,Montgomeryfort,85976,Furniture,Tables,PROD-9432,Production Tables,1501.42,13,0.15,308.84,80.15
+DN-200507,2024-02-07,2024-02-14,CUST-1621,Veronica Lewis,Corporate,India,South,Florida,Port Gabrielview,58083,Technology,Phones,PROD-6416,Fund Phones,993.71,16,0.15,95.2,156.65
+DN-200508,2024-12-14,2024-12-20,CUST-1372,Jeffrey Franco,Home Office,India,North,Delaware,Salazarfurt,22815,Office Supplies,Binders,PROD-1593,Pay Binders,4374.59,2,0.1,405.14,17.71
+DN-200509,2024-04-14,2024-04-17,CUST-1246,Charles Garcia,Corporate,India,South,South Dakota,Beanborough,98691,Furniture,Tables,PROD-4262,Base Tables,2072.21,5,0.1,385.8,44.84
+DN-200510,2023-12-31,2024-01-10,CUST-1183,Mary Arnold,Home Office,India,North,South Carolina,North Derrickton,54088,Furniture,Bookcases,PROD-3308,Hour Bookcases,2100.51,10,0.2,337.61,20.82
+DN-200511,2024-02-16,2024-02-26,CUST-1538,Gerald Tucker,Home Office,India,West,Nevada,New Daniel,30630,Technology,Accessories,PROD-8701,Hit Accessories,2816.9,15,0.2,391.82,25.49
+DN-200512,2024-11-21,2024-11-23,CUST-1308,Susan Clark,Consumer,India,North,Alaska,West Robertport,52306,Furniture,Chairs,PROD-4368,Maybe Chairs,4925.56,13,0.15,739.39,167.07
+DN-200513,2024-07-29,2024-08-07,CUST-1658,Julie Delgado,Consumer,India,West,Arizona,South Darrellfort,35292,Technology,Copiers,PROD-3512,Tough Copiers,3444.9,4,0.15,406.97,137.56
+DN-200514,2025-08-13,2025-08-26,CUST-1493,Brandon Brown,Home Office,India,West,Missouri,North Karenview,62096,Furniture,Chairs,PROD-5651,Speech Chairs,908.47,20,0.15,49.15,173.12
+DN-200515,2024-03-03,2024-03-17,CUST-1268,David Watts PhD,Home Office,India,East,Tennessee,Amyland,53285,Technology,Phones,PROD-9923,Cause Phones,4665.98,2,0.1,276.49,197.22
+DN-200516,2025-11-21,2025-11-24,CUST-1177,Stuart Galvan,Home Office,India,North,Ohio,Lake Brianna,87457,Technology,Copiers,PROD-1011,Happy Copiers,353.45,18,0.1,74.53,19.12
+DN-200517,2025-05-26,2025-06-06,CUST-1689,Samantha Rose,Home Office,India,North,South Carolina,Candaceland,84961,Office Supplies,Paper,PROD-1289,Own Paper,1414.15,15,0.0,168.89,43.23
+DN-200518,2025-07-15,2025-07-16,CUST-1591,Jeffrey Rivera,Corporate,India,South,Montana,Francoside,13332,Technology,Copiers,PROD-4668,Impact Copiers,4722.68,16,0.0,564.73,172.98
+DN-200519,2025-04-21,2025-05-01,CUST-1106,Carol Hurley,Home Office,India,South,Massachusetts,East Kristinhaven,15866,Technology,Accessories,PROD-2594,Ten Accessories,4846.2,3,0.2,284.19,71.23
+DN-200520,2025-03-01,2025-03-11,CUST-1758,Edgar Meyer,Home Office,India,East,Maine,Kennedymouth,33420,Office Supplies,Paper,PROD-9295,Bag Paper,2224.08,18,0.15,317.38,67.75
+DN-200521,2024-09-07,2024-09-21,CUST-1080,Cathy Richardson,Home Office,India,East,Hawaii,West Taylor,65285,Furniture,Bookcases,PROD-7492,Student Bookcases,3597.42,16,0.2,686.99,165.86
+DN-200522,2024-11-01,2024-11-12,CUST-1269,Felicia Scott,Consumer,India,East,Oklahoma,New Derrick,37754,Office Supplies,Binders,PROD-4997,Century Binders,1983.26,19,0.0,258.7,34.01
+DN-200523,2024-01-18,2024-01-29,CUST-1260,Melissa Nguyen,Consumer,India,East,South Dakota,Jacksonshire,48778,Furniture,Tables,PROD-7249,Peace Tables,566.53,8,0.15,55.29,87.3
+DN-200524,2024-02-27,2024-03-07,CUST-1597,Joseph Burnett,Corporate,India,North,West Virginia,Laurenberg,44530,Office Supplies,Binders,PROD-7456,Name Binders,2850.23,9,0.2,395.58,34.32
+DN-200525,2024-12-26,2024-12-27,CUST-1019,Lindsay Walter,Home Office,India,North,Montana,Carlland,88315,Office Supplies,Binders,PROD-6668,Miss Binders,2599.23,15,0.1,572.34,45.27
+DN-200526,2025-10-17,2025-10-21,CUST-1744,Bruce Medina,Corporate,India,South,Minnesota,Port Lisa,42115,Technology,Phones,PROD-7377,Him Phones,1693.27,15,0.1,159.82,67.04
+DN-200527,2024-03-04,2024-03-17,CUST-1637,Paula Russell,Home Office,India,North,North Dakota,New Maryfurt,48576,Technology,Copiers,PROD-8857,Step Copiers,2875.53,18,0.05,188.82,32.81
+DN-200528,2025-05-06,2025-05-15,CUST-1171,Sandra Hill,Consumer,India,East,Oklahoma,Brandiland,00900,Technology,Copiers,PROD-7182,Wind Copiers,2929.89,17,0.0,606.39,53.44
+DN-200529,2024-03-04,2024-03-12,CUST-1258,Maria Francis,Home Office,India,East,Rhode Island,Grantmouth,59236,Furniture,Tables,PROD-7296,Board Tables,1258.09,5,0.2,164.23,22.9
+DN-200530,2024-08-24,2024-08-31,CUST-1757,Lisa Tucker,Home Office,India,North,Kansas,North Tracyport,25276,Technology,Phones,PROD-7295,Relationship Phones,4673.38,9,0.15,875.67,27.49
+DN-200531,2024-11-22,2024-11-24,CUST-1402,Angela Cooke,Home Office,India,West,New Mexico,Robertsonborough,15868,Office Supplies,Labels,PROD-3574,Which Labels,2030.68,9,0.15,319.44,83.22
+DN-200532,2023-12-21,2024-01-02,CUST-1693,Seth Valdez,Consumer,India,South,Vermont,Lanestad,93787,Furniture,Tables,PROD-7621,Environment Tables,1087.14,15,0.05,135.14,87.18
+DN-200533,2024-01-01,2024-01-14,CUST-1288,Larry Daniels,Consumer,India,North,Illinois,Port Steven,79420,Office Supplies,Labels,PROD-7855,This Labels,697.35,20,0.05,131.66,105.83
+DN-200534,2024-09-21,2024-09-23,CUST-1561,Joshua Romero,Consumer,India,West,Alabama,East Brentborough,92645,Technology,Phones,PROD-8651,Draw Phones,4915.77,10,0.0,884.92,121.18
+DN-200535,2024-01-07,2024-01-17,CUST-1537,Jason Simpson,Corporate,India,East,Vermont,Sarahmouth,69438,Furniture,Tables,PROD-2422,Will Tables,4689.02,20,0.15,941.76,129.74
+DN-200536,2024-09-01,2024-09-15,CUST-1460,Melissa Brown,Consumer,India,West,Wisconsin,Brianberg,13970,Furniture,Tables,PROD-1804,Certain Tables,1767.76,11,0.05,166.19,189.28
+DN-200537,2024-01-16,2024-01-18,CUST-1159,Jessica Vargas,Corporate,India,East,New York,South Donald,58608,Office Supplies,Labels,PROD-8766,Cover Labels,156.2,19,0.2,15.73,149.79
+DN-200538,2024-04-29,2024-05-08,CUST-1788,Joshua Woods,Consumer,India,West,Minnesota,Port Paigeview,26160,Technology,Accessories,PROD-4665,Work Accessories,4799.23,1,0.2,848.47,118.58
+DN-200539,2025-07-03,2025-07-09,CUST-1420,Judith Lopez,Corporate,India,South,Illinois,Rossbury,65890,Furniture,Tables,PROD-3894,But Tables,591.42,4,0.1,45.31,76.84
+DN-200540,2025-04-28,2025-05-11,CUST-1540,Gary Yoder,Consumer,India,East,Rhode Island,North Justin,06965,Technology,Copiers,PROD-4930,Character Copiers,1356.9,17,0.1,120.85,161.03
+DN-200541,2025-06-27,2025-07-01,CUST-1270,Amber Delacruz,Consumer,India,South,Montana,Lake Kurt,66947,Furniture,Tables,PROD-6842,Report Tables,688.43,20,0.05,72.53,17.88
+DN-200542,2025-03-07,2025-03-15,CUST-1765,Cody Andersen,Consumer,India,South,Alaska,Yorkfort,25812,Technology,Accessories,PROD-9165,Hot Accessories,3286.95,11,0.1,312.52,77.96
+DN-200543,2025-06-01,2025-06-13,CUST-1747,Jeffrey Chen,Corporate,India,North,California,Tylerfurt,57893,Office Supplies,Binders,PROD-6952,Magazine Binders,517.43,12,0.05,94.68,79.64
+DN-200544,2025-10-28,2025-11-06,CUST-1679,Jennifer Vargas,Home Office,India,East,Iowa,Michaelchester,95208,Furniture,Bookcases,PROD-6801,All Bookcases,4613.45,17,0.0,585.98,28.24
+DN-200545,2023-12-08,2023-12-22,CUST-1003,Andrew Wilson,Home Office,India,South,Minnesota,Port Tamara,78385,Office Supplies,Binders,PROD-4547,Mrs Binders,1897.06,17,0.05,234.54,93.18
+DN-200546,2025-08-18,2025-08-20,CUST-1528,Barbara Smith,Corporate,India,West,Rhode Island,Michelletown,10065,Furniture,Tables,PROD-3473,Campaign Tables,4963.31,5,0.0,883.09,85.27
+DN-200547,2024-06-09,2024-06-13,CUST-1295,Michael Berry,Consumer,India,North,Tennessee,Kellyberg,33866,Technology,Phones,PROD-1103,Evening Phones,2995.88,7,0.0,636.47,130.83
+DN-200548,2025-11-15,2025-11-19,CUST-1630,Michelle Arias,Corporate,India,East,Rhode Island,Judithborough,35888,Furniture,Tables,PROD-7092,Rock Tables,3109.47,4,0.2,430.81,74.46
+DN-200549,2025-02-10,2025-02-18,CUST-1740,Ashley Nguyen,Consumer,India,South,Delaware,Jeffreyfurt,05983,Furniture,Bookcases,PROD-5315,Relationship Bookcases,2368.09,3,0.0,220.24,124.12
+DN-200550,2024-04-27,2024-05-01,CUST-1246,Vincent Lee,Home Office,India,East,Alabama,Lake Jasonton,48744,Technology,Copiers,PROD-1305,Allow Copiers,2880.53,7,0.15,138.19,28.76
+DN-200551,2025-01-29,2025-02-01,CUST-1690,Morgan Page,Corporate,India,South,Rhode Island,Lake Sarah,28818,Furniture,Chairs,PROD-7087,Site Chairs,886.47,18,0.05,114.77,112.38
+DN-200552,2024-09-06,2024-09-12,CUST-1769,Maria Johnson,Home Office,India,South,Hawaii,Morganville,03822,Office Supplies,Labels,PROD-4879,Site Labels,556.8,2,0.1,55.71,43.93
+DN-200553,2024-04-12,2024-04-19,CUST-1326,Kimberly Sanchez,Home Office,India,East,Wyoming,Kristimouth,69870,Technology,Phones,PROD-9746,Hundred Phones,1276.58,11,0.15,65.26,85.87
+DN-200554,2025-02-28,2025-03-12,CUST-1647,Amber Matthews,Corporate,India,West,Vermont,Jesseton,74133,Technology,Copiers,PROD-4316,Result Copiers,3791.59,15,0.0,704.58,46.58
+DN-200555,2025-10-03,2025-10-06,CUST-1651,Caitlin Vance,Corporate,India,East,South Carolina,South Ashley,84482,Furniture,Chairs,PROD-7331,I Chairs,140.74,7,0.2,13.12,131.01
+DN-200556,2024-07-03,2024-07-16,CUST-1490,Diana Graham,Home Office,India,South,Florida,West Heatherborough,28771,Office Supplies,Binders,PROD-7231,Open Binders,2575.6,13,0.0,458.77,64.96
+DN-200557,2024-08-01,2024-08-13,CUST-1202,Cody Bell,Corporate,India,West,Alabama,Lisaton,67543,Office Supplies,Binders,PROD-9974,Hit Binders,996.02,11,0.1,220.33,91.32
+DN-200558,2024-08-16,2024-08-30,CUST-1719,Brandy Dominguez,Home Office,India,South,Louisiana,Rushshire,04519,Office Supplies,Labels,PROD-5365,Investment Labels,3436.76,19,0.1,752.75,134.96
+DN-200559,2024-12-08,2024-12-15,CUST-1519,Steven Cabrera,Corporate,India,West,Ohio,Randallborough,84147,Office Supplies,Binders,PROD-2610,Mr Binders,925.08,20,0.15,136.96,98.74
+DN-200560,2024-03-19,2024-03-21,CUST-1411,Betty Everett,Corporate,India,East,Tennessee,Robertsonburgh,16065,Furniture,Bookcases,PROD-9063,Team Bookcases,2888.31,12,0.2,289.17,106.16
+DN-200561,2024-03-30,2024-04-09,CUST-1013,Derrick Jenkins,Consumer,India,West,Wisconsin,Port Kelly,18337,Office Supplies,Paper,PROD-5369,Stay Paper,472.02,13,0.0,97.62,50.28
+DN-200562,2024-11-23,2024-12-07,CUST-1185,Troy Chavez,Consumer,India,East,Nebraska,Jakeborough,23934,Technology,Phones,PROD-4837,Happy Phones,4188.02,1,0.15,383.11,37.71
+DN-200563,2025-07-21,2025-07-24,CUST-1623,Victoria Medina,Corporate,India,South,New Mexico,Johnport,43204,Furniture,Tables,PROD-9086,Professional Tables,1049.96,20,0.0,203.1,124.82
+DN-200564,2024-06-03,2024-06-09,CUST-1674,Margaret Waters,Home Office,India,South,New York,Guerreroshire,04585,Furniture,Bookcases,PROD-7943,Give Bookcases,598.32,19,0.2,111.3,61.19
+DN-200565,2023-12-08,2023-12-21,CUST-1653,Tyler Nash,Home Office,India,East,Connecticut,Thomaston,54954,Office Supplies,Labels,PROD-7323,Us Labels,2051.15,11,0.1,142.08,177.4
+DN-200566,2025-08-18,2025-08-26,CUST-1164,Bradley Sanchez,Corporate,India,South,Texas,Jacquelineborough,65674,Office Supplies,Paper,PROD-2531,Painting Paper,3849.96,4,0.2,269.19,189.12
+DN-200567,2025-01-29,2025-02-12,CUST-1302,James Love,Home Office,India,East,Massachusetts,Anitaland,40743,Furniture,Tables,PROD-3134,Consumer Tables,3368.48,20,0.05,505.24,132.26
+DN-200568,2025-02-19,2025-02-23,CUST-1269,Ryan Fowler,Home Office,India,South,Arizona,Port Juantown,26411,Furniture,Bookcases,PROD-2115,Couple Bookcases,3950.19,2,0.15,801.45,173.54
+DN-200569,2025-11-26,2025-11-27,CUST-1680,Jacob Gomez,Consumer,India,South,Delaware,Lake Shelleyfort,11524,Furniture,Bookcases,PROD-6803,Newspaper Bookcases,4300.33,3,0.05,751.55,46.4
+DN-200570,2025-09-26,2025-10-06,CUST-1045,Tammy Lyons MD,Home Office,India,North,Pennsylvania,West Jessica,56224,Technology,Accessories,PROD-9095,Nearly Accessories,3911.64,2,0.2,706.83,109.19
+DN-200571,2024-08-08,2024-08-19,CUST-1111,Patrick Harrison,Corporate,India,West,Kansas,Bryanport,72569,Furniture,Chairs,PROD-9443,Simple Chairs,3106.31,10,0.1,156.98,97.31
+DN-200572,2025-01-04,2025-01-12,CUST-1511,Kevin Conway,Corporate,India,East,Louisiana,West Jefferyhaven,90779,Technology,Copiers,PROD-3681,Involve Copiers,2214.26,17,0.1,202.96,19.12
+DN-200573,2025-01-02,2025-01-05,CUST-1487,Michael Burke,Consumer,India,West,Maine,Zunigashire,49855,Technology,Copiers,PROD-8658,Mention Copiers,933.43,17,0.0,202.64,170.73
+DN-200574,2025-01-30,2025-02-07,CUST-1768,Shannon Smith,Home Office,India,North,Colorado,New Brandi,03911,Furniture,Chairs,PROD-7496,Sea Chairs,414.81,17,0.15,18.04,36.9
+DN-200575,2024-07-23,2024-08-04,CUST-1410,Alison Scott,Corporate,India,South,Georgia,West Brian,13683,Furniture,Bookcases,PROD-7373,Just Bookcases,4477.53,2,0.2,234.01,76.52
+DN-200576,2024-11-30,2024-12-12,CUST-1044,Frank Hogan,Home Office,India,West,Texas,Simontown,90679,Technology,Accessories,PROD-8133,Member Accessories,1501.56,17,0.05,285.2,160.45
+DN-200577,2025-05-15,2025-05-25,CUST-1138,Roy Williams,Home Office,India,North,Oklahoma,East Nicoleberg,31330,Technology,Phones,PROD-8139,Few Phones,1114.78,8,0.15,65.58,92.89
+DN-200578,2025-06-20,2025-06-25,CUST-1529,Linda Davis,Home Office,India,West,Arizona,Kennethton,59920,Technology,Copiers,PROD-4045,Season Copiers,4041.91,19,0.15,303.77,196.63
+DN-200579,2025-11-30,2025-12-14,CUST-1298,Debra Ashley,Corporate,India,North,Washington,Deniseland,04251,Technology,Phones,PROD-2942,Off Phones,2445.11,18,0.15,251.68,180.1
+DN-200580,2024-03-23,2024-03-31,CUST-1274,Stephanie Andrews,Consumer,India,East,New Hampshire,Woodsburgh,71359,Technology,Accessories,PROD-3050,There Accessories,4116.34,15,0.0,310.14,110.98
+DN-200581,2024-03-31,2024-04-13,CUST-1608,Melissa Gallagher,Consumer,India,North,Rhode Island,New Kristafort,39870,Office Supplies,Paper,PROD-9327,Professor Paper,4725.05,14,0.1,688.57,121.36
+DN-200582,2025-11-22,2025-12-02,CUST-1505,Steven Moreno,Corporate,India,West,Louisiana,Lake Thomasville,21186,Office Supplies,Paper,PROD-8655,Last Paper,1247.65,19,0.2,88.32,21.81
+DN-200583,2024-09-14,2024-09-26,CUST-1015,Gary Bates,Corporate,India,West,New York,Colonstad,78023,Technology,Phones,PROD-4414,Difficult Phones,1481.97,18,0.1,105.46,183.74
+DN-200584,2024-06-11,2024-06-20,CUST-1093,Caitlin Rivers,Home Office,India,South,Idaho,Anthonyburgh,14765,Furniture,Tables,PROD-3756,Example Tables,4233.57,14,0.1,449.06,135.39
+DN-200585,2025-06-28,2025-07-02,CUST-1425,Brian Clark,Corporate,India,North,Louisiana,Janetborough,03969,Technology,Copiers,PROD-4783,Successful Copiers,894.75,10,0.0,64.79,128.74
+DN-200586,2024-01-06,2024-01-13,CUST-1605,Crystal Curry,Consumer,India,North,Wisconsin,Lake Cynthia,99421,Furniture,Bookcases,PROD-1310,Standard Bookcases,4020.97,15,0.15,807.56,37.85
+DN-200587,2024-12-12,2024-12-19,CUST-1231,Howard Hernandez,Home Office,India,West,Mississippi,Riverahaven,76358,Technology,Copiers,PROD-5576,See Copiers,653.94,10,0.0,71.07,109.9
+DN-200588,2024-02-07,2024-02-12,CUST-1057,Mariah Hoffman DVM,Consumer,India,East,California,Donnamouth,86455,Office Supplies,Binders,PROD-9258,Record Binders,2278.47,2,0.0,365.5,61.89
+DN-200589,2024-11-27,2024-12-01,CUST-1787,Abigail Howe,Corporate,India,West,Utah,East Francis,42654,Office Supplies,Binders,PROD-4757,Want Binders,2070.96,16,0.05,424.02,88.45
+DN-200590,2025-02-22,2025-02-26,CUST-1468,Kevin Hamilton Jr.,Home Office,India,North,Oklahoma,Lake Chelsea,58713,Technology,Copiers,PROD-7464,Support Copiers,1930.57,7,0.2,118.37,129.02
+DN-200591,2025-03-17,2025-03-23,CUST-1361,Cory Graham,Home Office,India,North,Illinois,Mariahtown,97523,Office Supplies,Binders,PROD-6237,Theory Binders,4969.62,1,0.1,612.38,60.44
+DN-200592,2024-11-18,2024-12-01,CUST-1736,Brittany Gilbert,Home Office,India,North,Illinois,North Erinchester,37347,Technology,Copiers,PROD-1203,Part Copiers,1380.08,14,0.05,327.34,167.3
+DN-200593,2024-12-20,2025-01-03,CUST-1634,Raymond Burgess,Corporate,India,North,South Carolina,Shawnmouth,98021,Furniture,Bookcases,PROD-3870,Capital Bookcases,1149.06,4,0.05,240.17,46.69
+DN-200594,2025-09-10,2025-09-14,CUST-1044,Bryan Morris Jr.,Corporate,India,East,Minnesota,Rebeccatown,04252,Furniture,Bookcases,PROD-1206,Cause Bookcases,2357.95,20,0.05,495.05,189.67
+DN-200595,2024-01-10,2024-01-22,CUST-1780,Wesley Gilbert PhD,Consumer,India,North,Maine,East Courtney,26251,Furniture,Tables,PROD-2031,Stock Tables,1913.8,20,0.05,338.06,195.14
+DN-200596,2024-09-29,2024-10-02,CUST-1609,Sandra Rodriguez,Corporate,India,East,Idaho,South Julie,49999,Office Supplies,Labels,PROD-6937,Memory Labels,1180.21,4,0.15,78.71,186.67
+DN-200597,2024-11-30,2024-12-10,CUST-1540,Thomas Barrett,Home Office,India,East,Massachusetts,Fosterport,22279,Furniture,Bookcases,PROD-1931,Child Bookcases,497.17,14,0.1,96.39,77.77
+DN-200598,2024-08-08,2024-08-13,CUST-1532,Jessica Jones,Corporate,India,West,Tennessee,New Brandimouth,91075,Technology,Copiers,PROD-6286,Item Copiers,875.94,18,0.0,202.09,126.04
+DN-200599,2025-10-09,2025-10-13,CUST-1716,Thomas Morales,Corporate,India,West,North Dakota,Zacharyfort,05851,Office Supplies,Paper,PROD-9254,Develop Paper,3159.83,20,0.1,670.73,94.09
+DN-200600,2024-02-01,2024-02-09,CUST-1574,Rebecca Padilla,Corporate,India,North,Vermont,South John,48305,Technology,Phones,PROD-5880,Rather Phones,3100.28,6,0.0,224.93,78.94
+DN-200601,2024-12-15,2024-12-26,CUST-1297,Erin Hobbs,Consumer,India,East,Oregon,South Megan,15585,Technology,Phones,PROD-3112,Note Phones,4048.55,16,0.1,581.23,76.94
+DN-200602,2024-02-01,2024-02-03,CUST-1189,Scott Lucas,Corporate,India,West,Nebraska,Port Courtneychester,27313,Technology,Copiers,PROD-2528,Forward Copiers,2060.56,19,0.05,126.19,12.13
+DN-200603,2025-08-05,2025-08-13,CUST-1249,Daniel Knight,Home Office,India,South,Illinois,Port Jordan,85182,Furniture,Bookcases,PROD-3138,Alone Bookcases,2793.5,13,0.05,441.55,142.07
+DN-200604,2024-05-14,2024-05-20,CUST-1690,Joseph Ryan,Consumer,India,East,Idaho,Baileyburgh,65583,Furniture,Bookcases,PROD-9130,Analysis Bookcases,2287.23,2,0.15,406.8,82.67
+DN-200605,2025-09-28,2025-10-03,CUST-1786,Michael Garza,Consumer,India,North,North Dakota,West Daniel,52638,Technology,Phones,PROD-4019,Law Phones,1150.06,10,0.2,67.85,119.47
+DN-200606,2024-06-12,2024-06-13,CUST-1608,Brian Hanson II,Consumer,India,West,Nebraska,East Jonchester,01130,Furniture,Tables,PROD-2888,Two Tables,2797.5,3,0.1,192.68,53.8
+DN-200607,2024-11-14,2024-11-24,CUST-1451,Andrew Hernandez,Corporate,India,North,Oklahoma,Reedshire,48690,Technology,Phones,PROD-5473,Explain Phones,2876.38,6,0.0,573.69,134.58
+DN-200608,2024-12-18,2024-12-28,CUST-1302,Teresa Scott,Home Office,India,South,Washington,Port Amyport,12709,Technology,Phones,PROD-9036,Consumer Phones,2778.79,12,0.2,461.08,172.61
+DN-200609,2024-12-14,2024-12-26,CUST-1783,Pamela Phillips,Home Office,India,West,Vermont,Morrowbury,21026,Office Supplies,Paper,PROD-6645,Record Paper,4252.86,4,0.0,296.62,166.13
+DN-200610,2024-11-02,2024-11-06,CUST-1039,Rachel Stanley,Home Office,India,North,South Dakota,South Carolmouth,14009,Technology,Accessories,PROD-4627,Change Accessories,3870.18,20,0.15,412.4,19.8
+DN-200611,2024-01-27,2024-02-03,CUST-1781,Bradley Riley,Home Office,India,East,Montana,Rhondaberg,39105,Technology,Copiers,PROD-7143,Image Copiers,3505.94,4,0.1,695.05,76.12
+DN-200612,2025-03-28,2025-03-31,CUST-1747,Zachary Barber,Consumer,India,West,Maine,Port Jacqueline,11320,Technology,Accessories,PROD-4099,Budget Accessories,180.83,6,0.05,31.5,44.87
+DN-200613,2024-02-26,2024-03-07,CUST-1758,Bonnie Sutton,Home Office,India,North,South Carolina,East Brian,32282,Furniture,Chairs,PROD-8419,Short Chairs,4276.07,2,0.15,860.53,166.58
+DN-200614,2024-08-04,2024-08-12,CUST-1128,Kelly Payne,Consumer,India,South,Florida,Robersonhaven,31077,Furniture,Chairs,PROD-1503,Quality Chairs,917.04,16,0.15,90.61,138.18
+DN-200615,2025-02-08,2025-02-10,CUST-1391,Melinda Harrison,Home Office,India,East,Texas,Robertberg,05982,Office Supplies,Binders,PROD-9474,Finish Binders,3417.67,17,0.2,514.6,47.24
+DN-200616,2024-12-05,2024-12-11,CUST-1029,Meagan Young,Consumer,India,South,Texas,New Kaylamouth,47765,Office Supplies,Paper,PROD-7047,Activity Paper,4732.1,20,0.15,573.43,145.47
+DN-200617,2024-03-28,2024-04-11,CUST-1752,Matthew Jackson,Home Office,India,North,Nevada,Robertland,09820,Technology,Phones,PROD-6610,He Phones,432.84,9,0.05,25.33,27.87
+DN-200618,2024-10-19,2024-10-29,CUST-1152,Pam Cross,Corporate,India,East,Missouri,Courtneyburgh,42923,Technology,Phones,PROD-6018,Mouth Phones,407.68,16,0.05,37.92,10.2
+DN-200619,2024-01-05,2024-01-09,CUST-1216,Jesse Cole Jr.,Corporate,India,North,Nevada,South Stephanie,62168,Technology,Accessories,PROD-7721,Whose Accessories,2572.68,13,0.2,243.7,93.22
+DN-200620,2025-05-15,2025-05-21,CUST-1195,Alexa Bates,Consumer,India,East,Nevada,South Meganberg,57388,Technology,Phones,PROD-8985,Husband Phones,4866.48,13,0.05,841.63,26.14
+DN-200621,2025-11-05,2025-11-06,CUST-1403,Jeffrey Smith,Consumer,India,South,Iowa,South Tylerhaven,21275,Furniture,Bookcases,PROD-2128,Lead Bookcases,3719.31,18,0.05,544.73,155.8
+DN-200622,2025-11-17,2025-11-27,CUST-1425,Mark Fernandez,Consumer,India,West,Wyoming,North Brianland,34097,Technology,Accessories,PROD-4825,Prepare Accessories,3877.84,19,0.1,777.14,108.72
+DN-200623,2025-11-17,2025-11-22,CUST-1295,Jeffrey Patton,Home Office,India,East,Pennsylvania,North Angelamouth,77739,Furniture,Chairs,PROD-8628,Piece Chairs,242.46,9,0.0,47.15,26.67
+DN-200624,2025-09-18,2025-09-29,CUST-1069,Barry Johnson,Corporate,India,South,Oregon,Lauraside,36505,Office Supplies,Paper,PROD-7380,Short Paper,1168.99,2,0.15,83.38,183.89
+DN-200625,2024-09-28,2024-10-06,CUST-1046,Gail Thompson,Consumer,India,South,New Jersey,West Justinberg,25207,Furniture,Bookcases,PROD-3642,Mrs Bookcases,4804.47,5,0.0,601.39,13.28
+DN-200626,2025-01-23,2025-02-02,CUST-1377,Molly Jones,Corporate,India,East,Nevada,Matthewstad,09613,Furniture,Tables,PROD-6287,Page Tables,2682.25,11,0.0,307.81,96.12
+DN-200627,2024-05-20,2024-05-22,CUST-1016,Adam Le,Home Office,India,North,Alaska,South Jesseborough,97112,Office Supplies,Labels,PROD-2698,Name Labels,982.49,20,0.2,104.01,168.02
+DN-200628,2024-03-27,2024-04-01,CUST-1529,Joshua Edwards,Corporate,India,North,Minnesota,Emmafort,40901,Office Supplies,Binders,PROD-1715,Career Binders,2783.71,10,0.15,148.36,75.61
+DN-200629,2025-07-27,2025-08-03,CUST-1064,Dr. Elizabeth Brown DDS,Home Office,India,East,Maryland,South Justin,93303,Furniture,Chairs,PROD-1214,Message Chairs,844.71,2,0.2,110.4,160.9
+DN-200630,2025-11-16,2025-11-18,CUST-1565,Paul Love,Consumer,India,South,Missouri,Brownstad,47342,Technology,Copiers,PROD-8551,Should Copiers,371.83,18,0.0,81.24,52.9
+DN-200631,2025-06-02,2025-06-03,CUST-1523,Roberta Burch,Home Office,India,South,Kentucky,Lake Brandyland,77807,Technology,Copiers,PROD-8133,Care Copiers,3569.66,16,0.1,375.14,147.14
+DN-200632,2024-07-10,2024-07-24,CUST-1251,Deanna Fernandez,Consumer,India,South,Idaho,Wintersborough,75619,Furniture,Bookcases,PROD-5933,Provide Bookcases,508.23,7,0.05,114.43,24.31
+DN-200633,2024-08-26,2024-09-01,CUST-1254,Erik Jacobs,Consumer,India,South,Tennessee,Kurtchester,60202,Technology,Phones,PROD-7956,Including Phones,419.54,17,0.2,28.45,21.44
+DN-200634,2025-06-11,2025-06-22,CUST-1045,Kylie Mcdonald,Corporate,India,North,Alabama,Meganhaven,44385,Technology,Copiers,PROD-8820,Contain Copiers,4518.13,7,0.2,748.91,77.02
+DN-200635,2024-11-13,2024-11-27,CUST-1513,Lindsey Wheeler,Home Office,India,East,Wyoming,Lake Joyland,95236,Furniture,Bookcases,PROD-5661,Everybody Bookcases,4280.84,10,0.15,552.73,105.79
+DN-200636,2025-08-24,2025-08-31,CUST-1114,Laura Reyes,Consumer,India,North,Illinois,Natalieton,98543,Furniture,Tables,PROD-7897,By Tables,3226.0,12,0.1,479.86,143.95
+DN-200637,2025-06-28,2025-07-08,CUST-1763,Patrick Solomon,Corporate,India,West,New Hampshire,Thompsonmouth,77946,Furniture,Bookcases,PROD-5146,Military Bookcases,3725.32,11,0.1,283.6,31.45
+DN-200638,2024-03-17,2024-03-25,CUST-1125,Carl Wagner,Home Office,India,West,Oklahoma,West Jonathanport,33151,Technology,Accessories,PROD-5512,Too Accessories,642.05,11,0.15,132.75,41.22
+DN-200639,2025-06-04,2025-06-12,CUST-1749,Paul Flynn,Home Office,India,North,Pennsylvania,Rodriguezland,81361,Office Supplies,Paper,PROD-3034,Because Paper,1642.53,4,0.0,263.12,104.11
+DN-200640,2025-04-16,2025-04-22,CUST-1046,Victoria Buchanan,Consumer,India,North,Alaska,South Jacob,02768,Furniture,Tables,PROD-6433,Issue Tables,1558.56,20,0.05,319.85,37.77
+DN-200641,2024-02-16,2024-02-27,CUST-1193,Kimberly Peters,Consumer,India,South,Georgia,North Darren,48678,Technology,Accessories,PROD-8141,Physical Accessories,4764.05,9,0.05,372.06,87.05
+DN-200642,2025-05-28,2025-05-31,CUST-1180,George Wilson,Consumer,India,West,South Carolina,East Sean,51739,Furniture,Bookcases,PROD-5616,Purpose Bookcases,2841.55,6,0.1,604.93,119.02
+DN-200643,2024-09-19,2024-09-23,CUST-1200,Michael Brown,Consumer,India,East,North Carolina,Annechester,54247,Furniture,Chairs,PROD-3132,Example Chairs,177.22,14,0.0,21.27,146.41
+DN-200644,2024-05-02,2024-05-09,CUST-1222,John Lee,Consumer,India,East,Kansas,Tommyhaven,58907,Technology,Phones,PROD-2122,Himself Phones,3603.21,12,0.1,193.52,108.52
+DN-200645,2025-11-06,2025-11-09,CUST-1740,Roberto Hamilton,Home Office,India,West,North Dakota,Carolynfort,53551,Technology,Phones,PROD-8627,Amount Phones,3177.28,14,0.2,541.94,13.46
+DN-200646,2024-01-19,2024-01-20,CUST-1030,Sean Thomas,Consumer,India,East,West Virginia,East Rachel,66830,Furniture,Tables,PROD-1724,He Tables,3531.54,8,0.1,286.47,155.78
+DN-200647,2024-06-20,2024-07-04,CUST-1587,Tammy Phillips,Consumer,India,East,New Hampshire,South Luisside,30679,Technology,Phones,PROD-3219,Move Phones,2859.79,4,0.1,211.23,162.8
+DN-200648,2025-03-25,2025-04-08,CUST-1678,Megan Dougherty,Corporate,India,North,Arkansas,Brianfurt,75158,Technology,Accessories,PROD-2110,End Accessories,114.6,11,0.2,21.14,78.2
+DN-200649,2025-01-30,2025-02-02,CUST-1721,Tina Newman,Consumer,India,North,Kentucky,Mirandaburgh,47348,Office Supplies,Labels,PROD-6331,Good Labels,4137.04,6,0.0,525.43,195.93
+DN-200650,2025-03-04,2025-03-05,CUST-1682,Christy Reese,Home Office,India,South,Maryland,Michaelmouth,31931,Office Supplies,Paper,PROD-5979,Ahead Paper,345.64,16,0.0,56.57,162.28
+DN-200651,2025-04-28,2025-05-08,CUST-1422,Angela Warren,Consumer,India,South,Oklahoma,Morganmouth,39722,Furniture,Bookcases,PROD-7366,Toward Bookcases,3375.95,18,0.2,150.19,178.4
+DN-200652,2023-12-12,2023-12-26,CUST-1024,Janice Mcbride,Consumer,India,West,Tennessee,West Matthew,71390,Office Supplies,Labels,PROD-6961,Service Labels,3637.68,1,0.05,598.26,146.94
+DN-200653,2024-07-11,2024-07-23,CUST-1464,Nicholas Lee,Home Office,India,North,Oregon,Michaelstad,44321,Furniture,Bookcases,PROD-5431,Method Bookcases,3236.73,4,0.15,190.1,19.14
+DN-200654,2025-08-10,2025-08-18,CUST-1154,Carly Taylor,Consumer,India,West,New Mexico,Lake Sydney,50169,Office Supplies,Binders,PROD-1986,Budget Binders,586.57,15,0.0,50.82,74.08
+DN-200655,2025-03-27,2025-04-09,CUST-1548,Bryan Myers,Consumer,India,West,Arkansas,Michaelstad,88980,Technology,Accessories,PROD-5212,Factor Accessories,4444.93,10,0.15,319.06,67.37
+DN-200656,2024-01-04,2024-01-07,CUST-1250,Jessica Bridges,Consumer,India,West,Idaho,Danaburgh,06159,Furniture,Chairs,PROD-5838,Simply Chairs,3972.9,4,0.1,849.01,51.94
+DN-200657,2025-11-08,2025-11-14,CUST-1110,Mary Rivera,Corporate,India,North,Oklahoma,Lake Deannahaven,37972,Office Supplies,Labels,PROD-9944,West Labels,378.07,19,0.15,21.67,124.28
+DN-200658,2025-03-29,2025-04-08,CUST-1484,Cassandra Parker,Corporate,India,West,Alaska,Port Jon,02360,Office Supplies,Paper,PROD-7208,Reduce Paper,1949.09,13,0.1,362.8,143.37
+DN-200659,2024-02-14,2024-02-17,CUST-1505,Trevor Rice,Corporate,India,North,Kansas,New Victoria,46009,Furniture,Bookcases,PROD-7361,Response Bookcases,3443.93,20,0.1,179.57,199.84
+DN-200660,2024-01-02,2024-01-11,CUST-1669,Kayla Turner,Consumer,India,West,Maine,New Brandiberg,74323,Technology,Copiers,PROD-3870,Fund Copiers,2289.67,14,0.0,346.52,127.0
+DN-200661,2024-07-02,2024-07-09,CUST-1326,Veronica Gonzalez,Corporate,India,West,Arizona,Powellside,71770,Technology,Accessories,PROD-1505,According Accessories,2871.86,17,0.2,161.81,155.51
+DN-200662,2025-06-16,2025-06-29,CUST-1159,Barbara Williams,Corporate,India,South,Arizona,New Rebeccabury,94398,Office Supplies,Labels,PROD-3255,Decision Labels,1750.52,18,0.0,142.91,144.07
+DN-200663,2025-04-23,2025-04-24,CUST-1319,Gina Baker,Consumer,India,North,North Carolina,North Robert,32687,Office Supplies,Paper,PROD-3573,Give Paper,2084.63,9,0.1,204.37,58.11
+DN-200664,2025-05-25,2025-06-04,CUST-1220,David Wilson,Home Office,India,North,West Virginia,Campbellborough,57540,Technology,Phones,PROD-5131,Early Phones,649.31,2,0.05,95.09,129.76
+DN-200665,2025-07-24,2025-08-07,CUST-1781,Adam Flores,Home Office,India,West,North Carolina,Gregoryside,07093,Technology,Copiers,PROD-2887,Reach Copiers,2723.14,8,0.05,345.42,124.01
+DN-200666,2024-05-23,2024-05-24,CUST-1337,Katrina Coleman,Home Office,India,North,Hawaii,North Craig,38214,Office Supplies,Labels,PROD-3790,Factor Labels,781.01,8,0.2,143.99,181.0
+DN-200667,2025-02-06,2025-02-20,CUST-1672,Evelyn Smith,Consumer,India,East,Ohio,South Amandaberg,84664,Technology,Phones,PROD-4991,Report Phones,2431.64,9,0.2,347.22,106.01
+DN-200668,2025-07-09,2025-07-22,CUST-1514,Patrick Brown,Corporate,India,South,Wyoming,Jamesmouth,68355,Furniture,Bookcases,PROD-2077,Teach Bookcases,4911.76,8,0.15,324.61,41.94
+DN-200669,2025-11-18,2025-12-02,CUST-1097,Joann Johnson,Home Office,India,North,Utah,South Desiree,25684,Furniture,Bookcases,PROD-1903,Talk Bookcases,3080.44,15,0.0,768.87,59.86
+DN-200670,2024-09-13,2024-09-25,CUST-1391,Patricia Galloway,Corporate,India,North,West Virginia,Port Seanchester,96546,Furniture,Tables,PROD-7180,Life Tables,4272.36,7,0.05,630.87,39.2
+DN-200671,2025-11-14,2025-11-28,CUST-1736,Matthew Ray,Home Office,India,East,Nevada,Pereztown,76829,Furniture,Chairs,PROD-6729,Nice Chairs,3833.87,5,0.05,442.85,40.28
+DN-200672,2024-03-21,2024-03-23,CUST-1750,Margaret Vaughan,Consumer,India,East,Alabama,Yeseniastad,10279,Furniture,Bookcases,PROD-2073,Light Bookcases,254.15,11,0.2,45.79,81.7
+DN-200673,2024-12-13,2024-12-23,CUST-1702,Matthew Hamilton,Home Office,India,North,Montana,Lorrainefurt,17834,Office Supplies,Paper,PROD-6439,Store Paper,3429.12,11,0.2,147.65,106.95
+DN-200674,2024-04-15,2024-04-18,CUST-1021,Kimberly Miller,Consumer,India,South,Florida,Andrewburgh,26507,Furniture,Bookcases,PROD-8077,Himself Bookcases,4986.78,6,0.0,624.0,180.66
+DN-200675,2025-05-26,2025-05-27,CUST-1627,Michael Miller,Consumer,India,North,Tennessee,Douglasland,14293,Furniture,Chairs,PROD-6130,Sound Chairs,1058.91,11,0.05,103.05,84.49
+DN-200676,2024-10-26,2024-10-27,CUST-1467,Theresa Terry,Consumer,India,North,Oklahoma,South Tammychester,70012,Office Supplies,Binders,PROD-7384,Choose Binders,1916.25,11,0.1,168.34,98.7
+DN-200677,2023-12-10,2023-12-18,CUST-1361,Tim Hayes,Home Office,India,West,Iowa,Marshallland,71698,Office Supplies,Binders,PROD-8253,Professor Binders,1993.24,20,0.2,294.27,102.73
+DN-200678,2025-11-08,2025-11-13,CUST-1062,Gabriel Velasquez,Home Office,India,West,Mississippi,Lake Valeriefort,84816,Furniture,Chairs,PROD-5956,Successful Chairs,4767.08,6,0.15,373.66,40.92
+DN-200679,2024-10-10,2024-10-22,CUST-1402,Leon Richard,Consumer,India,South,New Hampshire,Lake Patrickburgh,38072,Technology,Copiers,PROD-8864,Still Copiers,117.7,9,0.2,9.6,182.62
+DN-200680,2025-01-08,2025-01-09,CUST-1584,Michael Doyle,Home Office,India,North,Idaho,Mariaport,55901,Furniture,Bookcases,PROD-8751,Court Bookcases,4599.95,7,0.15,448.56,102.53
+DN-200681,2025-05-13,2025-05-18,CUST-1728,Connie Crawford,Corporate,India,South,Tennessee,Brittneyshire,65156,Office Supplies,Paper,PROD-9188,Recently Paper,4358.92,18,0.05,401.99,123.57
+DN-200682,2024-02-20,2024-03-03,CUST-1781,Christina Brewer,Corporate,India,North,Oklahoma,Tamaraland,18472,Furniture,Bookcases,PROD-4111,Especially Bookcases,4273.14,7,0.0,810.05,176.83
+DN-200683,2024-06-18,2024-06-19,CUST-1686,David Cisneros,Consumer,India,East,Kentucky,Martinside,06086,Furniture,Bookcases,PROD-9280,Level Bookcases,1315.25,7,0.15,257.04,110.06
+DN-200684,2025-07-15,2025-07-18,CUST-1262,Julia Murray,Consumer,India,South,Pennsylvania,Port Valerie,89466,Furniture,Bookcases,PROD-1968,Hospital Bookcases,2979.96,7,0.05,327.1,175.27
+DN-200685,2025-11-09,2025-11-16,CUST-1594,James Paul,Consumer,India,North,Florida,Baileymouth,41560,Technology,Accessories,PROD-9289,Window Accessories,4641.33,1,0.05,937.02,156.4
+DN-200686,2025-04-12,2025-04-20,CUST-1076,Michael Eaton,Consumer,India,East,Florida,Port Craig,36132,Technology,Phones,PROD-7783,Walk Phones,4995.13,10,0.2,647.61,48.06
+DN-200687,2024-10-28,2024-10-30,CUST-1745,Megan Rowe,Home Office,India,East,Wyoming,Nicholsstad,99905,Technology,Accessories,PROD-4283,Appear Accessories,2847.34,4,0.0,302.06,49.43
+DN-200688,2024-07-14,2024-07-27,CUST-1241,Sandra Brown,Home Office,India,South,Nebraska,East James,70999,Office Supplies,Paper,PROD-7537,Same Paper,3951.7,16,0.0,491.24,98.47
+DN-200689,2025-04-06,2025-04-18,CUST-1062,Michelle Mason,Consumer,India,East,Idaho,Wilsonchester,42603,Office Supplies,Labels,PROD-1173,Issue Labels,1270.21,5,0.0,163.75,53.99
+DN-200690,2024-10-08,2024-10-18,CUST-1379,Peter Krause,Consumer,India,North,Nebraska,East Cassie,67652,Office Supplies,Paper,PROD-3511,Partner Paper,1215.09,20,0.05,167.95,88.25
+DN-200691,2024-01-05,2024-01-06,CUST-1340,Jeremy Mathews,Home Office,India,West,Nevada,Crosbystad,40485,Office Supplies,Paper,PROD-1846,Good Paper,3620.09,11,0.15,541.2,42.03
+DN-200692,2024-12-11,2024-12-15,CUST-1070,Vanessa Frazier,Consumer,India,East,Delaware,West Anne,38411,Office Supplies,Labels,PROD-9879,Officer Labels,2944.65,10,0.2,478.31,79.73
+DN-200693,2025-04-18,2025-04-21,CUST-1631,Robert Wolfe,Consumer,India,West,Illinois,Wallaceview,64881,Furniture,Chairs,PROD-2328,Must Chairs,4626.7,1,0.0,308.0,110.35
+DN-200694,2025-07-11,2025-07-13,CUST-1191,Mary Ramirez,Corporate,India,South,Washington,Crystalside,26111,Furniture,Bookcases,PROD-7826,Citizen Bookcases,425.07,4,0.0,62.21,132.92
+DN-200695,2025-01-22,2025-02-03,CUST-1148,Richard Armstrong,Home Office,India,East,Ohio,East Abigail,53707,Furniture,Bookcases,PROD-4877,Option Bookcases,1978.49,7,0.2,325.89,193.44
+DN-200696,2024-03-17,2024-03-22,CUST-1451,Michael Estrada,Consumer,India,West,Illinois,West Lawrence,70166,Furniture,Tables,PROD-1877,Different Tables,4819.02,6,0.05,866.34,178.85
+DN-200697,2025-06-10,2025-06-14,CUST-1044,Rebecca Zamora,Corporate,India,East,Missouri,South Steven,63495,Office Supplies,Labels,PROD-7805,Grow Labels,1145.58,7,0.0,60.86,39.57
+DN-200698,2025-04-25,2025-05-05,CUST-1736,Christine Richardson,Consumer,India,West,South Carolina,North Megan,77147,Office Supplies,Paper,PROD-3024,Expert Paper,2553.72,4,0.1,192.46,140.11
+DN-200699,2024-10-18,2024-10-25,CUST-1264,Tara Chavez,Home Office,India,South,Delaware,East Tiffany,13183,Office Supplies,Paper,PROD-1559,Piece Paper,247.66,7,0.1,29.23,155.19
+DN-200700,2024-09-14,2024-09-22,CUST-1726,Diane Gray,Corporate,India,South,Colorado,Calvinland,07436,Furniture,Bookcases,PROD-8049,Popular Bookcases,1778.67,12,0.2,289.95,105.06
+DN-200701,2024-01-10,2024-01-16,CUST-1777,Jared Smith,Consumer,India,East,New Hampshire,Port Nicoleborough,14764,Furniture,Chairs,PROD-6868,Able Chairs,934.9,19,0.1,126.05,43.04
+DN-200702,2024-12-17,2024-12-31,CUST-1381,Alyssa Mcfarland,Consumer,India,South,Maryland,Davidmouth,60924,Furniture,Bookcases,PROD-6882,Many Bookcases,3971.77,16,0.15,630.63,46.5
+DN-200703,2024-10-29,2024-11-09,CUST-1762,Erin Smith,Consumer,India,West,Utah,East Anthony,01746,Furniture,Tables,PROD-6056,Change Tables,2129.85,3,0.2,152.85,31.22
+DN-200704,2024-01-14,2024-01-27,CUST-1711,Deborah Francis,Consumer,India,South,Arizona,East Timothy,77067,Furniture,Chairs,PROD-9164,Already Chairs,3366.05,7,0.05,691.74,15.42
+DN-200705,2024-10-07,2024-10-18,CUST-1288,Amanda Irwin,Home Office,India,North,Massachusetts,Port Christy,61679,Furniture,Tables,PROD-8372,Large Tables,2147.87,11,0.0,325.64,25.95
+DN-200706,2024-07-20,2024-07-23,CUST-1580,Matthew Nicholson,Home Office,India,South,Maryland,Wallsfurt,48258,Technology,Accessories,PROD-8697,Clearly Accessories,1469.1,9,0.0,235.5,190.8
+DN-200707,2024-05-19,2024-05-22,CUST-1539,Erin Roberts,Home Office,India,South,North Carolina,Stephensburgh,38950,Office Supplies,Labels,PROD-5947,Another Labels,4670.25,13,0.05,1028.73,88.29
+DN-200708,2025-07-03,2025-07-17,CUST-1556,Adam Chambers,Corporate,India,South,California,Lynchside,16037,Furniture,Chairs,PROD-5713,Produce Chairs,3533.02,3,0.0,664.93,31.9
+DN-200709,2024-10-13,2024-10-26,CUST-1011,Jordan Stafford,Consumer,India,West,Missouri,North Nataliefort,77110,Office Supplies,Labels,PROD-1922,Point Labels,667.51,2,0.05,90.73,181.68
+DN-200710,2024-09-30,2024-10-04,CUST-1163,Cory Hall,Corporate,India,South,Illinois,North Teresachester,52428,Technology,Copiers,PROD-4690,Themselves Copiers,3048.18,9,0.2,494.74,163.29
+DN-200711,2025-07-21,2025-07-31,CUST-1720,Cindy Miranda,Corporate,India,South,Oklahoma,Dianafurt,13946,Technology,Copiers,PROD-9404,Real Copiers,4326.49,5,0.0,329.44,111.13
+DN-200712,2025-07-26,2025-07-27,CUST-1531,Shannon Tucker,Corporate,India,South,South Dakota,Reynoldsberg,09340,Technology,Phones,PROD-6680,Significant Phones,4376.16,18,0.2,305.59,54.04
+DN-200713,2025-10-01,2025-10-14,CUST-1650,Pamela Peterson,Consumer,India,South,Maine,North Shane,68388,Technology,Phones,PROD-9079,Well Phones,3333.13,8,0.05,290.61,107.69
+DN-200714,2024-08-14,2024-08-21,CUST-1469,Natasha Santana,Home Office,India,East,Maine,Williamton,57806,Technology,Phones,PROD-2918,Subject Phones,268.16,2,0.1,36.11,32.85
+DN-200715,2024-10-20,2024-11-02,CUST-1617,Jordan Dougherty,Corporate,India,East,Minnesota,Natashatown,41158,Furniture,Chairs,PROD-5202,High Chairs,4558.29,6,0.1,433.91,174.73
+DN-200716,2024-10-31,2024-11-06,CUST-1038,Thomas Snyder,Consumer,India,South,Florida,West Sarah,96751,Furniture,Tables,PROD-8502,Line Tables,1088.33,1,0.15,119.61,191.36
+DN-200717,2025-11-08,2025-11-14,CUST-1505,Pamela Atkinson,Home Office,India,North,Colorado,Jenniferville,83057,Technology,Accessories,PROD-2266,Law Accessories,4064.36,2,0.15,453.87,81.01
+DN-200718,2025-11-27,2025-12-04,CUST-1190,Katie Velez,Corporate,India,South,Michigan,East Nicholashaven,50868,Technology,Phones,PROD-5979,Word Phones,196.24,2,0.15,8.53,48.56
+DN-200719,2025-08-25,2025-09-08,CUST-1488,Felicia Swanson,Corporate,India,North,Nevada,Cooperbury,77932,Technology,Copiers,PROD-4431,You Copiers,4589.05,5,0.2,698.88,159.08
+DN-200720,2025-09-10,2025-09-15,CUST-1340,Alexander Irwin,Consumer,India,West,Virginia,East Brittany,11335,Office Supplies,Binders,PROD-8666,Simply Binders,177.77,14,0.0,12.78,42.9
+DN-200721,2025-10-14,2025-10-18,CUST-1020,Sarah Camacho,Corporate,India,West,Illinois,Browntown,10437,Furniture,Chairs,PROD-4518,Break Chairs,995.21,14,0.2,187.79,119.39
+DN-200722,2024-12-06,2024-12-20,CUST-1377,Barbara Rosales,Consumer,India,South,Delaware,Sandraside,78279,Furniture,Chairs,PROD-3090,Size Chairs,3033.56,9,0.1,522.08,152.28
+DN-200723,2024-11-05,2024-11-12,CUST-1271,Curtis Chandler,Corporate,India,East,New Hampshire,Port Joseside,76949,Technology,Phones,PROD-2227,Add Phones,2300.07,8,0.1,365.62,175.17
+DN-200724,2025-08-10,2025-08-24,CUST-1327,Mary Bell,Consumer,India,East,California,Port Michaelchester,51421,Technology,Copiers,PROD-5984,Man Copiers,1902.53,7,0.1,196.14,115.03
+DN-200725,2024-09-05,2024-09-12,CUST-1092,Brandon Chen,Corporate,India,South,Kentucky,Johnsonville,07727,Technology,Accessories,PROD-4225,Condition Accessories,1121.57,16,0.15,48.61,19.18
+DN-200726,2024-04-13,2024-04-22,CUST-1399,Travis Kennedy,Consumer,India,East,Oklahoma,Garciamouth,87087,Technology,Copiers,PROD-3100,Authority Copiers,1646.58,13,0.15,324.38,137.22
+DN-200727,2024-05-03,2024-05-17,CUST-1264,Michael Walker,Consumer,India,South,Illinois,South Holly,21609,Office Supplies,Labels,PROD-7038,Thing Labels,3094.65,18,0.0,341.26,106.07
+DN-200728,2025-11-20,2025-11-26,CUST-1661,Andrew Reyes,Consumer,India,South,Louisiana,Anafurt,61844,Office Supplies,Paper,PROD-1314,Image Paper,210.87,13,0.15,35.3,168.99
+DN-200729,2024-07-02,2024-07-16,CUST-1702,Pedro Williams,Corporate,India,East,Michigan,Wallport,77391,Office Supplies,Paper,PROD-7296,Face Paper,2153.62,16,0.05,312.41,188.14
+DN-200730,2024-06-13,2024-06-15,CUST-1750,Wyatt King,Corporate,India,East,Missouri,New Kathleenmouth,61134,Furniture,Chairs,PROD-7310,Leave Chairs,4816.44,19,0.1,833.47,80.29
+DN-200731,2025-06-08,2025-06-19,CUST-1164,Jeremy Nelson,Consumer,India,East,Missouri,Emilyport,11484,Technology,Phones,PROD-2171,Rule Phones,4028.82,3,0.05,622.29,103.51
+DN-200732,2024-01-14,2024-01-20,CUST-1226,Phillip Bell,Consumer,India,West,Hawaii,Brittanyville,91735,Furniture,Tables,PROD-3985,Knowledge Tables,4060.69,16,0.05,941.17,150.85
+DN-200733,2025-08-02,2025-08-12,CUST-1204,Tina Montoya,Corporate,India,South,Maine,Fowlerton,63347,Office Supplies,Labels,PROD-2841,Manage Labels,4893.17,1,0.0,493.0,67.98
+DN-200734,2024-03-20,2024-04-01,CUST-1291,Joseph Shields,Consumer,India,West,Arizona,Port Annafort,61853,Technology,Phones,PROD-1466,Require Phones,2106.26,3,0.1,271.24,95.82
+DN-200735,2025-09-21,2025-09-25,CUST-1443,Kayla Crawford,Corporate,India,West,New Jersey,Mccoyton,36193,Technology,Phones,PROD-7541,Able Phones,3325.57,13,0.0,235.69,170.51
+DN-200736,2024-12-01,2024-12-07,CUST-1406,Kelsey Jordan,Corporate,India,West,New York,Lake Ashley,28066,Furniture,Bookcases,PROD-4529,Social Bookcases,4123.1,5,0.05,286.63,166.26
+DN-200737,2025-07-15,2025-07-29,CUST-1736,Susan Baker,Consumer,India,West,Arkansas,South Lesliefort,11696,Office Supplies,Paper,PROD-6093,Later Paper,492.65,7,0.2,80.18,36.78
+DN-200738,2025-10-11,2025-10-16,CUST-1729,Janet Francis,Consumer,India,North,Wyoming,Lake Donna,52297,Technology,Accessories,PROD-9568,Term Accessories,2110.97,19,0.2,204.9,109.53
+DN-200739,2025-05-06,2025-05-10,CUST-1657,Ashley Thompson,Corporate,India,South,Delaware,New Jacob,04491,Technology,Copiers,PROD-6386,Though Copiers,685.25,18,0.05,84.01,146.54
+DN-200740,2024-09-19,2024-09-20,CUST-1031,Jordan Munoz,Home Office,India,North,Maryland,Bakerhaven,96078,Office Supplies,Paper,PROD-1698,Event Paper,2532.5,19,0.15,381.65,66.23
+DN-200741,2025-01-17,2025-01-24,CUST-1694,Melissa Myers,Corporate,India,East,Kansas,Lake Amyberg,32008,Office Supplies,Binders,PROD-1328,Point Binders,4705.68,5,0.1,266.54,78.39
+DN-200742,2024-02-06,2024-02-17,CUST-1393,Dawn Reeves,Corporate,India,South,Ohio,Torrestown,46094,Furniture,Tables,PROD-4829,Add Tables,4359.22,11,0.0,414.05,60.36
+DN-200743,2024-10-08,2024-10-16,CUST-1416,Laura Smith,Corporate,India,West,South Carolina,Reyesbury,63245,Office Supplies,Binders,PROD-8640,Act Binders,2269.88,17,0.15,385.82,128.32
+DN-200744,2025-08-07,2025-08-13,CUST-1652,Tina Moran,Corporate,India,South,South Carolina,New Dianatown,70055,Furniture,Bookcases,PROD-8489,Low Bookcases,2783.56,20,0.2,121.6,50.88
+DN-200745,2024-03-28,2024-04-03,CUST-1745,David Bates,Consumer,India,West,Wisconsin,Lake Samuel,08903,Furniture,Tables,PROD-2589,Quickly Tables,500.7,12,0.05,90.53,73.21
+DN-200746,2024-08-11,2024-08-17,CUST-1241,Lynn Gardner,Corporate,India,South,Virginia,Davidhaven,28845,Technology,Accessories,PROD-1599,Just Accessories,121.39,9,0.15,7.56,137.51
+DN-200747,2024-09-17,2024-09-19,CUST-1064,Kelly Ward,Corporate,India,West,Arkansas,North Laurenside,03587,Office Supplies,Labels,PROD-5331,Win Labels,1042.83,13,0.05,243.25,152.72
+DN-200748,2025-10-01,2025-10-07,CUST-1072,Samuel Wright,Home Office,India,West,Pennsylvania,West Shaunland,36822,Office Supplies,Paper,PROD-7032,Produce Paper,1050.1,13,0.1,79.46,94.6
+DN-200749,2024-08-18,2024-08-27,CUST-1739,Emily Brown,Consumer,India,South,Colorado,North Jessica,09075,Technology,Phones,PROD-6445,Ahead Phones,3341.57,1,0.0,259.86,48.21
+DN-200750,2025-06-30,2025-07-09,CUST-1052,Stephen Phillips,Corporate,India,South,Oregon,Lake Alexandertown,28079,Furniture,Tables,PROD-8740,Source Tables,2350.16,1,0.15,158.34,26.38
+DN-200751,2025-08-15,2025-08-18,CUST-1088,Dylan Smith,Home Office,India,East,Virginia,Marystad,28566,Office Supplies,Binders,PROD-6469,Call Binders,4869.66,4,0.2,540.02,106.73
+DN-200752,2025-10-02,2025-10-03,CUST-1198,Regina Haley,Home Office,India,East,Nevada,Christinehaven,70143,Technology,Accessories,PROD-2875,President Accessories,4858.26,1,0.2,825.05,160.03
+DN-200753,2025-06-27,2025-07-11,CUST-1107,Heather Adams,Corporate,India,North,Indiana,Lopezmouth,55250,Office Supplies,Labels,PROD-3825,Doctor Labels,4093.18,20,0.2,335.11,184.03
+DN-200754,2024-01-22,2024-01-23,CUST-1578,Amber Ross,Consumer,India,South,Ohio,Martintown,32564,Furniture,Bookcases,PROD-2980,Everyone Bookcases,3198.93,2,0.1,207.58,41.81
+DN-200755,2023-12-06,2023-12-07,CUST-1240,Adrienne Douglas,Consumer,India,West,Rhode Island,Millsmouth,73361,Technology,Phones,PROD-3313,Society Phones,4690.95,17,0.15,995.22,16.0
+DN-200756,2024-05-05,2024-05-13,CUST-1262,Brenda Jones,Corporate,India,East,Kentucky,Hollyport,05707,Technology,Accessories,PROD-8588,Professor Accessories,2111.48,12,0.15,261.84,11.25
+DN-200757,2024-11-10,2024-11-14,CUST-1103,Grant Nelson,Corporate,India,West,Arkansas,Port Nancyville,82657,Furniture,Bookcases,PROD-4057,Against Bookcases,1343.47,18,0.05,178.14,92.16
+DN-200758,2024-05-30,2024-06-09,CUST-1041,Michael Bruce,Home Office,India,East,Delaware,Markberg,03614,Office Supplies,Labels,PROD-5883,Month Labels,2782.92,9,0.2,334.37,81.62
+DN-200759,2024-08-12,2024-08-21,CUST-1230,Michael Thomas,Corporate,India,East,Indiana,Murrayfurt,24663,Office Supplies,Labels,PROD-6223,Two Labels,2902.97,9,0.05,468.15,25.8
+DN-200760,2025-04-26,2025-04-29,CUST-1786,Dr. Victor Diaz,Corporate,India,South,Alabama,North Tammy,47731,Technology,Copiers,PROD-2337,Hotel Copiers,4673.74,16,0.1,477.62,165.69
+DN-200761,2025-05-19,2025-05-23,CUST-1228,Christopher Shaffer,Home Office,India,South,Rhode Island,Alyssatown,24980,Office Supplies,Paper,PROD-9852,Instead Paper,2606.56,18,0.05,568.92,41.51
+DN-200762,2024-06-19,2024-06-29,CUST-1210,Robert Logan,Consumer,India,North,Delaware,Port Anna,82865,Technology,Copiers,PROD-7793,Point Copiers,980.75,15,0.15,96.88,170.03
+DN-200763,2024-10-24,2024-11-07,CUST-1184,Debra Oliver,Consumer,India,South,Kansas,Conwayburgh,61291,Office Supplies,Labels,PROD-8979,Up Labels,907.19,4,0.0,194.8,28.64
+DN-200764,2025-08-31,2025-09-08,CUST-1183,Kimberly Pratt,Consumer,India,North,Kansas,Mooreview,67944,Furniture,Bookcases,PROD-1211,Light Bookcases,4906.29,9,0.05,554.92,180.56
+DN-200765,2025-02-27,2025-03-10,CUST-1790,Laura Wood,Corporate,India,West,Kentucky,Boothborough,20719,Technology,Accessories,PROD-8660,Happen Accessories,3176.48,19,0.1,201.4,74.68
+DN-200766,2025-03-17,2025-03-27,CUST-1700,Sarah Peterson,Corporate,India,East,New Mexico,Lisaton,59158,Office Supplies,Paper,PROD-2115,Ahead Paper,1546.48,9,0.0,122.74,45.58
+DN-200767,2024-12-31,2025-01-14,CUST-1128,Ricky Levine,Consumer,India,West,New York,Avilachester,94456,Furniture,Bookcases,PROD-5783,Character Bookcases,1762.72,17,0.05,217.05,31.89
+DN-200768,2025-08-27,2025-09-03,CUST-1372,Jason Stokes,Consumer,India,North,New York,Jonesville,26176,Furniture,Chairs,PROD-7250,Effort Chairs,437.33,19,0.1,47.57,32.09
+DN-200769,2025-08-25,2025-09-07,CUST-1170,Bryan Woods,Consumer,India,South,New York,Johnville,86366,Office Supplies,Binders,PROD-9683,Fall Binders,946.74,9,0.15,76.41,186.04
+DN-200770,2023-12-18,2023-12-20,CUST-1178,Kelsey Wilson,Consumer,India,South,Hawaii,North Brian,14467,Office Supplies,Paper,PROD-2751,Agency Paper,2117.37,5,0.0,221.32,77.87
+DN-200771,2024-07-07,2024-07-16,CUST-1352,Benjamin Gordon,Corporate,India,South,Montana,East Dominicport,40658,Office Supplies,Labels,PROD-5762,Difference Labels,4769.66,12,0.15,225.8,197.16
+DN-200772,2024-07-30,2024-08-03,CUST-1052,Helen Keller,Home Office,India,East,North Dakota,South Graceshire,46313,Furniture,Tables,PROD-5821,Prepare Tables,2769.85,7,0.0,240.96,117.86
+DN-200773,2024-10-29,2024-11-01,CUST-1518,Jacqueline Long,Home Office,India,South,Virginia,Andreburgh,87370,Technology,Phones,PROD-4209,Though Phones,881.48,8,0.05,187.94,52.57
+DN-200774,2025-09-27,2025-10-01,CUST-1256,Ronald Jones,Home Office,India,East,Vermont,New Sarahburgh,76663,Technology,Copiers,PROD-7943,Time Copiers,1206.47,19,0.05,144.1,136.33
+DN-200775,2025-07-27,2025-08-09,CUST-1129,Aaron Clark,Home Office,India,South,Missouri,West Craigville,41225,Office Supplies,Paper,PROD-9242,Action Paper,819.71,4,0.2,102.13,112.97
+DN-200776,2025-10-15,2025-10-18,CUST-1496,Angela Mclaughlin,Consumer,India,West,Florida,Matthewville,45043,Furniture,Tables,PROD-1974,Teach Tables,2507.73,15,0.05,359.72,170.8
+DN-200777,2025-06-06,2025-06-13,CUST-1402,Cheyenne Jenkins,Consumer,India,North,South Carolina,South Robertchester,20136,Furniture,Chairs,PROD-5067,Appear Chairs,1374.01,13,0.1,72.36,101.42
+DN-200778,2025-09-22,2025-09-24,CUST-1795,Mike Valdez,Corporate,India,South,Iowa,West David,17479,Office Supplies,Binders,PROD-1298,Yard Binders,55.34,1,0.05,4.22,172.88
+DN-200779,2025-10-25,2025-11-02,CUST-1587,Vanessa Moore,Corporate,India,South,Wyoming,Lisaview,10298,Technology,Copiers,PROD-4138,Which Copiers,1417.21,13,0.2,281.22,163.18
+DN-200780,2024-12-24,2025-01-06,CUST-1074,Robert Webb,Home Office,India,West,Florida,South Garychester,47011,Office Supplies,Binders,PROD-5901,Show Binders,639.5,7,0.15,40.64,133.42
+DN-200781,2025-10-09,2025-10-19,CUST-1169,Cristian Cole,Home Office,India,North,Colorado,Paceland,57449,Technology,Accessories,PROD-7167,Market Accessories,2910.25,6,0.2,537.56,197.14
+DN-200782,2024-08-21,2024-08-29,CUST-1620,Paul Young,Home Office,India,West,Florida,Davidburgh,37362,Furniture,Chairs,PROD-6898,Fall Chairs,4936.67,15,0.2,391.45,125.0
+DN-200783,2024-05-25,2024-06-02,CUST-1662,Philip Bray,Corporate,India,South,Connecticut,Everettmouth,39953,Office Supplies,Labels,PROD-2149,Campaign Labels,1001.86,14,0.05,131.02,24.25
+DN-200784,2025-10-13,2025-10-27,CUST-1158,Richard Hubbard,Consumer,India,West,Michigan,Scottfurt,33600,Furniture,Bookcases,PROD-7404,Federal Bookcases,2659.19,11,0.15,526.98,135.83
+DN-200785,2025-07-20,2025-07-27,CUST-1291,Susan Hayes,Home Office,India,South,South Dakota,Matamouth,46839,Office Supplies,Binders,PROD-1537,Kitchen Binders,3795.11,9,0.15,481.47,26.44
+DN-200786,2025-07-07,2025-07-10,CUST-1055,Billy Kim,Consumer,India,North,New Jersey,Melissaburgh,61336,Furniture,Tables,PROD-6542,Land Tables,2144.75,2,0.15,415.67,180.79
+DN-200787,2025-04-17,2025-04-22,CUST-1208,Cynthia Mayer,Corporate,India,South,Kentucky,Deleonmouth,34555,Office Supplies,Binders,PROD-7004,Security Binders,1970.43,4,0.15,289.05,86.12
+DN-200788,2025-10-05,2025-10-17,CUST-1768,Samantha Hicks DVM,Home Office,India,South,Louisiana,East Megan,10468,Furniture,Chairs,PROD-5350,Compare Chairs,3704.24,19,0.05,480.6,114.1
+DN-200789,2024-06-23,2024-06-24,CUST-1068,Stacy Blevins,Corporate,India,North,Wyoming,North Daisyborough,22542,Technology,Phones,PROD-9690,Always Phones,3351.66,1,0.05,445.91,19.38
+DN-200790,2024-01-22,2024-02-02,CUST-1787,Rhonda Phillips,Consumer,India,South,Oklahoma,New Yvonne,60357,Furniture,Bookcases,PROD-1507,Woman Bookcases,2289.38,14,0.05,390.66,79.66
+DN-200791,2025-05-25,2025-06-03,CUST-1365,Denise Hale,Corporate,India,North,Oklahoma,Lake Beverly,95794,Office Supplies,Labels,PROD-1136,Direction Labels,1141.74,19,0.15,237.48,141.24
+DN-200792,2024-09-18,2024-09-21,CUST-1378,Rachel Dominguez,Home Office,India,East,Iowa,South Anthonyhaven,74249,Furniture,Chairs,PROD-9588,Include Chairs,2741.04,18,0.15,393.53,173.46
+DN-200793,2025-09-08,2025-09-22,CUST-1114,Kimberly Blair,Consumer,India,South,Utah,New Crystal,35466,Office Supplies,Labels,PROD-6903,Go Labels,273.58,10,0.05,32.97,172.65
+DN-200794,2024-02-20,2024-02-28,CUST-1050,Sherry Oconnell,Consumer,India,North,Connecticut,Lake Megantown,15458,Furniture,Chairs,PROD-8428,Safe Chairs,4707.03,5,0.05,730.93,69.68
+DN-200795,2025-07-17,2025-07-21,CUST-1624,Denise Murphy,Consumer,India,East,Michigan,Jasonstad,46347,Office Supplies,Binders,PROD-1794,Writer Binders,920.18,2,0.2,168.18,142.75
+DN-200796,2024-01-23,2024-01-28,CUST-1145,Ryan Dean,Home Office,India,North,Mississippi,Heidichester,67487,Technology,Copiers,PROD-3854,Join Copiers,4666.5,2,0.15,208.46,44.16
+DN-200797,2024-01-15,2024-01-28,CUST-1047,Timothy Willis,Corporate,India,West,Kansas,Brownmouth,79383,Technology,Accessories,PROD-5432,Forward Accessories,3734.0,18,0.0,860.5,160.31
+DN-200798,2025-07-03,2025-07-16,CUST-1628,Mark Hendricks,Consumer,India,South,Alaska,Garyton,32470,Office Supplies,Labels,PROD-7782,Two Labels,2424.35,10,0.2,374.34,93.29
+DN-200799,2025-10-18,2025-10-25,CUST-1152,David Day,Consumer,India,South,Oregon,Kellichester,60514,Furniture,Tables,PROD-4570,Four Tables,2520.84,1,0.0,298.94,164.88
+DN-200800,2024-01-05,2024-01-14,CUST-1325,Jason Duncan,Home Office,India,South,Delaware,Lake Christieport,12511,Furniture,Chairs,PROD-9608,Worry Chairs,1774.03,11,0.05,340.28,168.96
+DN-200801,2025-11-16,2025-11-19,CUST-1403,Tony Norman,Corporate,India,East,Connecticut,Corychester,18556,Office Supplies,Paper,PROD-4194,Gas Paper,4838.63,12,0.0,585.42,135.42
+DN-200802,2024-05-23,2024-06-04,CUST-1591,Hannah Martinez,Consumer,India,East,California,Matthewport,74173,Furniture,Bookcases,PROD-9617,Attack Bookcases,1346.87,8,0.05,225.82,49.16
+DN-200803,2025-10-26,2025-10-31,CUST-1696,Jennifer Thornton,Corporate,India,West,Louisiana,East Jennifer,90442,Office Supplies,Binders,PROD-7041,Difference Binders,1584.63,1,0.2,215.21,153.52
+DN-200804,2024-09-21,2024-10-03,CUST-1364,Elizabeth Williams,Consumer,India,South,Virginia,Fernandoton,08399,Technology,Copiers,PROD-2919,Rise Copiers,466.59,19,0.2,25.28,29.73
+DN-200805,2024-06-07,2024-06-11,CUST-1370,Stacey Gallagher,Consumer,India,South,Alaska,East Julie,55140,Office Supplies,Paper,PROD-7809,Night Paper,3913.81,9,0.15,426.12,134.25
+DN-200806,2023-12-19,2023-12-31,CUST-1546,Adam Rodriguez,Home Office,India,East,Mississippi,East Amy,61004,Office Supplies,Labels,PROD-7331,Laugh Labels,405.94,19,0.0,48.7,63.77
+DN-200807,2025-02-10,2025-02-23,CUST-1296,Stephanie Rice,Home Office,India,West,Nevada,Port Nancyville,34603,Office Supplies,Paper,PROD-3357,Much Paper,987.69,12,0.2,157.53,85.93
+DN-200808,2025-05-19,2025-05-25,CUST-1033,Laura Martin,Consumer,India,North,New Hampshire,Julianfort,74325,Furniture,Bookcases,PROD-4426,Able Bookcases,121.44,16,0.1,15.75,172.38
+DN-200809,2025-02-09,2025-02-12,CUST-1615,Elizabeth Coleman,Corporate,India,South,Nevada,Patrickberg,20816,Furniture,Tables,PROD-2390,Development Tables,172.37,1,0.15,13.78,70.49
+DN-200810,2025-08-16,2025-08-22,CUST-1099,Brian Parks,Consumer,India,East,Kansas,Sanchezburgh,45989,Office Supplies,Labels,PROD-2269,For Labels,3085.39,11,0.15,468.94,43.28
+DN-200811,2024-10-19,2024-10-20,CUST-1289,Shawn Vazquez,Corporate,India,North,Indiana,West Jason,55944,Technology,Copiers,PROD-4470,Site Copiers,733.49,4,0.2,97.58,154.54
+DN-200812,2024-11-12,2024-11-14,CUST-1107,Timothy Lin PhD,Corporate,India,West,Delaware,New Melissa,02118,Technology,Copiers,PROD-8273,Head Copiers,2194.25,2,0.2,427.7,172.31
+DN-200813,2025-06-11,2025-06-17,CUST-1008,Jessica Sanders,Consumer,India,South,Louisiana,Fosterport,68319,Office Supplies,Binders,PROD-5803,Center Binders,2417.12,12,0.15,283.93,92.88
+DN-200814,2024-03-02,2024-03-15,CUST-1604,Mary Hall,Corporate,India,West,New Hampshire,Chavezview,50277,Office Supplies,Paper,PROD-2085,Foot Paper,817.86,3,0.0,200.37,134.23
+DN-200815,2025-06-01,2025-06-08,CUST-1781,Christopher Mcclain,Consumer,India,East,Kentucky,Lake Tonyview,26917,Furniture,Chairs,PROD-8011,Low Chairs,2635.02,1,0.05,520.54,195.69
+DN-200816,2025-07-09,2025-07-12,CUST-1533,Kevin Mckinney,Consumer,India,West,Nevada,Jessicahaven,39094,Furniture,Chairs,PROD-7029,Cost Chairs,1676.05,5,0.05,281.11,11.86
+DN-200817,2025-04-14,2025-04-17,CUST-1504,Meghan Evans,Corporate,India,South,Mississippi,Patrickchester,98528,Technology,Accessories,PROD-5255,Arm Accessories,2294.74,10,0.1,134.01,176.54
+DN-200818,2025-04-14,2025-04-15,CUST-1374,Richard Bennett,Corporate,India,West,Louisiana,Oscarstad,19405,Office Supplies,Binders,PROD-6635,Walk Binders,4592.94,5,0.0,1064.6,174.87
+DN-200819,2025-01-25,2025-02-01,CUST-1322,Kenneth Wright,Corporate,India,East,Montana,Port Davidmouth,93317,Furniture,Tables,PROD-4690,Financial Tables,4457.08,3,0.15,786.84,44.03
+DN-200820,2025-05-16,2025-05-25,CUST-1362,Theresa Ford,Consumer,India,East,Ohio,Jamesland,55682,Furniture,Chairs,PROD-8223,Two Chairs,1869.45,15,0.05,229.53,65.03
+DN-200821,2023-12-08,2023-12-14,CUST-1672,Edgar Bradshaw,Consumer,India,East,North Dakota,Port Eric,27931,Technology,Accessories,PROD-5747,Just Accessories,1055.7,12,0.15,206.72,198.94
+DN-200822,2025-10-18,2025-10-23,CUST-1749,Crystal Santos,Corporate,India,South,Pennsylvania,North Elizabethmouth,95301,Furniture,Chairs,PROD-5906,Again Chairs,1944.75,1,0.2,277.02,81.17
+DN-200823,2024-11-24,2024-12-07,CUST-1231,Autumn Jones MD,Home Office,India,North,North Dakota,North Victorland,60162,Technology,Phones,PROD-4756,Low Phones,3183.98,18,0.1,591.06,143.17
+DN-200824,2024-11-08,2024-11-22,CUST-1559,Jonathan Edwards,Corporate,India,North,Alabama,Wilsonland,68417,Office Supplies,Paper,PROD-8436,Type Paper,3294.07,20,0.2,337.08,16.62
+DN-200825,2025-08-22,2025-09-04,CUST-1691,Jasmin Anderson,Corporate,India,North,North Dakota,Michaelfort,97067,Technology,Copiers,PROD-4860,Even Copiers,1312.87,2,0.15,207.6,74.42
+DN-200826,2025-03-14,2025-03-19,CUST-1771,Emily Gomez,Corporate,India,East,Missouri,Hernandezbury,38690,Furniture,Bookcases,PROD-9524,Program Bookcases,3427.67,7,0.05,772.59,184.39
+DN-200827,2025-03-04,2025-03-09,CUST-1017,Gabriel Berry,Corporate,India,North,Vermont,Martinfurt,97822,Office Supplies,Binders,PROD-6224,Range Binders,311.46,14,0.15,25.37,116.44
+DN-200828,2025-10-04,2025-10-06,CUST-1793,Robert Chang,Corporate,India,West,Virginia,West Leslietown,36657,Furniture,Bookcases,PROD-9881,Character Bookcases,3388.31,12,0.0,750.03,72.74
+DN-200829,2024-07-09,2024-07-10,CUST-1125,Rachel Jackson,Consumer,India,North,Minnesota,Rayland,30022,Furniture,Bookcases,PROD-6383,Possible Bookcases,3123.28,5,0.15,333.47,171.32
+DN-200830,2025-03-17,2025-03-20,CUST-1382,Benjamin Galvan,Corporate,India,West,Kansas,Lake Michael,62744,Technology,Accessories,PROD-8265,Economy Accessories,4778.46,13,0.0,275.41,114.31
+DN-200831,2025-09-29,2025-10-02,CUST-1335,Sonia Colon,Corporate,India,West,Wisconsin,Stevenfurt,32018,Furniture,Tables,PROD-3009,Every Tables,350.67,12,0.05,30.29,19.71
+DN-200832,2025-09-23,2025-09-30,CUST-1299,Jacob Pitts,Home Office,India,West,Delaware,Fergusonview,39029,Technology,Copiers,PROD-1693,Offer Copiers,720.13,7,0.05,115.39,83.42
+DN-200833,2025-08-30,2025-09-05,CUST-1356,Martin Brown,Corporate,India,East,Alaska,Joshuaview,34778,Furniture,Chairs,PROD-3009,Return Chairs,463.45,19,0.0,37.18,192.32
+DN-200834,2024-03-15,2024-03-16,CUST-1419,Amy King,Corporate,India,South,Massachusetts,Rodriguezborough,26407,Technology,Copiers,PROD-4845,Increase Copiers,1028.34,15,0.15,152.15,85.86
+DN-200835,2024-01-30,2024-02-12,CUST-1308,Dylan White,Consumer,India,East,Wyoming,Breannahaven,18897,Technology,Phones,PROD-5469,Fight Phones,1627.98,9,0.2,286.55,135.97
+DN-200836,2025-11-28,2025-12-04,CUST-1075,David Higgins,Corporate,India,South,Washington,Lake Frank,27037,Office Supplies,Binders,PROD-8046,Analysis Binders,772.8,19,0.05,93.92,71.6
+DN-200837,2024-02-13,2024-02-25,CUST-1446,Kayla Smith,Home Office,India,North,Colorado,Gabrielmouth,05110,Technology,Accessories,PROD-4875,Plan Accessories,2425.41,6,0.1,356.49,174.15
+DN-200838,2024-08-31,2024-09-10,CUST-1321,Linda Nelson,Corporate,India,South,Maryland,Port Rebeccahaven,04450,Technology,Copiers,PROD-7296,Job Copiers,4713.36,10,0.05,847.35,86.27
+DN-200839,2025-06-16,2025-06-26,CUST-1478,Aaron Winters,Corporate,India,South,Maryland,South Michelle,78136,Furniture,Bookcases,PROD-3891,Own Bookcases,4144.8,7,0.05,440.48,159.53
+DN-200840,2024-02-20,2024-03-05,CUST-1067,Stephen Cortez,Home Office,India,East,Oregon,Marioville,91552,Furniture,Chairs,PROD-6984,Information Chairs,1028.61,5,0.05,237.77,96.75
+DN-200841,2024-02-08,2024-02-17,CUST-1606,Zoe Lyons,Consumer,India,South,Colorado,Port Charles,44502,Furniture,Tables,PROD-8521,Leader Tables,754.42,2,0.0,159.43,49.43
+DN-200842,2025-12-02,2025-12-16,CUST-1154,Paul Clark,Consumer,India,South,Washington,Rebeccamouth,27681,Technology,Accessories,PROD-1732,Official Accessories,2941.98,15,0.05,251.29,83.89
+DN-200843,2024-03-07,2024-03-08,CUST-1364,Megan Day,Home Office,India,South,New Mexico,Millerstad,65960,Office Supplies,Paper,PROD-8765,Parent Paper,2375.46,4,0.15,461.04,66.63
+DN-200844,2025-05-30,2025-06-03,CUST-1426,Andrew Gross,Consumer,India,East,Louisiana,Williamsfort,16934,Furniture,Bookcases,PROD-7715,Machine Bookcases,3819.3,4,0.05,798.07,49.21
+DN-200845,2025-02-16,2025-02-22,CUST-1010,Zachary Russell,Consumer,India,West,Illinois,Raymondberg,77115,Office Supplies,Binders,PROD-7106,Western Binders,3573.09,18,0.0,247.73,16.42
+DN-200846,2024-10-16,2024-10-17,CUST-1582,Garrett Smith,Home Office,India,North,Delaware,Hartborough,74128,Office Supplies,Binders,PROD-6469,Possible Binders,4332.02,11,0.0,774.29,16.89
+DN-200847,2025-05-22,2025-05-31,CUST-1668,Tina Haynes,Home Office,India,North,Montana,Darrylville,47860,Office Supplies,Binders,PROD-7915,None Binders,3280.93,17,0.0,598.47,76.28
+DN-200848,2025-02-18,2025-03-04,CUST-1105,Matthew Vance,Consumer,India,East,New York,Port Danielbury,07448,Office Supplies,Binders,PROD-7209,Kid Binders,2286.18,19,0.15,383.73,100.34
+DN-200849,2024-05-23,2024-05-25,CUST-1645,Tina Wright,Home Office,India,North,Kentucky,Guzmanborough,95023,Furniture,Chairs,PROD-2007,Financial Chairs,2415.77,6,0.05,384.67,133.29
+DN-200850,2025-08-04,2025-08-16,CUST-1058,Lisa Medina,Corporate,India,West,Vermont,Bakerside,49791,Office Supplies,Labels,PROD-5554,Forget Labels,3566.26,7,0.2,426.72,52.28
+DN-200851,2024-11-21,2024-12-05,CUST-1217,Jennifer Mcdonald,Consumer,India,South,Montana,South Jasonside,03464,Technology,Phones,PROD-1878,On Phones,4228.95,4,0.15,550.16,136.0
+DN-200852,2025-08-25,2025-09-07,CUST-1612,Charles Harrison,Corporate,India,South,New York,Port Daniel,90004,Office Supplies,Binders,PROD-8141,Set Binders,1892.36,15,0.2,350.2,125.09
+DN-200853,2025-11-16,2025-11-24,CUST-1012,Jordan Love,Home Office,India,West,Georgia,Sharonside,99673,Furniture,Chairs,PROD-7594,Word Chairs,3407.79,15,0.15,341.95,122.2
+DN-200854,2025-03-05,2025-03-13,CUST-1270,Isaac Lam,Home Office,India,West,Washington,South Karen,82234,Technology,Copiers,PROD-8980,Hair Copiers,3500.75,6,0.2,467.9,34.17
+DN-200855,2024-10-29,2024-11-09,CUST-1083,Matthew Wilkins,Corporate,India,South,Tennessee,East Robertfurt,98255,Furniture,Chairs,PROD-6581,Fish Chairs,3104.71,7,0.1,386.44,138.63
+DN-200856,2024-06-17,2024-06-26,CUST-1214,Nancy Davidson,Consumer,India,North,West Virginia,Reedborough,19392,Office Supplies,Paper,PROD-7877,Movie Paper,3175.86,10,0.05,226.86,63.17
+DN-200857,2024-08-03,2024-08-04,CUST-1121,Kristin Taylor,Home Office,India,North,Ohio,South Jessicatown,33110,Technology,Accessories,PROD-9524,Television Accessories,718.14,20,0.15,103.22,120.26
+DN-200858,2024-02-08,2024-02-18,CUST-1232,Brian Oneal,Corporate,India,West,South Dakota,North Travismouth,82595,Office Supplies,Binders,PROD-4069,Area Binders,4262.97,10,0.05,342.09,191.6
+DN-200859,2025-03-29,2025-04-09,CUST-1489,Patricia Fox,Corporate,India,North,Pennsylvania,Josechester,18411,Technology,Accessories,PROD-7466,Together Accessories,285.06,8,0.1,52.05,14.49
+DN-200860,2024-12-10,2024-12-19,CUST-1079,Steven Williams,Consumer,India,South,Hawaii,Port Rebeccabury,74116,Furniture,Tables,PROD-2484,Reduce Tables,1891.0,9,0.05,145.92,108.08
+DN-200861,2025-09-26,2025-10-02,CUST-1408,Keith Johnson,Corporate,India,South,Idaho,New Christinamouth,17105,Office Supplies,Paper,PROD-9804,Oil Paper,4073.68,14,0.05,408.03,86.06
+DN-200862,2025-06-30,2025-07-13,CUST-1090,Katherine Cooper,Consumer,India,South,Maryland,West Richard,74521,Office Supplies,Labels,PROD-2373,Here Labels,212.86,20,0.15,30.9,83.96
+DN-200863,2024-07-27,2024-08-03,CUST-1507,Jamie Garcia,Corporate,India,West,Hawaii,Penamouth,33028,Furniture,Chairs,PROD-9471,Others Chairs,3786.21,6,0.15,280.97,53.42
+DN-200864,2024-04-11,2024-04-12,CUST-1413,Tara Copeland,Home Office,India,North,Georgia,Lake Ericaburgh,57233,Technology,Phones,PROD-6247,Begin Phones,705.04,19,0.05,151.71,149.72
+DN-200865,2025-07-09,2025-07-16,CUST-1077,Dorothy Robinson,Consumer,India,West,Ohio,Murrayburgh,95351,Technology,Accessories,PROD-8934,Water Accessories,1898.39,18,0.05,348.62,199.59
+DN-200866,2024-11-30,2024-12-05,CUST-1564,Misty Hill,Consumer,India,East,Delaware,Colleenfurt,93546,Furniture,Bookcases,PROD-9119,Personal Bookcases,767.72,8,0.05,67.87,77.08
+DN-200867,2025-08-11,2025-08-24,CUST-1637,Terri Sampson,Home Office,India,East,Delaware,Jonesburgh,27124,Furniture,Bookcases,PROD-6305,Force Bookcases,3625.92,5,0.2,302.0,93.3
+DN-200868,2024-09-08,2024-09-15,CUST-1045,Christopher Hernandez,Corporate,India,East,New Hampshire,Jacobhaven,44623,Office Supplies,Labels,PROD-6261,Author Labels,223.61,12,0.1,47.53,53.02
+DN-200869,2024-01-24,2024-02-05,CUST-1659,Chad Patterson,Consumer,India,South,Florida,Watkinsfort,62273,Technology,Accessories,PROD-4410,Note Accessories,4522.79,12,0.15,636.61,28.23
+DN-200870,2025-07-01,2025-07-02,CUST-1208,Kaitlyn Lawrence,Consumer,India,East,Delaware,Port Jeanette,82327,Office Supplies,Binders,PROD-4481,Stuff Binders,1222.63,20,0.05,242.74,97.42
+DN-200871,2024-07-31,2024-08-14,CUST-1605,Xavier Smith,Consumer,India,East,Colorado,Sanchezland,04176,Furniture,Tables,PROD-1668,South Tables,904.77,16,0.05,135.3,16.85
+DN-200872,2025-10-12,2025-10-20,CUST-1022,Mary Hill,Home Office,India,South,Kansas,Barronport,77452,Furniture,Bookcases,PROD-3282,Them Bookcases,2098.31,12,0.2,146.45,159.86
+DN-200873,2025-04-17,2025-04-25,CUST-1339,Angel Brewer,Home Office,India,North,Minnesota,Bergerfort,72422,Furniture,Bookcases,PROD-7281,Production Bookcases,307.17,4,0.05,71.54,168.39
+DN-200874,2025-02-08,2025-02-15,CUST-1676,Gregory Wilson,Consumer,India,North,West Virginia,Pagefurt,80428,Technology,Accessories,PROD-3364,Standard Accessories,1194.29,2,0.1,124.58,196.71
+DN-200875,2024-10-14,2024-10-18,CUST-1034,Bryan Bennett Jr.,Corporate,India,West,Tennessee,South Debbieside,23827,Furniture,Tables,PROD-1119,Decision Tables,2443.83,2,0.15,513.82,80.29
+DN-200876,2025-07-03,2025-07-17,CUST-1290,Gregory Galvan,Corporate,India,East,Maryland,Lake Richardfurt,40002,Office Supplies,Labels,PROD-5519,Play Labels,274.07,7,0.0,53.74,169.08
+DN-200877,2024-03-16,2024-03-28,CUST-1038,Anna Scott,Corporate,India,South,Arizona,Sampsonport,83745,Office Supplies,Labels,PROD-7678,Water Labels,2841.68,2,0.1,462.74,23.31
+DN-200878,2025-08-26,2025-09-05,CUST-1783,Brandon Ball,Consumer,India,East,Massachusetts,New David,73288,Technology,Accessories,PROD-1636,Although Accessories,671.24,6,0.0,70.28,191.49
+DN-200879,2025-01-29,2025-02-01,CUST-1001,Timothy Morgan,Consumer,India,West,Oregon,East Victoria,67894,Office Supplies,Paper,PROD-6379,Somebody Paper,2208.63,18,0.1,377.71,33.64
+DN-200880,2024-01-23,2024-01-24,CUST-1457,Daniel Haynes,Consumer,India,East,Vermont,Jonathanborough,48153,Office Supplies,Labels,PROD-3933,Upon Labels,2412.75,6,0.0,459.95,112.42
+DN-200881,2024-03-28,2024-03-29,CUST-1584,Michael Jenkins,Home Office,India,South,Washington,Lake Nancyville,21771,Technology,Phones,PROD-6840,Team Phones,3976.03,18,0.0,676.04,121.38
+DN-200882,2025-09-01,2025-09-02,CUST-1367,David Barrett,Home Office,India,South,Oregon,Donaldton,74463,Technology,Phones,PROD-9453,Weight Phones,4342.76,14,0.15,755.54,11.77
+DN-200883,2025-01-29,2025-02-07,CUST-1082,Dr. Hannah Scott,Consumer,India,North,Ohio,Joshuaborough,54159,Furniture,Tables,PROD-9435,Threat Tables,1954.66,6,0.05,93.34,12.61
+DN-200884,2024-06-20,2024-07-03,CUST-1232,Pamela Nelson,Home Office,India,South,Hawaii,Garzamouth,88406,Technology,Phones,PROD-2376,Ten Phones,3019.33,7,0.0,335.23,167.15
+DN-200885,2025-04-19,2025-04-21,CUST-1035,Joel Lee,Home Office,India,North,Washington,West Jesseborough,54432,Technology,Accessories,PROD-1169,Fight Accessories,925.07,5,0.2,118.01,180.62
+DN-200886,2024-09-22,2024-09-29,CUST-1148,Rachel Potter,Consumer,India,East,Massachusetts,Christopherfurt,22657,Technology,Accessories,PROD-3585,Speech Accessories,702.18,11,0.2,104.79,84.63
+DN-200887,2025-08-31,2025-09-10,CUST-1496,John Smith,Corporate,India,East,Alaska,Fisherhaven,12192,Technology,Accessories,PROD-6057,View Accessories,152.21,12,0.1,29.72,39.98
+DN-200888,2025-01-25,2025-02-01,CUST-1487,Alan Ellis,Corporate,India,North,Maine,Ariasfort,53709,Technology,Phones,PROD-4932,Much Phones,2217.74,2,0.0,549.32,121.25
+DN-200889,2025-02-05,2025-02-12,CUST-1565,Jose Peck,Home Office,India,East,Washington,Robertfort,24166,Office Supplies,Labels,PROD-1899,Today Labels,4540.18,18,0.15,450.23,131.93
+DN-200890,2025-01-15,2025-01-16,CUST-1590,Vanessa Mitchell,Corporate,India,North,Florida,Williamsstad,83231,Furniture,Bookcases,PROD-6590,Talk Bookcases,4167.91,1,0.15,743.57,24.87
+DN-200891,2025-10-04,2025-10-17,CUST-1535,Danielle Parks,Corporate,India,North,Hawaii,Danielland,64226,Technology,Phones,PROD-6470,Sign Phones,422.84,2,0.2,52.23,18.72
+DN-200892,2024-10-02,2024-10-08,CUST-1067,Kristine Smith,Home Office,India,East,Arizona,South Markport,82155,Furniture,Chairs,PROD-1154,Yard Chairs,973.36,18,0.2,168.63,17.79
+DN-200893,2025-05-22,2025-05-31,CUST-1061,Steven Wright,Home Office,India,East,New Hampshire,Fischerville,11825,Furniture,Bookcases,PROD-4346,Majority Bookcases,163.35,20,0.15,18.48,146.59
+DN-200894,2025-02-04,2025-02-08,CUST-1626,Todd Baker,Consumer,India,West,Wyoming,Port Patrick,75913,Furniture,Chairs,PROD-4217,Set Chairs,4293.53,8,0.2,184.03,116.16
+DN-200895,2024-07-08,2024-07-12,CUST-1452,Debra Bailey,Home Office,India,South,California,Mariaberg,76373,Office Supplies,Binders,PROD-9195,Family Binders,2320.99,6,0.1,505.81,97.72
+DN-200896,2024-02-18,2024-02-28,CUST-1476,Evan Jensen,Consumer,India,North,Maryland,North David,22851,Technology,Copiers,PROD-1745,Final Copiers,3893.06,12,0.0,424.89,72.9
+DN-200897,2024-08-14,2024-08-17,CUST-1115,Kristin George,Consumer,India,East,Iowa,Paynemouth,06494,Furniture,Chairs,PROD-3520,Miss Chairs,1859.67,4,0.05,341.0,153.43
+DN-200898,2024-05-21,2024-05-29,CUST-1651,Mark Peterson,Consumer,India,North,South Carolina,East Wesley,73778,Office Supplies,Binders,PROD-9582,Ability Binders,3317.65,14,0.15,324.99,76.42
+DN-200899,2024-12-10,2024-12-19,CUST-1340,Marissa Camacho,Corporate,India,North,New York,Castanedaton,30670,Furniture,Chairs,PROD-3194,Scene Chairs,571.61,10,0.1,122.83,136.21
+DN-200900,2024-07-30,2024-08-09,CUST-1354,Sandra Hays,Consumer,India,East,Oklahoma,New Robert,91569,Technology,Phones,PROD-2181,Magazine Phones,462.56,19,0.2,44.34,100.02
+DN-200901,2024-11-29,2024-12-12,CUST-1655,Carla Nguyen,Consumer,India,West,North Carolina,Matthewbury,26659,Technology,Copiers,PROD-7865,Fast Copiers,4685.97,13,0.05,888.18,65.89
+DN-200902,2024-11-04,2024-11-08,CUST-1675,Dylan Dunn,Corporate,India,North,Wyoming,East Elijahshire,86509,Office Supplies,Paper,PROD-8150,Model Paper,1531.67,7,0.15,314.77,61.01
+DN-200903,2024-05-05,2024-05-18,CUST-1007,Martha Logan,Consumer,India,West,Ohio,West Kaitlinview,78394,Office Supplies,Paper,PROD-2361,Able Paper,1564.63,5,0.05,74.89,48.57
+DN-200904,2025-05-12,2025-05-13,CUST-1273,James Morales,Corporate,India,North,Massachusetts,Ethanburgh,56928,Office Supplies,Paper,PROD-5891,Data Paper,1429.47,8,0.2,236.97,127.15
+DN-200905,2024-02-11,2024-02-20,CUST-1594,Robert Massey,Home Office,India,East,Texas,Kellyside,90908,Office Supplies,Binders,PROD-3336,Significant Binders,517.81,4,0.1,115.31,178.37
+DN-200906,2024-05-08,2024-05-19,CUST-1577,Kenneth Soto,Consumer,India,West,Virginia,North Kelly,97415,Technology,Copiers,PROD-3583,Attack Copiers,1211.43,7,0.1,154.01,164.76
+DN-200907,2024-06-04,2024-06-11,CUST-1382,Rachel Roberts,Corporate,India,North,Alabama,Taylorside,65360,Office Supplies,Binders,PROD-5475,Television Binders,4024.29,19,0.15,751.56,67.33
+DN-200908,2025-10-17,2025-10-30,CUST-1184,Patrick Ford,Corporate,India,South,Alabama,North Allen,42733,Furniture,Tables,PROD-1102,Audience Tables,683.91,12,0.2,86.6,136.48
+DN-200909,2024-05-11,2024-05-13,CUST-1798,Lisa James,Consumer,India,West,New Jersey,Millerfurt,86188,Office Supplies,Labels,PROD-4383,The Labels,4669.49,7,0.15,843.89,107.97
+DN-200910,2024-03-08,2024-03-15,CUST-1417,Hannah Morrison,Corporate,India,West,South Dakota,South Monicahaven,30125,Furniture,Tables,PROD-5256,Kitchen Tables,583.4,7,0.1,36.41,197.86
+DN-200911,2024-10-19,2024-10-25,CUST-1094,Dennis Lopez,Consumer,India,South,South Dakota,Leehaven,12027,Office Supplies,Binders,PROD-4472,Mr Binders,2279.66,13,0.15,396.28,47.92
+DN-200912,2025-02-24,2025-03-03,CUST-1132,Yvonne Butler,Corporate,India,East,Wyoming,Steelefort,84666,Technology,Accessories,PROD-3028,Power Accessories,4616.55,13,0.1,615.97,157.48
+DN-200913,2024-10-28,2024-10-30,CUST-1619,Erin Hernandez,Corporate,India,South,Mississippi,Martinezside,40259,Office Supplies,Labels,PROD-9704,Check Labels,2112.51,19,0.2,280.19,85.71
+DN-200914,2024-04-17,2024-05-01,CUST-1223,Harry Ortiz,Consumer,India,North,Michigan,South Justin,30777,Furniture,Tables,PROD-3181,Court Tables,1523.51,3,0.0,91.31,143.23
+DN-200915,2025-05-08,2025-05-12,CUST-1193,John Riley,Home Office,India,South,South Carolina,Lake Jillianbury,08677,Office Supplies,Labels,PROD-7147,Strong Labels,1127.52,3,0.1,75.5,30.65
+DN-200916,2024-08-29,2024-09-10,CUST-1384,Monique Chen,Home Office,India,South,Arizona,North Dawn,02376,Office Supplies,Binders,PROD-4224,Color Binders,3318.96,11,0.0,398.7,190.94
+DN-200917,2024-07-10,2024-07-24,CUST-1685,Randy Ross,Home Office,India,North,Michigan,Port Aliciatown,75372,Furniture,Tables,PROD-6005,Rich Tables,4603.92,8,0.2,742.95,83.7
+DN-200918,2024-06-02,2024-06-15,CUST-1451,Anthony Hensley,Home Office,India,North,Kansas,New Sabrina,52134,Furniture,Chairs,PROD-5983,Finally Chairs,2413.06,16,0.2,370.32,152.02
+DN-200919,2024-08-14,2024-08-18,CUST-1074,Katherine Moore DDS,Consumer,India,West,Washington,Edwardmouth,76808,Furniture,Chairs,PROD-1931,Son Chairs,2701.23,11,0.0,254.48,113.15
+DN-200920,2024-03-13,2024-03-27,CUST-1358,Nicole Bonilla,Home Office,India,South,Delaware,South Michael,58565,Office Supplies,Paper,PROD-3853,Alone Paper,4132.16,15,0.2,260.2,179.44
+DN-200921,2024-10-25,2024-10-28,CUST-1404,Steven Salazar,Home Office,India,South,New Jersey,South John,86541,Office Supplies,Labels,PROD-5166,Never Labels,2314.32,5,0.05,542.16,39.72
+DN-200922,2025-01-25,2025-02-06,CUST-1333,Richard Scott,Consumer,India,South,Wisconsin,Hamptonville,41805,Office Supplies,Labels,PROD-1375,Find Labels,4619.22,18,0.1,751.21,42.66
+DN-200923,2024-12-01,2024-12-13,CUST-1767,Robin Johnson,Consumer,India,East,South Dakota,Davidberg,57405,Furniture,Chairs,PROD-7947,Run Chairs,168.77,3,0.0,27.89,11.54
+DN-200924,2025-06-09,2025-06-23,CUST-1442,Paul White,Corporate,India,South,Virginia,Robertside,79210,Furniture,Chairs,PROD-1158,Gun Chairs,1874.46,19,0.0,450.03,33.3
+DN-200925,2024-05-12,2024-05-26,CUST-1023,Grace Martinez,Corporate,India,South,Utah,Thompsonberg,09678,Technology,Copiers,PROD-4136,Research Copiers,3399.58,3,0.1,401.59,197.58
+DN-200926,2025-04-24,2025-05-01,CUST-1521,Amber Swanson,Consumer,India,East,Alabama,West Patriciafurt,92740,Technology,Copiers,PROD-4118,Bar Copiers,3632.97,8,0.15,289.41,71.33
+DN-200927,2025-01-22,2025-02-02,CUST-1245,Joseph Simmons,Corporate,India,East,California,South Daniel,27990,Furniture,Chairs,PROD-3660,Quality Chairs,1639.87,20,0.15,97.47,45.53
+DN-200928,2025-06-17,2025-06-23,CUST-1208,Denise Taylor,Consumer,India,East,Michigan,Bushberg,64444,Furniture,Chairs,PROD-4125,Daughter Chairs,1915.25,14,0.1,157.36,63.74
+DN-200929,2025-04-30,2025-05-09,CUST-1474,Carol Garcia,Consumer,India,North,South Carolina,New Alexberg,01220,Office Supplies,Paper,PROD-7421,News Paper,2896.55,5,0.1,569.9,189.59
+DN-200930,2025-03-12,2025-03-15,CUST-1535,Eric Greene,Consumer,India,West,Wisconsin,South Toddhaven,73254,Furniture,Chairs,PROD-1003,Find Chairs,1945.37,6,0.05,132.82,131.11
+DN-200931,2025-09-13,2025-09-27,CUST-1113,Jennifer King,Consumer,India,West,Arkansas,Katherineton,34657,Furniture,Bookcases,PROD-7517,What Bookcases,3601.4,10,0.0,796.88,79.96
+DN-200932,2023-12-30,2024-01-01,CUST-1270,Shane Taylor,Corporate,India,East,Idaho,West Donna,35322,Technology,Accessories,PROD-3987,Worker Accessories,2185.73,16,0.1,437.26,63.41
+DN-200933,2025-01-21,2025-01-25,CUST-1428,Richard Carrillo,Corporate,India,North,Rhode Island,Port Robinfurt,59225,Technology,Copiers,PROD-8309,Try Copiers,1556.37,13,0.1,268.15,135.89
+DN-200934,2024-09-22,2024-09-25,CUST-1116,Vincent Lopez,Home Office,India,East,Nebraska,Kevinfurt,71331,Furniture,Bookcases,PROD-4990,Week Bookcases,2603.12,11,0.05,610.76,195.34
+DN-200935,2024-01-22,2024-01-28,CUST-1172,Kathleen Jones,Home Office,India,East,Delaware,Wagnerton,41466,Technology,Copiers,PROD-7550,Within Copiers,3577.13,2,0.2,272.63,178.54
+DN-200936,2024-11-21,2024-11-30,CUST-1764,Kelly Riley,Home Office,India,North,South Dakota,Patriciabury,67697,Furniture,Tables,PROD-5641,Factor Tables,4099.61,4,0.05,650.32,30.77
+DN-200937,2024-01-18,2024-01-23,CUST-1054,Jay Villa,Home Office,India,West,California,West Michaeltown,91860,Office Supplies,Binders,PROD-4386,Else Binders,4289.73,2,0.1,409.77,170.14
+DN-200938,2025-05-14,2025-05-18,CUST-1329,Rachael James,Corporate,India,West,Utah,Angelicaland,99024,Furniture,Bookcases,PROD-3186,Case Bookcases,685.95,7,0.05,125.62,185.41
+DN-200939,2024-01-10,2024-01-11,CUST-1196,Kenneth Young,Corporate,India,West,Oregon,Hallchester,09100,Technology,Phones,PROD-4181,Increase Phones,4977.79,7,0.1,814.67,53.57
+DN-200940,2025-02-09,2025-02-15,CUST-1562,Michael Jackson,Home Office,India,West,Georgia,Brendaside,85405,Furniture,Tables,PROD-3183,Within Tables,4125.09,4,0.15,704.73,148.93
+DN-200941,2025-01-20,2025-02-02,CUST-1611,Terri Stuart,Consumer,India,South,Pennsylvania,Port Ericstad,52339,Technology,Copiers,PROD-6239,Now Copiers,4864.82,19,0.1,821.28,84.08
+DN-200942,2025-03-27,2025-04-01,CUST-1072,Pamela Murphy,Corporate,India,North,Mississippi,Sanchezfort,47844,Office Supplies,Labels,PROD-2876,Rock Labels,1664.56,6,0.05,179.7,174.64
+DN-200943,2024-05-04,2024-05-14,CUST-1177,Bradley Adams,Home Office,India,South,New York,West Danieltown,50811,Technology,Copiers,PROD-6931,Have Copiers,2048.74,20,0.05,442.45,124.67
+DN-200944,2025-08-15,2025-08-28,CUST-1760,Ruth Preston,Home Office,India,South,Oregon,Taylorberg,68010,Technology,Copiers,PROD-8985,Through Copiers,4714.57,9,0.05,497.32,16.63
+DN-200945,2025-01-02,2025-01-05,CUST-1633,Keith Yoder,Corporate,India,East,Vermont,North Kelsey,94421,Office Supplies,Labels,PROD-2989,Camera Labels,1753.34,14,0.05,119.61,97.78
+DN-200946,2024-11-02,2024-11-12,CUST-1509,Jackie Cochran,Home Office,India,South,Michigan,New Christopherberg,01035,Furniture,Bookcases,PROD-1376,Message Bookcases,3769.21,18,0.1,450.46,69.76
+DN-200947,2025-09-13,2025-09-23,CUST-1200,Christine Romero,Consumer,India,South,Vermont,East Kristinshire,96209,Furniture,Tables,PROD-8106,Fund Tables,619.36,1,0.2,28.75,96.72
+DN-200948,2025-02-18,2025-02-24,CUST-1195,Daniel Lewis,Home Office,India,North,Rhode Island,Paulfurt,99265,Office Supplies,Paper,PROD-2514,Tv Paper,1863.15,13,0.05,338.11,109.03
+DN-200949,2025-06-25,2025-07-05,CUST-1033,Melissa Collins,Home Office,India,West,Iowa,Lake Andrew,76360,Furniture,Bookcases,PROD-5369,Safe Bookcases,2205.5,11,0.15,175.56,29.38
+DN-200950,2024-12-09,2024-12-18,CUST-1511,Curtis Avery,Home Office,India,South,Indiana,Hannahchester,40804,Office Supplies,Paper,PROD-2829,Foreign Paper,1199.98,13,0.15,219.99,98.04
+DN-200951,2025-01-13,2025-01-23,CUST-1294,Wendy Shields,Home Office,India,South,Delaware,Williamsfurt,86141,Furniture,Tables,PROD-1397,One Tables,2733.57,3,0.1,559.42,182.43
+DN-200952,2024-01-31,2024-02-08,CUST-1626,Melissa Huber,Home Office,India,North,Mississippi,Dominicview,08997,Furniture,Bookcases,PROD-8570,Baby Bookcases,3377.62,16,0.2,627.02,65.08
+DN-200953,2024-12-28,2025-01-03,CUST-1266,David Rodriguez,Home Office,India,South,New York,Lake Regina,06186,Technology,Copiers,PROD-9751,Behind Copiers,355.3,18,0.0,64.9,116.17
+DN-200954,2025-06-07,2025-06-20,CUST-1125,Mr. Corey Nelson,Consumer,India,North,Missouri,East Amy,42054,Furniture,Bookcases,PROD-5755,Add Bookcases,2065.39,2,0.0,150.61,46.51
+DN-200955,2024-05-03,2024-05-11,CUST-1009,Anthony Freeman,Consumer,India,South,Nevada,Jennyton,77871,Furniture,Chairs,PROD-3671,Many Chairs,4662.32,1,0.1,632.12,132.04
+DN-200956,2024-07-31,2024-08-01,CUST-1639,David Huber,Consumer,India,South,West Virginia,Lake Larry,78896,Furniture,Chairs,PROD-7711,Even Chairs,765.94,12,0.0,49.07,138.72
+DN-200957,2024-09-22,2024-09-27,CUST-1050,Gina Johnson,Consumer,India,West,Michigan,Trevorton,70712,Furniture,Chairs,PROD-9520,Image Chairs,277.62,3,0.15,21.91,129.47
+DN-200958,2023-12-24,2023-12-25,CUST-1656,Chad Kirk,Corporate,India,West,Montana,Arianafort,76300,Furniture,Chairs,PROD-1266,Charge Chairs,2759.52,20,0.1,614.93,138.32
+DN-200959,2024-10-13,2024-10-16,CUST-1776,Bridget Parker,Corporate,India,North,Arizona,North Julie,70124,Furniture,Bookcases,PROD-6580,Clear Bookcases,1714.11,17,0.2,181.66,113.53
+DN-200960,2025-06-07,2025-06-17,CUST-1090,Melissa Russo,Corporate,India,North,Maryland,Caldwelltown,53649,Furniture,Chairs,PROD-1816,Middle Chairs,4411.33,2,0.05,896.57,88.95
+DN-200961,2024-10-12,2024-10-23,CUST-1545,Christopher Gonzalez,Home Office,India,South,Texas,South Ginaview,39539,Office Supplies,Labels,PROD-2314,Everything Labels,2651.37,20,0.1,363.9,157.17
+DN-200962,2025-04-25,2025-05-05,CUST-1279,Donald Jones,Corporate,India,West,West Virginia,Stewartburgh,90515,Furniture,Chairs,PROD-7003,Would Chairs,579.71,6,0.2,98.04,38.86
+DN-200963,2025-11-15,2025-11-18,CUST-1465,Beth Aguilar,Consumer,India,North,Minnesota,Boothport,82494,Technology,Phones,PROD-7796,Executive Phones,1921.96,17,0.15,396.54,119.83
+DN-200964,2023-12-23,2024-01-04,CUST-1014,Rachel Taylor,Consumer,India,North,Washington,Kennethmouth,18119,Technology,Phones,PROD-5043,Machine Phones,3512.58,7,0.0,234.64,62.07
+DN-200965,2024-06-19,2024-07-03,CUST-1760,Cheryl Davis,Consumer,India,East,Idaho,Skinnershire,07051,Furniture,Tables,PROD-3375,Only Tables,2707.29,4,0.2,417.32,100.77
+DN-200966,2024-07-23,2024-07-24,CUST-1466,Sherry Willis,Consumer,India,West,Louisiana,Carterstad,23490,Technology,Phones,PROD-5918,Fund Phones,1081.3,12,0.1,189.61,130.6
+DN-200967,2025-04-13,2025-04-22,CUST-1762,Rebecca Castillo,Consumer,India,West,New Hampshire,New Danahaven,42098,Technology,Copiers,PROD-5596,Worker Copiers,3484.57,9,0.15,370.45,42.39
+DN-200968,2025-09-04,2025-09-05,CUST-1458,Amber Warner,Corporate,India,West,West Virginia,New Cynthia,47171,Office Supplies,Labels,PROD-7850,Wear Labels,3834.94,13,0.05,718.47,126.2
+DN-200969,2024-12-27,2024-12-31,CUST-1196,Earl Jones,Consumer,India,West,Kentucky,Port Sarahmouth,46207,Technology,Copiers,PROD-9576,East Copiers,2883.67,8,0.15,493.77,64.03
+DN-200970,2024-04-10,2024-04-17,CUST-1023,Victoria Jenkins,Consumer,India,West,Hawaii,Walterbury,49862,Technology,Accessories,PROD-7443,Look Accessories,1294.41,3,0.05,158.64,107.05
+DN-200971,2025-03-10,2025-03-21,CUST-1296,Justin Andersen,Corporate,India,West,Rhode Island,East Jamesborough,95190,Technology,Accessories,PROD-4914,True Accessories,1769.89,8,0.1,337.58,135.87
+DN-200972,2024-08-19,2024-08-30,CUST-1518,Felicia Holmes,Consumer,India,West,Indiana,Mooreport,92661,Technology,Accessories,PROD-5925,Alone Accessories,318.59,9,0.2,32.74,44.0
+DN-200973,2024-02-26,2024-03-03,CUST-1271,Ryan Jenkins,Consumer,India,East,Illinois,Katrinatown,26157,Office Supplies,Binders,PROD-9406,Toward Binders,589.79,13,0.15,92.41,79.85
+DN-200974,2024-09-05,2024-09-13,CUST-1222,Zachary Hardy,Home Office,India,East,Rhode Island,Connieton,17093,Furniture,Tables,PROD-7695,Bring Tables,2727.31,11,0.15,128.62,72.97
+DN-200975,2025-03-13,2025-03-21,CUST-1723,Mary Camacho,Home Office,India,North,Mississippi,Sarahtown,79832,Office Supplies,Binders,PROD-4550,Unit Binders,52.18,15,0.2,2.12,181.08
+DN-200976,2024-01-02,2024-01-14,CUST-1572,Scott Garcia,Home Office,India,North,Wisconsin,Port Donnatown,18913,Furniture,Bookcases,PROD-2129,Pull Bookcases,3191.01,16,0.15,327.55,13.22
+DN-200977,2024-05-25,2024-05-26,CUST-1783,Suzanne Williams,Consumer,India,North,Oregon,Coryfort,33047,Furniture,Chairs,PROD-4902,Doctor Chairs,89.71,11,0.05,19.72,173.31
+DN-200978,2024-04-14,2024-04-21,CUST-1398,Amber Holland,Home Office,India,West,Maine,Port David,46505,Furniture,Tables,PROD-5226,Trial Tables,4143.19,17,0.1,752.32,185.43
+DN-200979,2024-12-08,2024-12-09,CUST-1440,Alexis Davis,Corporate,India,East,South Carolina,Erinland,13185,Furniture,Bookcases,PROD-6676,Save Bookcases,1762.31,6,0.15,98.78,23.86
+DN-200980,2024-07-24,2024-07-28,CUST-1669,James Gibson,Home Office,India,North,South Dakota,Jonesmouth,68628,Furniture,Tables,PROD-3298,Remember Tables,1620.52,20,0.05,280.4,16.62
+DN-200981,2024-06-21,2024-07-01,CUST-1734,Gary Bishop,Consumer,India,South,North Dakota,Huntside,98915,Furniture,Bookcases,PROD-9726,Religious Bookcases,3494.55,1,0.0,791.99,17.13
+DN-200982,2025-01-17,2025-01-19,CUST-1654,Shane Gregory,Corporate,India,West,Ohio,Brianfurt,93262,Office Supplies,Labels,PROD-6742,Language Labels,4223.24,12,0.1,545.18,148.02
+DN-200983,2025-10-06,2025-10-11,CUST-1525,Michelle Summers,Consumer,India,South,South Dakota,East Tiffany,35798,Furniture,Tables,PROD-3231,Produce Tables,3689.73,3,0.05,669.19,85.45
+DN-200984,2025-02-05,2025-02-17,CUST-1586,Karen Cooper,Corporate,India,West,Massachusetts,Annshire,43278,Furniture,Tables,PROD-3959,Baby Tables,2866.29,19,0.1,322.84,97.38
+DN-200985,2025-08-10,2025-08-23,CUST-1154,Brandon Davis,Home Office,India,West,North Dakota,Maryton,31556,Furniture,Chairs,PROD-6589,Big Chairs,2922.6,7,0.05,620.6,81.95
+DN-200986,2023-12-09,2023-12-17,CUST-1705,Ryan Wright,Home Office,India,East,Wisconsin,Michaelmouth,16616,Furniture,Bookcases,PROD-4524,Peace Bookcases,1735.11,9,0.0,95.89,24.07
+DN-200987,2025-01-24,2025-02-03,CUST-1738,Connor Brock,Consumer,India,North,New Hampshire,North Lacey,19084,Technology,Phones,PROD-5029,Life Phones,1237.29,17,0.1,152.42,71.47
+DN-200988,2025-11-11,2025-11-22,CUST-1006,James Austin,Home Office,India,West,Alaska,Lake Jeffreyland,76241,Office Supplies,Labels,PROD-6412,Attorney Labels,848.18,8,0.15,36.92,190.71
+DN-200989,2024-09-21,2024-09-30,CUST-1445,Tyler Myers,Consumer,India,East,Vermont,East Janetland,56353,Furniture,Bookcases,PROD-3176,Stage Bookcases,3152.28,1,0.15,393.83,194.89
+DN-200990,2024-04-28,2024-05-02,CUST-1736,Jerry Grant,Consumer,India,East,Florida,Alisonburgh,06569,Technology,Accessories,PROD-8167,Company Accessories,4853.73,3,0.1,527.31,168.95
+DN-200991,2024-02-23,2024-02-27,CUST-1640,Laura Bender DVM,Corporate,India,North,Alaska,Michaelside,82771,Technology,Accessories,PROD-3189,Mrs Accessories,2541.13,14,0.15,305.69,187.81
+DN-200992,2024-08-09,2024-08-19,CUST-1439,Michael Coleman,Home Office,India,South,Rhode Island,East Annland,06084,Technology,Phones,PROD-1420,Nor Phones,1635.65,8,0.1,260.24,168.8
+DN-200993,2025-10-18,2025-10-21,CUST-1353,Jacob Thompson,Consumer,India,South,Indiana,Royhaven,09216,Technology,Copiers,PROD-3059,Language Copiers,2484.93,6,0.05,440.53,111.56
+DN-200994,2024-01-14,2024-01-27,CUST-1391,Marissa Stevens DDS,Corporate,India,East,Wisconsin,North Theresa,96384,Office Supplies,Labels,PROD-7069,Indeed Labels,1822.97,8,0.15,205.03,98.05
+DN-200995,2024-08-05,2024-08-14,CUST-1104,Rhonda Gordon,Home Office,India,South,Rhode Island,Johnton,15836,Furniture,Chairs,PROD-4699,Leg Chairs,677.75,14,0.15,101.09,98.95
+DN-200996,2025-10-10,2025-10-14,CUST-1004,Charles Miller,Corporate,India,West,Rhode Island,Lake Amyberg,57259,Office Supplies,Binders,PROD-8400,If Binders,3160.18,19,0.05,428.83,19.59
+DN-200997,2025-08-14,2025-08-26,CUST-1290,Anthony Savage,Consumer,India,South,Arkansas,Espinozastad,95530,Office Supplies,Paper,PROD-5979,Tree Paper,4988.44,16,0.15,461.08,111.72
+DN-200998,2024-10-24,2024-10-26,CUST-1083,Anthony Hopkins,Corporate,India,South,Colorado,New Jennifer,13347,Office Supplies,Labels,PROD-7976,Develop Labels,998.65,11,0.1,174.47,35.93
+DN-200999,2024-08-30,2024-09-06,CUST-1346,Nicole Reynolds,Consumer,India,North,Nebraska,West Mariashire,62843,Office Supplies,Labels,PROD-8261,Instead Labels,4383.13,16,0.1,958.01,83.94
+DN-201000,2024-04-01,2024-04-02,CUST-1714,Margaret Fernandez,Consumer,India,North,Alaska,Carsonmouth,30563,Furniture,Chairs,PROD-5288,Rock Chairs,837.47,16,0.15,118.84,169.19
+DN-201001,2025-01-15,2025-01-24,CUST-1222,Joseph Travis,Consumer,India,North,Nevada,South Shelly,72340,Office Supplies,Labels,PROD-6595,Increase Labels,2553.45,8,0.05,224.09,35.21
+DN-201002,2024-06-17,2024-06-28,CUST-1580,Emily Smith,Corporate,India,North,Georgia,Costaville,23741,Furniture,Chairs,PROD-3897,Fire Chairs,4780.86,1,0.15,456.94,17.76
+DN-201003,2025-02-25,2025-03-07,CUST-1212,George Foley,Consumer,India,West,Rhode Island,North Heather,84715,Technology,Phones,PROD-9395,Agreement Phones,4784.19,17,0.2,859.57,169.59
+DN-201004,2024-10-15,2024-10-26,CUST-1779,Gary Moody,Home Office,India,South,Wyoming,Brianhaven,52149,Furniture,Tables,PROD-1140,Paper Tables,4238.98,14,0.05,384.65,40.46
+DN-201005,2024-05-16,2024-05-30,CUST-1149,Sergio Jones,Home Office,India,South,Wyoming,Rodriguezborough,19195,Office Supplies,Paper,PROD-2580,Other Paper,1235.44,10,0.2,236.3,90.7
+DN-201006,2025-03-08,2025-03-19,CUST-1006,Jeffrey Brown,Corporate,India,South,Oklahoma,North Edward,24851,Office Supplies,Labels,PROD-5128,Continue Labels,1973.02,12,0.1,348.06,91.46
+DN-201007,2025-04-12,2025-04-24,CUST-1617,Roger Suarez,Home Office,India,North,Oklahoma,West Lawrence,42884,Office Supplies,Binders,PROD-3737,Season Binders,814.63,17,0.2,125.64,181.58
+DN-201008,2024-03-04,2024-03-17,CUST-1461,Mark Gomez,Corporate,India,West,Washington,Barberberg,37784,Technology,Phones,PROD-9471,Night Phones,2717.23,16,0.15,371.16,78.9
+DN-201009,2024-10-08,2024-10-16,CUST-1485,Zachary Stanley,Home Office,India,West,Alabama,New Lisahaven,57279,Office Supplies,Paper,PROD-8795,Leg Paper,3798.03,11,0.05,832.88,109.24
+DN-201010,2025-06-28,2025-07-05,CUST-1311,Mia Salinas,Consumer,India,North,Massachusetts,West Jennifer,44041,Office Supplies,Paper,PROD-8726,Would Paper,572.69,3,0.0,139.22,98.63
+DN-201011,2024-09-22,2024-09-29,CUST-1065,Lindsay Sharp,Corporate,India,South,Maryland,West John,34703,Office Supplies,Binders,PROD-2301,Image Binders,2291.77,11,0.1,450.34,187.06
+DN-201012,2025-01-02,2025-01-15,CUST-1057,Kenneth Tyler,Consumer,India,West,Nevada,Lake Jason,86038,Technology,Accessories,PROD-2938,Worry Accessories,1472.94,8,0.0,215.06,92.84
+DN-201013,2024-01-20,2024-01-21,CUST-1037,Raymond Martin,Consumer,India,East,Utah,Davidburgh,48006,Technology,Copiers,PROD-2697,Radio Copiers,1077.41,4,0.1,160.12,198.02
+DN-201014,2025-05-14,2025-05-28,CUST-1553,Catherine Nixon,Home Office,India,North,Mississippi,Charlesshire,72677,Office Supplies,Labels,PROD-3728,Across Labels,3682.1,15,0.05,304.74,150.16
+DN-201015,2025-09-10,2025-09-21,CUST-1207,Sarah Perry,Consumer,India,West,New York,East Erinhaven,79453,Technology,Accessories,PROD-2485,Affect Accessories,392.16,5,0.15,77.82,194.63
+DN-201016,2024-01-08,2024-01-13,CUST-1195,Michael Trevino,Home Office,India,South,Maine,Lake Nicolemouth,37013,Technology,Copiers,PROD-9347,Tree Copiers,852.31,6,0.2,149.59,141.5
+DN-201017,2024-05-06,2024-05-16,CUST-1241,Shannon Munoz,Consumer,India,East,Colorado,North Catherine,27791,Technology,Copiers,PROD-1551,Until Copiers,3036.9,6,0.15,358.59,135.82
+DN-201018,2025-05-17,2025-05-27,CUST-1224,Christopher Hayes,Home Office,India,West,Montana,Pamelaland,51885,Furniture,Chairs,PROD-3077,Drug Chairs,2760.81,4,0.1,271.65,162.55
+DN-201019,2025-06-18,2025-06-29,CUST-1594,Randy Willis,Corporate,India,East,Kentucky,North Jesseview,25798,Technology,Copiers,PROD-5650,Protect Copiers,4301.3,17,0.2,194.65,72.14
+DN-201020,2023-12-11,2023-12-18,CUST-1471,Nancy Sanders,Consumer,India,West,South Carolina,Mackenzieberg,19807,Furniture,Bookcases,PROD-1107,Service Bookcases,3608.5,7,0.05,505.86,133.2
+DN-201021,2024-12-14,2024-12-21,CUST-1421,Elizabeth King,Consumer,India,West,Montana,Port Mary,43865,Technology,Phones,PROD-3855,Ever Phones,2651.89,6,0.15,515.27,181.42
+DN-201022,2025-08-29,2025-09-07,CUST-1654,Jessica Taylor,Consumer,India,North,New Mexico,Port Courtneyland,76558,Technology,Accessories,PROD-1451,Many Accessories,1848.58,3,0.1,222.86,76.36
+DN-201023,2025-04-04,2025-04-11,CUST-1637,Emily Smith,Corporate,India,North,Illinois,East Tabithastad,28185,Technology,Accessories,PROD-8761,Tax Accessories,3353.0,17,0.2,457.25,121.02
+DN-201024,2025-03-19,2025-03-23,CUST-1480,Jessica Daniel,Corporate,India,East,California,North Lisa,82126,Furniture,Bookcases,PROD-9757,Enough Bookcases,1955.59,2,0.0,175.38,56.15
+DN-201025,2025-10-01,2025-10-02,CUST-1431,Brian Miller,Corporate,India,South,Minnesota,Nicolefurt,64801,Furniture,Bookcases,PROD-6333,Opportunity Bookcases,3203.79,8,0.1,476.5,80.84
+DN-201026,2024-04-08,2024-04-19,CUST-1258,Jeff Campbell,Corporate,India,West,West Virginia,New Austinburgh,37397,Furniture,Bookcases,PROD-2820,Every Bookcases,2824.35,8,0.05,448.79,84.64
+DN-201027,2023-12-20,2023-12-24,CUST-1368,Jordan Valdez,Consumer,India,North,New Hampshire,Darrellport,80882,Technology,Phones,PROD-4524,Tv Phones,4228.78,17,0.2,604.39,34.34
+DN-201028,2025-06-28,2025-06-29,CUST-1381,Alicia Andrews,Corporate,India,North,New Jersey,Ashleyshire,60207,Furniture,Tables,PROD-8062,Design Tables,1643.08,15,0.2,178.91,10.62
+DN-201029,2024-12-15,2024-12-16,CUST-1290,Theodore Oconnor,Corporate,India,South,Oklahoma,Port Jennifer,27315,Office Supplies,Paper,PROD-9921,Federal Paper,4091.3,3,0.1,568.78,179.56
+DN-201030,2025-06-09,2025-06-22,CUST-1013,David Brown,Home Office,India,West,New Jersey,Katherinestad,34883,Office Supplies,Labels,PROD-3433,Tonight Labels,4153.11,19,0.0,856.33,32.13
+DN-201031,2025-09-22,2025-09-25,CUST-1231,Rebecca Wright,Home Office,India,East,Illinois,Smithburgh,63960,Office Supplies,Labels,PROD-3539,Final Labels,324.83,14,0.1,68.2,63.14
+DN-201032,2025-02-04,2025-02-06,CUST-1540,Natalie Martinez,Home Office,India,North,Iowa,West Michele,37039,Office Supplies,Binders,PROD-5828,Everybody Binders,343.4,7,0.1,55.22,18.34
+DN-201033,2025-03-30,2025-04-03,CUST-1016,James Gardner,Consumer,India,North,Kentucky,Port Derekview,54813,Technology,Accessories,PROD-8511,Here Accessories,1045.39,19,0.15,216.68,147.78
+DN-201034,2024-04-28,2024-05-11,CUST-1353,Dwayne Coffey,Home Office,India,North,Michigan,West Margaretville,46890,Office Supplies,Labels,PROD-3523,Challenge Labels,653.52,9,0.2,51.04,25.91
+DN-201035,2024-01-28,2024-02-06,CUST-1465,Eric Hoffman,Consumer,India,North,North Dakota,Kaylaland,92032,Technology,Phones,PROD-1132,Wait Phones,4264.61,15,0.2,263.75,172.0
+DN-201036,2025-01-19,2025-01-21,CUST-1800,Courtney Arnold,Corporate,India,West,Nevada,New James,38180,Technology,Accessories,PROD-5874,Unit Accessories,2559.19,3,0.05,433.09,21.19
+DN-201037,2024-09-02,2024-09-04,CUST-1586,Patricia Richardson,Corporate,India,East,Georgia,Ericburgh,88033,Office Supplies,Labels,PROD-9442,Forward Labels,1310.41,7,0.2,259.27,156.72
+DN-201038,2025-06-03,2025-06-13,CUST-1617,Judy Melton,Home Office,India,West,Virginia,Port Terrimouth,85130,Office Supplies,Paper,PROD-9843,According Paper,3489.93,10,0.1,219.31,53.34
+DN-201039,2024-04-02,2024-04-10,CUST-1430,Randy Stephenson,Corporate,India,East,Ohio,Hillchester,60307,Technology,Accessories,PROD-8645,All Accessories,3756.79,9,0.15,310.34,80.31
+DN-201040,2025-09-01,2025-09-11,CUST-1186,Sharon Atkinson,Consumer,India,South,Kentucky,Owenston,80321,Technology,Phones,PROD-2359,The Phones,1857.91,7,0.15,365.12,179.88
+DN-201041,2025-12-05,2025-12-19,CUST-1082,Charles Manning,Consumer,India,East,North Carolina,Brianbury,83068,Furniture,Tables,PROD-7176,More Tables,4552.67,13,0.05,661.3,161.01
+DN-201042,2024-12-25,2025-01-04,CUST-1380,Dustin Wright,Consumer,India,South,Alabama,Maxwellside,76786,Office Supplies,Binders,PROD-2827,Issue Binders,2145.31,13,0.0,348.52,192.68
+DN-201043,2025-06-01,2025-06-04,CUST-1068,Derrick Peterson,Home Office,India,West,New Mexico,Harrisshire,77528,Furniture,Bookcases,PROD-4156,Able Bookcases,882.64,9,0.05,133.12,36.96
+DN-201044,2025-07-02,2025-07-11,CUST-1350,Amy Anthony,Corporate,India,East,Virginia,Melissashire,39439,Technology,Phones,PROD-3011,Them Phones,1760.36,8,0.05,104.23,58.74
+DN-201045,2024-04-24,2024-04-28,CUST-1177,Kristen Hinton,Home Office,India,North,Georgia,Yatesport,74440,Technology,Copiers,PROD-8345,Leg Copiers,4487.49,2,0.2,387.36,165.33
+DN-201046,2025-05-27,2025-06-02,CUST-1186,Elizabeth Castillo,Corporate,India,West,Oregon,North Kenneth,01887,Furniture,Bookcases,PROD-1785,Surface Bookcases,2204.43,12,0.2,336.31,57.75
+DN-201047,2025-05-11,2025-05-17,CUST-1586,Jonathan Perez,Consumer,India,South,North Carolina,Ronaldland,79868,Furniture,Bookcases,PROD-9039,Happen Bookcases,3414.18,10,0.2,627.67,101.94
+DN-201048,2025-11-02,2025-11-09,CUST-1730,James Villa,Corporate,India,West,Florida,South Johnville,92679,Technology,Copiers,PROD-6955,Course Copiers,276.1,10,0.2,47.21,45.93
+DN-201049,2024-06-29,2024-07-12,CUST-1688,James Howell,Home Office,India,East,Arkansas,Port Angela,22880,Furniture,Tables,PROD-5498,Benefit Tables,1517.43,12,0.1,252.9,129.89
