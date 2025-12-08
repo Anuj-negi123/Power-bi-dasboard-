@@ -44,7 +44,7 @@ Perfect for a quick **“health check”** of the business.
 
 - **Power BI Desktop**
 - Data modelling & relationships  
-- DAX measures for KPIs  
+- DAX measures for KPIs,power query editor
 - Dashboard layout & visual design
 
 ---
@@ -68,4 +68,4 @@ This project demonstrates my ability to:
 - Design **clean and business-friendly dashboards**
 - Support **data-driven decision making** for sales & operations
 
-If you have feedback or suggestions, feel free to **open an issue** or **reach out**!
+
